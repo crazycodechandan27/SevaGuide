@@ -13,7 +13,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { Link, routing } from "@/i18n/routing";
-import { SERVICES, getServiceBySlug } from "@/data/services";
+import { fetchAllServices, fetchServiceBySlug } from "@/lib/services-repo";
 import { CATEGORIES } from "@/data/categories";
 import { DemoNoticeBanner } from "@/components/ui/DemoNoticeBanner";
 import { formatDate } from "@/lib/utils";
@@ -23,9 +23,10 @@ interface ServiceDetailPageProps {
 }
 
 export async function generateStaticParams() {
+  const allServices = await fetchAllServices();
   const params: { locale: string; slug: string }[] = [];
   for (const locale of routing.locales) {
-    for (const s of SERVICES) {
+    for (const s of allServices) {
       params.push({ locale, slug: s.slug });
     }
   }
@@ -37,7 +38,7 @@ export async function generateMetadata({
 }: ServiceDetailPageProps): Promise<Metadata> {
   const { locale, slug } = await params;
   const currentLocale = locale as "en" | "kn";
-  const service = getServiceBySlug(slug);
+  const service = await fetchServiceBySlug(slug);
   if (!service) return { title: "Service Not Found" };
   return {
     title: service.title[currentLocale],
@@ -51,7 +52,7 @@ export default async function ServiceDetailPage({
   const { locale, slug } = await params;
   setRequestLocale(locale);
 
-  const service = getServiceBySlug(slug);
+  const service = await fetchServiceBySlug(slug);
   if (!service) notFound();
 
   const currentLocale = locale as "en" | "kn";

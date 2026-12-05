@@ -159,24 +159,22 @@ export default async function HomePage({ params }: HomePageProps) {
               </div>
               <button
                 type="submit"
-                className="btn-primary py-3.5 px-6 whitespace-nowrap"
+                className="btn-primary interactive-tab py-3.5 px-6 whitespace-nowrap"
               >
                 {tCommon("searchButton")}
               </button>
             </form>
 
-            <p className="mt-4 text-sm text-slate-400">
-              {tHome("popular")}{" "}
-              {popularTerms.map((item, i) => (
-                <span key={item.label}>
-                  <Link
-                    href={`/services?q=${encodeURIComponent(item.query)}`}
-                    className="underline underline-offset-2 hover:text-teal-400 transition-colors"
-                  >
-                    {item.label}
-                  </Link>
-                  {i < popularTerms.length - 1 ? ", " : ""}
-                </span>
+            <p className="mt-4 text-sm text-slate-400 flex flex-wrap items-center gap-1.5">
+              <span>{tHome("popular")}</span>
+              {popularTerms.map((item) => (
+                <Link
+                  key={item.label}
+                  href={`/services?q=${encodeURIComponent(item.query)}`}
+                  className="interactive-tab inline-flex items-center px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15 text-slate-200 hover:text-teal-300 hover:border-teal-400/50 hover:bg-white/15 text-xs font-medium"
+                >
+                  {item.label}
+                </Link>
               ))}
             </p>
           </div>
@@ -206,10 +204,10 @@ export default async function HomePage({ params }: HomePageProps) {
                 <Link
                   key={cat.id}
                   href={`/services?category=${cat.id}`}
-                  className={`group flex flex-col items-start gap-3 p-4 sm:p-5 rounded-xl border transition-all duration-150 ${bgClass}`}
+                  className={`interactive-card-lift group flex flex-col items-start gap-3 p-4 sm:p-5 rounded-xl border ${bgClass}`}
                 >
                   {IconComp && (
-                    <span className={`${iconClass}`}>
+                    <span className={`${iconClass} transition-transform duration-200 group-hover:scale-110`}>
                       <IconComp className="w-6 h-6" />
                     </span>
                   )}

@@ -2,35 +2,18 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import {
   Search,
   ArrowRight,
-  IdCard,
-  MapPin,
-  HeartHandshake,
-  GraduationCap,
-  Stethoscope,
-  Briefcase,
-  Zap,
-  Wheat,
   CheckCircle2,
   Shield,
   BookOpen,
   ExternalLink,
+  LayoutGrid,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
-import { CATEGORIES } from "@/data/categories";
+import { getAllCategories, getFeaturedCategories } from "@/data/categories";
 import { getFeaturedServices } from "@/data/services";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { DisclaimerBadge } from "@/components/ui/DemoNoticeBanner";
-
-const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
-  IdCard,
-  MapPin,
-  HeartHandshake,
-  GraduationCap,
-  Stethoscope,
-  Briefcase,
-  Zap,
-  Wheat,
-};
+import { CategoryIcon } from "@/components/ui/CategoryIcon";
 
 const CATEGORY_BG: Record<string, string> = {
   identity: "bg-blue-50 border-blue-100 text-blue-700 hover:bg-blue-100",
@@ -38,9 +21,9 @@ const CATEGORY_BG: Record<string, string> = {
   "social-welfare": "bg-rose-50 border-rose-100 text-rose-700 hover:bg-rose-100",
   education: "bg-violet-50 border-violet-100 text-violet-700 hover:bg-violet-100",
   health: "bg-green-50 border-green-100 text-green-700 hover:bg-green-100",
-  business: "bg-orange-50 border-orange-100 text-orange-700 hover:bg-orange-100",
-  utilities: "bg-cyan-50 border-cyan-100 text-cyan-700 hover:bg-cyan-100",
   agriculture: "bg-lime-50 border-lime-100 text-lime-700 hover:bg-lime-100",
+  "revenue-department": "bg-amber-50 border-amber-100 text-amber-700 hover:bg-amber-100",
+  transport: "bg-indigo-50 border-indigo-100 text-indigo-700 hover:bg-indigo-100",
 };
 
 const ICON_COLOR: Record<string, string> = {
@@ -49,9 +32,9 @@ const ICON_COLOR: Record<string, string> = {
   "social-welfare": "text-rose-600",
   education: "text-violet-600",
   health: "text-green-600",
-  business: "text-orange-600",
-  utilities: "text-cyan-600",
   agriculture: "text-lime-600",
+  "revenue-department": "text-amber-600",
+  transport: "text-indigo-600",
 };
 
 interface HomePageProps {
@@ -159,22 +142,24 @@ export default async function HomePage({ params }: HomePageProps) {
               </div>
               <button
                 type="submit"
-                className="btn-primary interactive-tab py-3.5 px-6 whitespace-nowrap"
+                className="btn-primary py-3.5 px-6 whitespace-nowrap"
               >
                 {tCommon("searchButton")}
               </button>
             </form>
 
-            <p className="mt-4 text-sm text-slate-400 flex flex-wrap items-center gap-1.5">
-              <span>{tHome("popular")}</span>
-              {popularTerms.map((item) => (
-                <Link
-                  key={item.label}
-                  href={`/services?q=${encodeURIComponent(item.query)}`}
-                  className="interactive-tab inline-flex items-center px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15 text-slate-200 hover:text-teal-300 hover:border-teal-400/50 hover:bg-white/15 text-xs font-medium"
-                >
-                  {item.label}
-                </Link>
+            <p className="mt-4 text-sm text-slate-400">
+              {tHome("popular")}{" "}
+              {popularTerms.map((item, i) => (
+                <span key={item.label}>
+                  <Link
+                    href={`/services?q=${encodeURIComponent(item.query)}`}
+                    className="underline underline-offset-2 hover:text-teal-400 transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                  {i < popularTerms.length - 1 ? ", " : ""}
+                </span>
               ))}
             </p>
           </div>
@@ -190,8 +175,7 @@ export default async function HomePage({ params }: HomePageProps) {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-            {CATEGORIES.map((cat) => {
-              const IconComp = ICON_MAP[cat.icon];
+            {getFeaturedCategories().map((cat) => {
               const bgClass =
                 CATEGORY_BG[cat.id] ??
                 "bg-slate-50 border-slate-100 text-slate-700 hover:bg-slate-100";
@@ -204,13 +188,11 @@ export default async function HomePage({ params }: HomePageProps) {
                 <Link
                   key={cat.id}
                   href={`/services?category=${cat.id}`}
-                  className={`interactive-card-lift group flex flex-col items-start gap-3 p-4 sm:p-5 rounded-xl border ${bgClass}`}
+                  className={`group flex flex-col items-start gap-3 p-4 sm:p-5 rounded-xl border transition-all duration-150 ${bgClass}`}
                 >
-                  {IconComp && (
-                    <span className={`${iconClass} transition-transform duration-200 group-hover:scale-110`}>
-                      <IconComp className="w-6 h-6" />
-                    </span>
-                  )}
+                  <span className={`${iconClass}`}>
+                    <CategoryIcon name={cat.icon} className="w-6 h-6" />
+                  </span>
                   <div>
                     <p className="font-semibold text-sm leading-snug">
                       {primaryLabel}
@@ -222,6 +204,17 @@ export default async function HomePage({ params }: HomePageProps) {
                 </Link>
               );
             })}
+          </div>
+
+          <div className="mt-8 text-center">
+            <Link
+              href="/services?showCategories=1"
+              className="btn-secondary inline-flex items-center gap-2 text-sm"
+            >
+              <LayoutGrid className="w-4 h-4 text-teal-600" />
+              {tHome("exploreAllCategories", { count: getAllCategories().length })}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </section>

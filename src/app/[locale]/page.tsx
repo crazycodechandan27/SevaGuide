@@ -1,0 +1,327 @@
+import { setRequestLocale, getTranslations } from "next-intl/server";
+import {
+  Search,
+  ArrowRight,
+  IdCard,
+  MapPin,
+  HeartHandshake,
+  GraduationCap,
+  Stethoscope,
+  Briefcase,
+  Zap,
+  Wheat,
+  CheckCircle2,
+  Shield,
+  BookOpen,
+  ExternalLink,
+} from "lucide-react";
+import { Link } from "@/i18n/routing";
+import { CATEGORIES } from "@/data/categories";
+import { getFeaturedServices } from "@/data/services";
+import { ServiceCard } from "@/components/services/ServiceCard";
+import { DisclaimerBadge } from "@/components/ui/DemoNoticeBanner";
+
+const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
+  IdCard,
+  MapPin,
+  HeartHandshake,
+  GraduationCap,
+  Stethoscope,
+  Briefcase,
+  Zap,
+  Wheat,
+};
+
+const CATEGORY_BG: Record<string, string> = {
+  identity: "bg-blue-50 border-blue-100 text-blue-700 hover:bg-blue-100",
+  "land-revenue": "bg-amber-50 border-amber-100 text-amber-700 hover:bg-amber-100",
+  "social-welfare": "bg-rose-50 border-rose-100 text-rose-700 hover:bg-rose-100",
+  education: "bg-violet-50 border-violet-100 text-violet-700 hover:bg-violet-100",
+  health: "bg-green-50 border-green-100 text-green-700 hover:bg-green-100",
+  business: "bg-orange-50 border-orange-100 text-orange-700 hover:bg-orange-100",
+  utilities: "bg-cyan-50 border-cyan-100 text-cyan-700 hover:bg-cyan-100",
+  agriculture: "bg-lime-50 border-lime-100 text-lime-700 hover:bg-lime-100",
+};
+
+const ICON_COLOR: Record<string, string> = {
+  identity: "text-blue-600",
+  "land-revenue": "text-amber-600",
+  "social-welfare": "text-rose-600",
+  education: "text-violet-600",
+  health: "text-green-600",
+  business: "text-orange-600",
+  utilities: "text-cyan-600",
+  agriculture: "text-lime-600",
+};
+
+interface HomePageProps {
+  params: Promise<{ locale: string }>;
+}
+
+export default async function HomePage({ params }: HomePageProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const tHome = await getTranslations({ locale, namespace: "home" });
+  const tCommon = await getTranslations({ locale, namespace: "common" });
+
+  const currentLocale = locale as "en" | "kn";
+  const featuredServices = getFeaturedServices();
+
+  const popularTerms = [
+    { label: tHome("popularIncome"), query: "income certificate" },
+    { label: tHome("popularCaste"), query: "caste certificate" },
+    { label: tHome("popularBhoomi"), query: "bhoomi rtc" },
+    { label: tHome("popularKisan"), query: "pm kisan" },
+  ];
+
+  const howItWorks = [
+    {
+      step: "1",
+      icon: Search,
+      title: tHome("step1Title"),
+      description: tHome("step1Desc"),
+    },
+    {
+      step: "2",
+      icon: BookOpen,
+      title: tHome("step2Title"),
+      description: tHome("step2Desc"),
+    },
+    {
+      step: "3",
+      icon: ExternalLink,
+      title: tHome("step3Title"),
+      description: tHome("step3Desc"),
+    },
+  ];
+
+  const trustPoints = [
+    {
+      icon: Shield,
+      title: tHome("trustCard1Title"),
+      desc: tHome("trustCard1Desc"),
+    },
+    {
+      icon: CheckCircle2,
+      title: tHome("trustCard2Title"),
+      desc: tHome("trustCard2Desc"),
+    },
+    {
+      icon: ExternalLink,
+      title: tHome("trustCard3Title"),
+      desc: tHome("trustCard3Desc"),
+    },
+  ];
+
+  // Action path for search form based on locale
+  const searchAction = locale === "kn" ? "/kn/services" : "/services";
+
+  return (
+    <div className="flex flex-col">
+      {/* ── Hero ── */}
+      <section className="relative bg-gradient-to-br from-slate-900 via-navy-900 to-slate-800 text-white overflow-hidden">
+        {/* Subtle pattern */}
+        <div
+          className="absolute inset-0 opacity-[0.03]"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+          }}
+        />
+
+        <div className="container-main relative py-20 md:py-28 lg:py-32">
+          <div className="max-w-3xl">
+            <DisclaimerBadge className="mb-6 bg-white/10 text-white/70 border-white/20" />
+
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+              {tHome("heroHeading1")}{" "}
+              <span className="text-teal-400">{tHome("heroHeading2")}</span>
+            </h1>
+            <p className="mt-5 text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl">
+              {tHome("heroSubheading")}
+            </p>
+
+            {/* Search bar */}
+            <form
+              action={searchAction}
+              method="GET"
+              className="mt-8 flex flex-col sm:flex-row gap-3 max-w-xl"
+            >
+              <div className="relative flex-1">
+                <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" />
+                <input
+                  type="search"
+                  name="q"
+                  placeholder={tCommon("searchPlaceholder")}
+                  className="w-full pl-12 pr-4 py-3.5 rounded-xl bg-white/10 backdrop-blur-sm border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-400 focus:bg-white/15 transition-all text-sm"
+                  aria-label={tCommon("searchPlaceholder")}
+                />
+              </div>
+              <button
+                type="submit"
+                className="btn-primary py-3.5 px-6 whitespace-nowrap"
+              >
+                {tCommon("searchButton")}
+              </button>
+            </form>
+
+            <p className="mt-4 text-sm text-slate-400">
+              {tHome("popular")}{" "}
+              {popularTerms.map((item, i) => (
+                <span key={item.label}>
+                  <Link
+                    href={`/services?q=${encodeURIComponent(item.query)}`}
+                    className="underline underline-offset-2 hover:text-teal-400 transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                  {i < popularTerms.length - 1 ? ", " : ""}
+                </span>
+              ))}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Service Categories ── */}
+      <section className="py-16 bg-white">
+        <div className="container-main">
+          <div className="text-center mb-10">
+            <h2 className="section-heading">{tHome("browseCategoryTitle")}</h2>
+            <p className="section-subheading">{tHome("browseCategorySub")}</p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+            {CATEGORIES.map((cat) => {
+              const IconComp = ICON_MAP[cat.icon];
+              const bgClass =
+                CATEGORY_BG[cat.id] ??
+                "bg-slate-50 border-slate-100 text-slate-700 hover:bg-slate-100";
+              const iconClass = ICON_COLOR[cat.id] ?? "text-slate-600";
+              const primaryLabel = cat.label[currentLocale];
+              const secondaryLabel =
+                currentLocale === "en" ? cat.label.kn : cat.label.en;
+
+              return (
+                <Link
+                  key={cat.id}
+                  href={`/services?category=${cat.id}`}
+                  className={`group flex flex-col items-start gap-3 p-4 sm:p-5 rounded-xl border transition-all duration-150 ${bgClass}`}
+                >
+                  {IconComp && (
+                    <span className={`${iconClass}`}>
+                      <IconComp className="w-6 h-6" />
+                    </span>
+                  )}
+                  <div>
+                    <p className="font-semibold text-sm leading-snug">
+                      {primaryLabel}
+                    </p>
+                    <p className="text-xs opacity-70 mt-0.5 hidden sm:block">
+                      {secondaryLabel}
+                    </p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Featured Services ── */}
+      <section className="py-16 bg-slate-50 border-y border-slate-200">
+        <div className="container-main">
+          <div className="flex items-end justify-between mb-10">
+            <div>
+              <h2 className="section-heading">{tHome("featuredTitle")}</h2>
+              <p className="section-subheading">{tHome("featuredSub")}</p>
+            </div>
+            <Link
+              href="/services"
+              className="hidden sm:flex items-center gap-1.5 text-sm font-medium text-teal-600 hover:text-teal-700 transition-colors"
+            >
+              {tCommon("viewAll")} <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {featuredServices.map((service) => (
+              <ServiceCard key={service.id} service={service} />
+            ))}
+          </div>
+
+          <div className="mt-6 sm:hidden">
+            <Link
+              href="/services"
+              className="btn-secondary w-full justify-center"
+            >
+              {tCommon("viewAll")} <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── How it works ── */}
+      <section className="py-16 bg-white">
+        <div className="container-main">
+          <div className="text-center mb-12">
+            <h2 className="section-heading">{tHome("howItWorksTitle")}</h2>
+            <p className="section-subheading">{tHome("howItWorksSub")}</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            {howItWorks.map(({ step, icon: Icon, title, description }) => (
+              <div
+                key={step}
+                className="flex flex-col items-center text-center gap-4"
+              >
+                <div className="relative">
+                  <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-teal-50 border border-teal-200">
+                    <Icon className="w-6 h-6 text-teal-600" />
+                  </div>
+                  <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center">
+                    {step}
+                  </span>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-slate-900 text-base">
+                    {title}
+                  </h3>
+                  <p className="text-sm text-slate-500 mt-1.5 leading-relaxed">
+                    {description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Trust section ── */}
+      <section className="py-14 bg-slate-900">
+        <div className="container-main">
+          <div className="max-w-3xl mx-auto text-center">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
+              {tHome("trustTitle")}
+            </h2>
+            <p className="text-slate-400 leading-relaxed mb-10">
+              {tHome("trustSub")}
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
+              {trustPoints.map(({ icon: Icon, title, desc }) => (
+                <div
+                  key={title}
+                  className="flex flex-col gap-3 bg-white/5 border border-white/10 rounded-xl p-5"
+                >
+                  <Icon className="w-5 h-5 text-teal-400" />
+                  <h3 className="font-semibold text-white text-sm">{title}</h3>
+                  <p className="text-xs text-slate-400 leading-relaxed">{desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

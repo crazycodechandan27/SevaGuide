@@ -189,39 +189,42 @@ export function CustomCursor() {
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 z-[9999] overflow-hidden"
     >
-      {/* Outer trailing ring */}
+      {/* Outer trailing ring (positioned at cursor center, never scaled directly) */}
       <div
         ref={ringRef}
-        className={`fixed top-0 left-0 rounded-full flex items-center justify-center will-change-transform transition-[width,height,background-color,border-color,opacity,scale] duration-200 ease-out ${
+        className={`fixed top-0 left-0 will-change-transform transition-opacity duration-200 ease-out ${
           !isVisible ? "opacity-0" : "opacity-100"
-        } ${
-          isHovering
-            ? "w-11 h-11 bg-teal-500/15 border border-teal-500/80 shadow-sm shadow-teal-500/10 backdrop-blur-[1px]"
-            : "w-8 h-8 bg-transparent border border-teal-600/45"
         }`}
-        style={{
-          scale: isPressed ? "0.86" : "1",
-        }}
       >
-        <ArrowUpRight
-          className={`w-4 h-4 text-teal-600 transition-all duration-200 ${
-            isHovering ? "opacity-100 scale-100" : "opacity-0 scale-50"
-          }`}
-          strokeWidth={2.25}
-        />
+        <div
+          className={`rounded-full flex items-center justify-center origin-center transition-[width,height,background-color,border-color,transform] duration-200 ease-out ${
+            isHovering
+              ? "w-11 h-11 bg-teal-500/15 border border-teal-500/80 shadow-sm shadow-teal-500/10 backdrop-blur-[1px]"
+              : "w-8 h-8 bg-transparent border border-teal-600/45"
+          } ${isPressed ? "scale-[0.86]" : "scale-100"}`}
+        >
+          <ArrowUpRight
+            className={`w-4 h-4 text-teal-600 transition-all duration-200 ${
+              isHovering ? "opacity-100 scale-100" : "opacity-0 scale-50"
+            }`}
+            strokeWidth={2.25}
+          />
+        </div>
       </div>
 
       {/* Inner precision dot */}
       <div
         ref={dotRef}
-        className={`fixed top-0 left-0 rounded-full bg-teal-600 will-change-transform transition-[width,height,opacity,scale] duration-150 ease-out ${
-          !isVisible || isHovering ? "opacity-0 scale-50" : "opacity-100 scale-100"
+        className={`fixed top-0 left-0 will-change-transform transition-opacity duration-150 ease-out ${
+          !isVisible || isHovering ? "opacity-0" : "opacity-100"
         }`}
-        style={{
-          width: isPressed ? "6px" : "8px",
-          height: isPressed ? "6px" : "8px",
-        }}
-      />
+      >
+        <div
+          className={`w-2 h-2 rounded-full bg-teal-600 origin-center transition-transform duration-150 ease-out ${
+            isHovering ? "scale-50" : isPressed ? "scale-75" : "scale-100"
+          }`}
+        />
+      </div>
     </div>
   );
 }

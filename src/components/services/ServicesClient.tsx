@@ -3,16 +3,18 @@
 import { useState, useEffect, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
-import { Search, X, SlidersHorizontal, LayoutGrid } from "lucide-react";
+import { Search, X, SlidersHorizontal, LayoutGrid, ArrowRight } from "lucide-react";
 import { useRouter, usePathname } from "@/i18n/routing";
 import { SERVICES, searchServices } from "@/data/services";
 import {
   getAllCategories,
   getCategoryById,
   getFeaturedCategories,
+  searchCategories,
 } from "@/data/categories";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { CategoryExplorerModal } from "@/components/services/CategoryExplorerModal";
+import { CategoryIcon } from "@/components/ui/CategoryIcon";
 import type { GovernmentService } from "@/types/service";
 import { cn } from "@/lib/utils";
 
@@ -42,6 +44,12 @@ export function ServicesClient() {
       ? [...featuredCategories, activeCategoryMeta]
       : featuredCategories;
 
+  // Matching departments/categories when searching across All Categories
+  const matchingCategories =
+    query.trim() !== "" && activeCategory === "all"
+      ? searchCategories(query)
+      : [];
+
   const applyFilters = useCallback((q: string, cat: string) => {
     let filtered = searchServices(q);
     if (cat !== "all") {
@@ -69,6 +77,11 @@ export function ServicesClient() {
     setActiveCategory("all");
   };
 
+  const handleSelectMatchedCategory = (categoryId: string) => {
+    setQuery("");
+    setActiveCategory(categoryId);
+  };
+
   const hasFilters = query.trim() !== "" || activeCategory !== "all";
 
   return (
@@ -80,7 +93,8 @@ export function ServicesClient() {
           <div className="relative max-w-xl">
             <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4.5 h-4.5 text-slate-400" />
             <input
-              type="search"
+              type="text"
+              enterKeyHint="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t("searchPlaceholder")}
@@ -150,40 +164,81 @@ export function ServicesClient() {
       </div>
 
       {/* Results */}
-      <div className="container-main py-8">
-        <div className="flex items-center justify-between mb-6">
-          <p className="text-sm text-slate-600">
-            {results.length === 0 ? (
-              t("noServicesFound")
-            ) : (
-              <span>
-                {t("servicesFound", { count: results.length })}
-                {hasFilters && (
-                  <span className="text-slate-400">
-                    {" "}
-                    {query ? t("forQuery", { query }) : ""}
-                    {activeCategory !== "all" && activeCategoryMeta
-                      ? ` ${t("inCategory", {
-                          category: activeCategoryMeta.label[locale],
-                        })}`
-                      : ""}
+      <div className="container-main py-8 space-y-8">
+        {/* Matching Departments & Categories when searching */}
+        {matchingCategories.length > 0 && (
+          <div>
+            <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3">
+              {t("matchingCategories")} ({matchingCategories.length})
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {matchingCategories.map((cat) => (
+                <button
+                  key={cat.id}
+                  onClick={() => handleSelectMatchedCategory(cat.id)}
+                  className="group flex items-start gap-3.5 p-4 rounded-xl border border-slate-200 bg-white hover:border-teal-300 hover:shadow-sm text-left transition-all"
+                >
+                  <span className="w-9 h-9 rounded-lg bg-teal-50 text-teal-700 border border-teal-100 flex items-center justify-center flex-shrink-0">
+                    <CategoryIcon name={cat.icon} className="w-4.5 h-4.5" />
                   </span>
-                )}
-              </span>
-            )}
-          </p>
-          <SlidersHorizontal className="w-4 h-4 text-slate-400" />
-        </div>
-
-        {results.length === 0 ? (
-          <EmptyState query={query} onClear={clearSearch} />
-        ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {results.map((service) => (
-              <ServiceCard key={service.id} service={service} />
-            ))}
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="font-semibold text-sm text-slate-900 group-hover:text-teal-700 truncate">
+                        {cat.label[locale]}
+                      </p>
+                      <ArrowRight className="w-3.5 h-3.5 text-slate-400 group-hover:text-teal-600 flex-shrink-0 transition-transform group-hover:translate-x-0.5" />
+                    </div>
+                    <p className="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
+                      {cat.description[locale]}
+                    </p>
+                    <span className="inline-block mt-2 text-[10px] font-medium px-2 py-0.5 rounded-full border bg-slate-50 text-slate-600 border-slate-200">
+                      {cat.kind === "department"
+                        ? t("departmentLabel")
+                        : t("categoryLabel")}
+                    </span>
+                  </div>
+                </button>
+              ))}
+            </div>
           </div>
         )}
+
+        {/* Services count & grid */}
+        <div>
+          <div className="flex items-center justify-between mb-6">
+            <p className="text-sm text-slate-600">
+              {results.length === 0 ? (
+                t("noServicesFound")
+              ) : (
+                <span>
+                  {t("servicesFound", { count: results.length })}
+                  {hasFilters && (
+                    <span className="text-slate-400">
+                      {" "}
+                      {query ? t("forQuery", { query }) : ""}
+                      {activeCategory !== "all" && activeCategoryMeta
+                        ? ` ${t("inCategory", {
+                            category: activeCategoryMeta.label[locale],
+                          })}`
+                        : ""}
+                    </span>
+                  )}
+                </span>
+              )}
+            </p>
+            <SlidersHorizontal className="w-4 h-4 text-slate-400" />
+          </div>
+
+          {results.length === 0 && matchingCategories.length === 0 ? (
+            <EmptyState query={query} onClear={clearSearch} />
+          ) : results.length > 0 ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {results.map((service) => (
+                <ServiceCard key={service.id} service={service} />
+              ))}
+            </div>
+          ) : null}
+        </div>
       </div>
 
       {/* Category Explorer Modal */}

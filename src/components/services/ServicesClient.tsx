@@ -3,11 +3,16 @@
 import { useState, useEffect, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
-import { Search, X, SlidersHorizontal } from "lucide-react";
+import { Search, X, SlidersHorizontal, LayoutGrid } from "lucide-react";
 import { useRouter, usePathname } from "@/i18n/routing";
 import { SERVICES, searchServices } from "@/data/services";
-import { CATEGORIES } from "@/data/categories";
+import {
+  getAllCategories,
+  getCategoryById,
+  getFeaturedCategories,
+} from "@/data/categories";
 import { ServiceCard } from "@/components/services/ServiceCard";
+import { CategoryExplorerModal } from "@/components/services/CategoryExplorerModal";
 import type { GovernmentService } from "@/types/service";
 import { cn } from "@/lib/utils";
 
@@ -23,17 +28,27 @@ export function ServicesClient() {
     searchParams.get("category") ?? "all"
   );
   const [results, setResults] = useState<GovernmentService[]>(SERVICES);
-
-  const applyFilters = useCallback(
-    (q: string, cat: string) => {
-      let filtered = searchServices(q);
-      if (cat !== "all") {
-        filtered = filtered.filter((s) => s.category === cat);
-      }
-      setResults(filtered);
-    },
-    []
+  const [isExplorerOpen, setIsExplorerOpen] = useState(
+    searchParams.get("showCategories") === "1"
   );
+
+  const featuredCategories = getFeaturedCategories();
+  const allCategoriesCount = getAllCategories().length;
+  const activeCategoryMeta = getCategoryById(activeCategory);
+
+  // If the user selected a non-featured category, include it in the visible chip bar
+  const visibleChips =
+    activeCategoryMeta && !activeCategoryMeta.isFeatured
+      ? [...featuredCategories, activeCategoryMeta]
+      : featuredCategories;
+
+  const applyFilters = useCallback((q: string, cat: string) => {
+    let filtered = searchServices(q);
+    if (cat !== "all") {
+      filtered = filtered.filter((s) => s.category === cat);
+    }
+    setResults(filtered);
+  }, []);
 
   useEffect(() => {
     applyFilters(query, activeCategory);
@@ -55,7 +70,6 @@ export function ServicesClient() {
   };
 
   const hasFilters = query.trim() !== "" || activeCategory !== "all";
-  const activeCategoryMeta = CATEGORIES.find((c) => c.id === activeCategory);
 
   return (
     <div>
@@ -84,39 +98,49 @@ export function ServicesClient() {
             )}
           </div>
 
-          {/* Category filters */}
-          <div className="flex items-center gap-2 overflow-x-auto py-1.5 px-1 scrollbar-none">
+          {/* Featured Category filters + View All Categories */}
+          <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
             <button
               onClick={() => setActiveCategory("all")}
               className={cn(
-                "interactive-tab flex-shrink-0 text-xs font-medium px-3.5 py-1.5 rounded-full border",
+                "flex-shrink-0 text-xs font-medium px-3 py-1.5 rounded-full border transition-all",
                 activeCategory === "all"
-                  ? "bg-slate-900 text-white border-slate-900 shadow-sm"
-                  : "bg-white text-slate-600 border-slate-200 hover:border-teal-300 hover:text-teal-700"
+                  ? "bg-slate-900 text-white border-slate-900"
+                  : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
               )}
             >
               {t("allCategories")}
             </button>
-            {CATEGORIES.map((cat) => (
+
+            {visibleChips.map((cat) => (
               <button
                 key={cat.id}
                 onClick={() =>
                   setActiveCategory(activeCategory === cat.id ? "all" : cat.id)
                 }
                 className={cn(
-                  "interactive-tab flex-shrink-0 text-xs font-medium px-3.5 py-1.5 rounded-full border whitespace-nowrap",
+                  "flex-shrink-0 text-xs font-medium px-3 py-1.5 rounded-full border transition-all whitespace-nowrap",
                   activeCategory === cat.id
-                    ? "bg-teal-600 text-white border-teal-600 shadow-sm"
-                    : "bg-white text-slate-600 border-slate-200 hover:border-teal-300 hover:text-teal-700"
+                    ? "bg-teal-600 text-white border-teal-600"
+                    : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
                 )}
               >
                 {cat.label[locale]}
               </button>
             ))}
+
+            <button
+              onClick={() => setIsExplorerOpen(true)}
+              className="flex-shrink-0 inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-full border border-teal-200 bg-teal-50 text-teal-700 hover:bg-teal-100 transition-all whitespace-nowrap"
+            >
+              <LayoutGrid className="w-3.5 h-3.5" />
+              {t("viewAllCategories", { count: allCategoriesCount })}
+            </button>
+
             {hasFilters && (
               <button
                 onClick={clearSearch}
-                className="interactive-tab flex-shrink-0 flex items-center gap-1 text-xs font-medium text-rose-600 hover:text-rose-700 px-2.5 py-1.5 ml-1 rounded-full"
+                className="flex-shrink-0 flex items-center gap-1 text-xs font-medium text-rose-600 hover:text-rose-700 px-2 py-1.5 ml-1"
               >
                 <X className="w-3.5 h-3.5" /> {t("clear")}
               </button>
@@ -161,6 +185,14 @@ export function ServicesClient() {
           </div>
         )}
       </div>
+
+      {/* Category Explorer Modal */}
+      <CategoryExplorerModal
+        open={isExplorerOpen}
+        activeCategory={activeCategory}
+        onSelectCategory={(catId) => setActiveCategory(catId)}
+        onClose={() => setIsExplorerOpen(false)}
+      />
     </div>
   );
 }

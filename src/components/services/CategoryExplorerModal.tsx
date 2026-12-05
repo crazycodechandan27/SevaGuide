@@ -77,17 +77,17 @@ export function CategoryExplorerModal({
           <div>
             <h2
               id="category-modal-title"
-              className="text-lg sm:text-xl font-bold text-slate-900"
+              className="text-lg sm:text-xl font-bold text-slate-950"
             >
               {t("categoryModalTitle")}
             </h2>
-            <p className="text-xs sm:text-sm text-slate-500 mt-1">
+            <p className="text-xs sm:text-sm text-slate-700 mt-1">
               {t("categoryModalSubtitle")}
             </p>
           </div>
           <button
             onClick={onClose}
-            className="btn-ghost p-2 -mr-2 text-slate-400 hover:text-slate-700"
+            className="btn-ghost p-2 -mr-2 text-slate-600 hover:text-slate-950"
             aria-label={t("closeModal")}
           >
             <X className="w-5 h-5" />
@@ -95,9 +95,9 @@ export function CategoryExplorerModal({
         </div>
 
         {/* Search Bar inside Modal */}
-        <div className="px-6 py-3.5 bg-slate-50 border-b border-slate-200">
+        <div className="px-6 py-3.5 bg-slate-100/70 border-b border-slate-200">
           <div className="relative">
-            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-600" />
             <input
               ref={inputRef}
               type="text"
@@ -105,13 +105,13 @@ export function CategoryExplorerModal({
               value={catQuery}
               onChange={(e) => setCatQuery(e.target.value)}
               placeholder={t("searchCategoriesPlaceholder")}
-              className="w-full pl-10 pr-10 py-2.5 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 transition-all"
+              className="w-full pl-10 pr-10 py-2.5 text-sm text-slate-950 placeholder:text-slate-500 bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-600 transition-all"
               aria-label={t("searchCategoriesPlaceholder")}
             />
             {catQuery && (
               <button
                 onClick={() => setCatQuery("")}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-600 hover:text-slate-950"
                 aria-label={t("clear")}
               >
                 <X className="w-4 h-4" />
@@ -129,8 +129,8 @@ export function CategoryExplorerModal({
               className={cn(
                 "w-full flex items-center justify-between gap-3 p-3.5 rounded-xl border text-left transition-all",
                 activeCategory === "all"
-                  ? "bg-slate-900 text-white border-slate-900 shadow-sm"
-                  : "bg-slate-50 text-slate-800 border-slate-200 hover:border-teal-300 hover:bg-teal-50/40"
+                  ? "bg-[#0b192c] text-white border-[#0b192c] shadow-sm"
+                  : "bg-slate-50 text-slate-900 border-slate-300 hover:border-teal-500 hover:bg-teal-50/40"
               )}
             >
               <div className="flex items-center gap-3">
@@ -139,7 +139,7 @@ export function CategoryExplorerModal({
                     "w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0",
                     activeCategory === "all"
                       ? "bg-white/15 text-white"
-                      : "bg-white border border-slate-200 text-teal-600"
+                      : "bg-white border border-slate-300 text-teal-700"
                   )}
                 >
                   <LayoutGrid className="w-4.5 h-4.5" />
@@ -149,7 +149,7 @@ export function CategoryExplorerModal({
                   <p
                     className={cn(
                       "text-xs",
-                      activeCategory === "all" ? "text-slate-300" : "text-slate-500"
+                      activeCategory === "all" ? "text-slate-200" : "text-slate-700"
                     )}
                   >
                     {t("allCategoriesDesc")}
@@ -162,7 +162,7 @@ export function CategoryExplorerModal({
 
           {filtered.length === 0 ? (
             <div className="py-12 text-center">
-              <p className="text-sm text-slate-500">{t("noCategoriesFound")}</p>
+              <p className="text-sm font-medium text-slate-700">{t("noCategoriesFound")}</p>
             </div>
           ) : isSearching ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -188,7 +188,7 @@ export function CategoryExplorerModal({
 
               return (
                 <div key={group.id}>
-                  <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-slate-700 mb-3">
                     {group.label[locale]}
                   </h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -236,16 +236,16 @@ function CategoryOptionCard({
       className={cn(
         "group flex items-start gap-3.5 p-3.5 rounded-xl border text-left transition-all",
         isActive
-          ? "bg-teal-50 border-teal-500 ring-1 ring-teal-500"
-          : "bg-white border-slate-200 hover:border-teal-300 hover:bg-slate-50/80"
+          ? "bg-teal-50 border-teal-600 ring-1 ring-teal-600"
+          : "bg-white border-slate-300 hover:border-teal-500 hover:bg-slate-50"
       )}
     >
       <span
         className={cn(
           "w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 transition-colors",
           isActive
-            ? "bg-teal-600 text-white"
-            : "bg-slate-100 text-slate-700 group-hover:bg-teal-50 group-hover:text-teal-700"
+            ? "bg-teal-700 text-white"
+            : "bg-slate-100 text-slate-800 group-hover:bg-teal-50 group-hover:text-teal-800"
         )}
       >
         <CategoryIcon name={category.icon} className="w-4.5 h-4.5" />
@@ -256,22 +256,22 @@ function CategoryOptionCard({
           <p
             className={cn(
               "font-semibold text-sm leading-snug truncate",
-              isActive ? "text-teal-900" : "text-slate-900"
+              isActive ? "text-teal-950" : "text-slate-950"
             )}
           >
             {category.label[locale]}
           </p>
-          {isActive && <Check className="w-4 h-4 text-teal-600 flex-shrink-0" />}
+          {isActive && <Check className="w-4 h-4 text-teal-700 flex-shrink-0" />}
         </div>
-        <p className="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
+        <p className="text-xs text-slate-700 mt-1 line-clamp-2 leading-relaxed">
           {category.description[locale]}
         </p>
         <span
           className={cn(
-            "inline-block mt-2 text-[10px] font-medium px-2 py-0.5 rounded-full border",
+            "inline-block mt-2 text-[10px] font-semibold px-2 py-0.5 rounded-full border",
             category.kind === "department"
-              ? "bg-slate-100 text-slate-600 border-slate-200"
-              : "bg-teal-50/70 text-teal-700 border-teal-200/80"
+              ? "bg-slate-100 text-slate-700 border-slate-300"
+              : "bg-teal-50 text-teal-800 border-teal-300"
           )}
         >
           {kindLabel}

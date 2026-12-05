@@ -58,21 +58,21 @@ export function Navbar() {
           className="flex items-center gap-2.5 group"
           aria-label={`${tCommon("appName")} Home`}
         >
-          <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-teal-600 to-teal-500 text-white font-bold text-sm shadow-sm">
+          <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-[#0b192c] to-teal-700 text-white font-bold text-sm shadow-sm">
             SG
           </span>
-          <span className="font-bold text-slate-900 text-lg leading-none tracking-tight">
-            Seva<span className="text-teal-600">Guide</span>
+          <span className="font-bold text-slate-950 text-lg leading-none tracking-tight">
+            Seva<span className="text-teal-700">Guide</span>
           </span>
         </Link>
 
         {/* Desktop Nav Links */}
-        <div className="hidden md:flex items-center gap-1.5">
+        <div className="hidden md:flex items-center gap-1">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="btn-ghost interactive-tab text-sm"
+              className="btn-ghost text-sm"
             >
               {link.label}
             </Link>
@@ -86,20 +86,20 @@ export function Navbar() {
             <button
               onClick={() => setLangDropdownOpen(!langDropdownOpen)}
               className={cn(
-                "interactive-tab flex items-center gap-2 text-sm font-medium px-3 py-1.5 rounded-lg border",
+                "flex items-center gap-2 text-sm font-medium px-3 py-1.5 rounded-lg border transition-all",
                 langDropdownOpen
-                  ? "bg-slate-100 border-slate-300 text-slate-900"
-                  : "bg-white border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900"
+                  ? "bg-slate-100 border-slate-400 text-slate-950"
+                  : "bg-white border-slate-300 text-slate-800 hover:bg-slate-50 hover:text-slate-950"
               )}
               aria-label={tCommon("switchLanguage")}
               aria-expanded={langDropdownOpen}
               aria-haspopup="listbox"
             >
-              <Globe className="w-4 h-4 text-teal-600" />
+              <Globe className="w-4 h-4 text-teal-700" />
               <span>{locale === "en" ? "English" : "ಕನ್ನಡ"}</span>
               <ChevronDown
                 className={cn(
-                  "w-3.5 h-3.5 text-slate-400 transition-transform duration-200",
+                  "w-3.5 h-3.5 text-slate-600 transition-transform duration-200",
                   langDropdownOpen && "rotate-180"
                 )}
               />
@@ -107,11 +107,11 @@ export function Navbar() {
 
             {langDropdownOpen && (
               <div
-                className="absolute right-0 mt-1.5 w-40 bg-white rounded-xl shadow-lg border border-slate-200 py-1.5 z-50 animate-in fade-in zoom-in-95 duration-100"
+                className="absolute right-0 mt-1.5 w-40 bg-white rounded-xl shadow-lg border border-slate-300 py-1.5 z-50 animate-in fade-in zoom-in-95 duration-100"
                 role="listbox"
                 aria-label={tCommon("language")}
               >
-                <div className="px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400 border-b border-slate-100 mb-1">
+                <div className="px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-600 border-b border-slate-200 mb-1">
                   {tCommon("language")}
                 </div>
                 <button
@@ -146,7 +146,7 @@ export function Navbar() {
             )}
           </div>
 
-          <Link href="/services" className="btn-primary interactive-tab text-sm">
+          <Link href="/services" className="btn-primary text-sm">
             {tCommon("browseServices")}
           </Link>
         </div>
@@ -182,9 +182,9 @@ export function Navbar() {
           ))}
 
           {/* Mobile Language Selector */}
-          <div className="pt-3 pb-2 border-t border-slate-100 mt-1">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 px-3 mb-2 flex items-center gap-1.5">
-              <Globe className="w-3.5 h-3.5 text-teal-600" />
+          <div className="pt-3 pb-2 border-t border-slate-200 mt-1">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-700 px-3 mb-2 flex items-center gap-1.5">
+              <Globe className="w-3.5 h-3.5 text-teal-700" />
               {tCommon("language")}
             </p>
             <div className="grid grid-cols-2 gap-2 px-2">
@@ -193,8 +193,8 @@ export function Navbar() {
                 className={cn(
                   "flex items-center justify-center gap-1.5 text-sm py-2 px-3 rounded-lg border font-medium transition-colors",
                   locale === "en"
-                    ? "bg-teal-600 border-teal-600 text-white shadow-sm"
-                    : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"
+                    ? "bg-teal-700 border-teal-700 text-white shadow-sm"
+                    : "bg-slate-50 border-slate-300 text-slate-800 hover:bg-slate-100"
                 )}
               >
                 <span>English</span>
@@ -205,8 +205,8 @@ export function Navbar() {
                 className={cn(
                   "flex items-center justify-center gap-1.5 text-sm py-2 px-3 rounded-lg border font-medium transition-colors",
                   locale === "kn"
-                    ? "bg-teal-600 border-teal-600 text-white shadow-sm"
-                    : "bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100"
+                    ? "bg-teal-700 border-teal-700 text-white shadow-sm"
+                    : "bg-slate-50 border-slate-300 text-slate-800 hover:bg-slate-100"
                 )}
               >
                 <span>ಕನ್ನಡ</span>

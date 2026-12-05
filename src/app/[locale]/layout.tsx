@@ -1,0 +1,86 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { NextIntlClientProvider, hasLocale } from "next-intl";
+import { getMessages, setRequestLocale } from "next-intl/server";
+import { routing } from "@/i18n/routing";
+import "../globals.css";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+interface LocaleLayoutProps {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+
+  const isKannada = locale === "kn";
+
+  return {
+    title: {
+      template: isKannada ? "%s | ಸೇವಾಗೈಡ್" : "%s | SevaGuide",
+      default: isKannada
+        ? "ಸೇವಾಗೈಡ್ — ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಸೇವೆಗಳ ಮಾರ್ಗದರ್ಶಿ"
+        : "SevaGuide — Karnataka Government Services Guide",
+    },
+    description: isKannada
+      ? "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಯೋಜನೆಗಳು, ಅರ್ಹತೆ, ಅಗತ್ಯ ದಾಖಲೆಗಳು ಮತ್ತು ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಅಧಿಕೃತ ವಿಧಾನವನ್ನು ತಿಳಿಸುವ ನಾಗರಿಕ ಮಾಹಿತಿ ಮಾರ್ಗದರ್ಶಿ."
+      : "SevaGuide helps citizens of Karnataka understand government services — eligibility, required documents, and how to apply through official portals. Independent guidance platform.",
+    keywords: [
+      "Karnataka",
+      "government services",
+      "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಸೇವೆಗಳು",
+      "India",
+      "citizen services",
+      "AJSK",
+      "Nadakacheri",
+      "ನಾಡಕಚೇರಿ",
+      "ಸೇವಾ ಸಿಂಧು",
+    ],
+    authors: [{ name: "SevaGuide" }],
+    openGraph: {
+      type: "website",
+      locale: isKannada ? "kn_IN" : "en_IN",
+      siteName: "SevaGuide",
+    },
+  };
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: LocaleLayoutProps) {
+  const { locale } = await params;
+
+  // Validate locale
+  if (!hasLocale(routing.locales, locale)) {
+    notFound();
+  }
+
+  // Enable static rendering
+  setRequestLocale(locale);
+
+  // Providing all messages to the client side is the easiest way to get started
+  const messages = await getMessages();
+
+  return (
+    <html lang={locale}>
+      <body className="min-h-screen flex flex-col bg-white">
+        <NextIntlClientProvider messages={messages}>
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </NextIntlClientProvider>
+      </body>
+    </html>
+  );
+}

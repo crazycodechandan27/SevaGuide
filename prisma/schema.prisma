@@ -1,0 +1,90 @@
+// Prisma schema for SevaGuide (PostgreSQL — Supabase / Neon / Local)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id           String   @id
+  slug         String   @unique
+  labelEn      String
+  labelKn      String
+  descEn       String
+  descKn       String
+  icon         String
+  color        String
+  isFeatured   Boolean  @default(false)
+  order        Int      @default(0)
+  group        String
+  kind         String   @default("category") // "category" | "department"
+  departmentEn String?
+  departmentKn String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  services GovernmentService[]
+
+  @@index([isFeatured, order])
+  @@index([group])
+}
+
+model GovernmentService {
+  id               String   @id @default(cuid())
+  slug             String   @unique
+  categoryId       String
+  category         Category @relation(fields: [categoryId], references: [id])
+
+  // Bilingual text fields
+  titleEn          String
+  titleKn          String
+  shortDescEn      String
+  shortDescKn      String
+  fullDescEn       String
+  fullDescKn       String
+
+  // Structured JSON fields matching LocalizedString arrays
+  eligibility      Json     // EligibilityCriterion[]
+  documents        Json     // ServiceDocument[]
+  applicationSteps Json     // ServiceStep[]
+  tagsEn           String[]
+  tagsKn           String[]
+
+  // Official portal & verification metadata
+  officialPortalUrl    String
+  officialPortalNameEn String
+  officialPortalNameKn String
+  sourceNameEn         String
+  sourceNameKn         String
+  sourceUrl            String
+  lastVerifiedDate     DateTime
+  isVerified           Boolean  @default(false)
+  isFeatured           Boolean  @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  feedbacks ServiceFeedback[]
+
+  @@index([categoryId])
+  @@index([isFeatured])
+  @@index([isVerified])
+}
+
+model ServiceFeedback {
+  id          String            @id @default(cuid())
+  serviceId   String
+  service     GovernmentService @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+  issueType   String            // "outdated-info" | "broken-link" | "incorrect-docs" | "other"
+  description String
+  locale      String            @default("en")
+  status      String            @default("open") // "open" | "reviewed" | "resolved"
+  createdAt   DateTime          @default(now())
+
+  @@index([serviceId])
+  @@index([status])
+}

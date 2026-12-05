@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { ServicesClient } from "@/components/services/ServicesClient";
+import { fetchAllServices } from "@/lib/services-repo";
 
 interface ServicesPageProps {
   params: Promise<{ locale: string }>;
@@ -24,6 +25,7 @@ export default async function ServicesPage({ params }: ServicesPageProps) {
   setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: "services" });
+  const initialServices = await fetchAllServices();
 
   return (
     <div className="min-h-screen bg-[#f8fafc]">
@@ -41,7 +43,7 @@ export default async function ServicesPage({ params }: ServicesPageProps) {
 
       {/* Client-side search + filter + results */}
       <Suspense fallback={<div className="container-main py-12 text-slate-700">Loading...</div>}>
-        <ServicesClient />
+        <ServicesClient initialServices={initialServices} />
       </Suspense>
     </div>
   );

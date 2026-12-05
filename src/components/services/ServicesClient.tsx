@@ -5,7 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { Search, X, SlidersHorizontal, LayoutGrid, ArrowRight } from "lucide-react";
 import { useRouter, usePathname } from "@/i18n/routing";
-import { SERVICES, searchServices } from "@/data/services";
+import { SERVICES } from "@/data/services";
 import {
   getAllCategories,
   getCategoryById,
@@ -18,7 +18,45 @@ import { CategoryIcon } from "@/components/ui/CategoryIcon";
 import type { GovernmentService } from "@/types/service";
 import { cn } from "@/lib/utils";
 
-export function ServicesClient() {
+interface ServicesClientProps {
+  initialServices?: GovernmentService[];
+}
+
+function filterServiceList(
+  list: GovernmentService[],
+  query: string,
+  catId: string
+): GovernmentService[] {
+  const q = query.toLowerCase().trim();
+  return list.filter((s) => {
+    if (catId !== "all" && s.category !== catId) return false;
+    if (!q) return true;
+    const cat = getCategoryById(s.category);
+    return (
+      s.title.en.toLowerCase().includes(q) ||
+      s.title.kn.toLowerCase().includes(q) ||
+      s.shortDescription.en.toLowerCase().includes(q) ||
+      s.shortDescription.kn.toLowerCase().includes(q) ||
+      s.fullDescription.en.toLowerCase().includes(q) ||
+      s.fullDescription.kn.toLowerCase().includes(q) ||
+      s.officialPortalName.en.toLowerCase().includes(q) ||
+      s.officialPortalName.kn.toLowerCase().includes(q) ||
+      s.source.name.en.toLowerCase().includes(q) ||
+      s.source.name.kn.toLowerCase().includes(q) ||
+      s.tags.en.some((t) => t.toLowerCase().includes(q)) ||
+      s.tags.kn.some((t) => t.toLowerCase().includes(q)) ||
+      s.category.toLowerCase().includes(q) ||
+      (cat?.label.en.toLowerCase().includes(q) ?? false) ||
+      (cat?.label.kn.toLowerCase().includes(q) ?? false) ||
+      (cat?.department?.en.toLowerCase().includes(q) ?? false) ||
+      (cat?.department?.kn.toLowerCase().includes(q) ?? false)
+    );
+  });
+}
+
+export function ServicesClient({
+  initialServices = SERVICES,
+}: ServicesClientProps) {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -29,7 +67,7 @@ export function ServicesClient() {
   const [activeCategory, setActiveCategory] = useState(
     searchParams.get("category") ?? "all"
   );
-  const [results, setResults] = useState<GovernmentService[]>(SERVICES);
+  const [results, setResults] = useState<GovernmentService[]>(initialServices);
   const [isExplorerOpen, setIsExplorerOpen] = useState(
     searchParams.get("showCategories") === "1"
   );
@@ -50,13 +88,12 @@ export function ServicesClient() {
       ? searchCategories(query)
       : [];
 
-  const applyFilters = useCallback((q: string, cat: string) => {
-    let filtered = searchServices(q);
-    if (cat !== "all") {
-      filtered = filtered.filter((s) => s.category === cat);
-    }
-    setResults(filtered);
-  }, []);
+  const applyFilters = useCallback(
+    (q: string, cat: string) => {
+      setResults(filterServiceList(initialServices, q, cat));
+    },
+    [initialServices]
+  );
 
   useEffect(() => {
     applyFilters(query, activeCategory);

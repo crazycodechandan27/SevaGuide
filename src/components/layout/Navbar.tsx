@@ -67,12 +67,12 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav Links */}
-        <div className="hidden md:flex items-center gap-1">
+        <div className="hidden md:flex items-center gap-1.5">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="btn-ghost text-sm"
+              className="btn-ghost interactive-tab text-sm"
             >
               {link.label}
             </Link>
@@ -86,7 +86,7 @@ export function Navbar() {
             <button
               onClick={() => setLangDropdownOpen(!langDropdownOpen)}
               className={cn(
-                "flex items-center gap-2 text-sm font-medium px-3 py-1.5 rounded-lg border transition-all",
+                "interactive-tab flex items-center gap-2 text-sm font-medium px-3 py-1.5 rounded-lg border",
                 langDropdownOpen
                   ? "bg-slate-100 border-slate-300 text-slate-900"
                   : "bg-white border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900"
@@ -146,7 +146,7 @@ export function Navbar() {
             )}
           </div>
 
-          <Link href="/services" className="btn-primary text-sm">
+          <Link href="/services" className="btn-primary interactive-tab text-sm">
             {tCommon("browseServices")}
           </Link>
         </div>

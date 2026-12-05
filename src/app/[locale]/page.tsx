@@ -103,10 +103,10 @@ export default async function HomePage({ params }: HomePageProps) {
   return (
     <div className="flex flex-col">
       {/* ── Hero ── */}
-      <section className="relative bg-gradient-to-br from-slate-900 via-navy-900 to-slate-800 text-white overflow-hidden">
+      <section className="relative bg-gradient-to-br from-[#0b192c] via-[#102a4c] to-[#0f3460] text-white overflow-hidden">
         {/* Subtle pattern */}
         <div
-          className="absolute inset-0 opacity-[0.03]"
+          className="absolute inset-0 opacity-[0.04]"
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
           }}
@@ -114,13 +114,13 @@ export default async function HomePage({ params }: HomePageProps) {
 
         <div className="container-main relative py-20 md:py-28 lg:py-32">
           <div className="max-w-3xl">
-            <DisclaimerBadge className="mb-6 bg-white/10 text-white/70 border-white/20" />
+            <DisclaimerBadge className="mb-6 bg-white/15 text-white border-white/30" />
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-white">
               {tHome("heroHeading1")}{" "}
-              <span className="text-teal-400">{tHome("heroHeading2")}</span>
+              <span className="text-teal-300">{tHome("heroHeading2")}</span>
             </h1>
-            <p className="mt-5 text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl">
+            <p className="mt-5 text-lg sm:text-xl text-slate-100 leading-relaxed max-w-2xl">
               {tHome("heroSubheading")}
             </p>
 
@@ -131,30 +131,31 @@ export default async function HomePage({ params }: HomePageProps) {
               className="mt-8 flex flex-col sm:flex-row gap-3 max-w-xl"
             >
               <div className="relative flex-1">
-                <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" />
+                <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-200" />
                 <input
-                  type="search"
+                  type="text"
+                  enterKeyHint="search"
                   name="q"
                   placeholder={tCommon("searchPlaceholder")}
-                  className="w-full pl-12 pr-4 py-3.5 rounded-xl bg-white/10 backdrop-blur-sm border border-white/20 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-400 focus:bg-white/15 transition-all text-sm"
+                  className="w-full pl-12 pr-4 py-3.5 rounded-xl bg-white/15 backdrop-blur-sm border border-white/30 text-white placeholder-slate-200 focus:outline-none focus:ring-2 focus:ring-teal-300 focus:bg-white/20 transition-all text-sm sm:text-base"
                   aria-label={tCommon("searchPlaceholder")}
                 />
               </div>
               <button
                 type="submit"
-                className="btn-primary py-3.5 px-6 whitespace-nowrap"
+                className="btn-primary bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold py-3.5 px-6 whitespace-nowrap"
               >
                 {tCommon("searchButton")}
               </button>
             </form>
 
-            <p className="mt-4 text-sm text-slate-400">
+            <p className="mt-4 text-sm text-slate-200">
               {tHome("popular")}{" "}
               {popularTerms.map((item, i) => (
                 <span key={item.label}>
                   <Link
                     href={`/services?q=${encodeURIComponent(item.query)}`}
-                    className="underline underline-offset-2 hover:text-teal-400 transition-colors"
+                    className="underline underline-offset-2 text-teal-200 hover:text-white transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -197,7 +198,7 @@ export default async function HomePage({ params }: HomePageProps) {
                     <p className="font-semibold text-sm leading-snug">
                       {primaryLabel}
                     </p>
-                    <p className="text-xs opacity-70 mt-0.5 hidden sm:block">
+                    <p className="text-xs opacity-90 mt-0.5 hidden sm:block">
                       {secondaryLabel}
                     </p>
                   </div>
@@ -275,10 +276,10 @@ export default async function HomePage({ params }: HomePageProps) {
                   </span>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-slate-900 text-base">
+                  <h3 className="font-semibold text-slate-950 text-base">
                     {title}
                   </h3>
-                  <p className="text-sm text-slate-500 mt-1.5 leading-relaxed">
+                  <p className="text-sm text-slate-700 mt-1.5 leading-relaxed">
                     {description}
                   </p>
                 </div>
@@ -289,24 +290,24 @@ export default async function HomePage({ params }: HomePageProps) {
       </section>
 
       {/* ── Trust section ── */}
-      <section className="py-14 bg-slate-900">
+      <section className="py-14 bg-[#0b192c]">
         <div className="container-main">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
               {tHome("trustTitle")}
             </h2>
-            <p className="text-slate-400 leading-relaxed mb-10">
+            <p className="text-slate-200 leading-relaxed mb-10">
               {tHome("trustSub")}
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
               {trustPoints.map(({ icon: Icon, title, desc }) => (
                 <div
                   key={title}
-                  className="flex flex-col gap-3 bg-white/5 border border-white/10 rounded-xl p-5"
+                  className="flex flex-col gap-3 bg-white/10 border border-white/20 rounded-xl p-5"
                 >
-                  <Icon className="w-5 h-5 text-teal-400" />
+                  <Icon className="w-5 h-5 text-teal-300" />
                   <h3 className="font-semibold text-white text-sm">{title}</h3>
-                  <p className="text-xs text-slate-400 leading-relaxed">{desc}</p>
+                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">{desc}</p>
                 </div>
               ))}
             </div>

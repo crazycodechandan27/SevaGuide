@@ -1,0 +1,195 @@
+"use client";
+
+import { useState, useEffect, useCallback } from "react";
+import { useSearchParams } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import { Search, X, SlidersHorizontal } from "lucide-react";
+import { useRouter, usePathname } from "@/i18n/routing";
+import { SERVICES, searchServices } from "@/data/services";
+import { CATEGORIES } from "@/data/categories";
+import { ServiceCard } from "@/components/services/ServiceCard";
+import type { GovernmentService } from "@/types/service";
+import { cn } from "@/lib/utils";
+
+export function ServicesClient() {
+  const router = useRouter();
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const locale = useLocale() as "en" | "kn";
+  const t = useTranslations("services");
+
+  const [query, setQuery] = useState(searchParams.get("q") ?? "");
+  const [activeCategory, setActiveCategory] = useState(
+    searchParams.get("category") ?? "all"
+  );
+  const [results, setResults] = useState<GovernmentService[]>(SERVICES);
+
+  const applyFilters = useCallback(
+    (q: string, cat: string) => {
+      let filtered = searchServices(q);
+      if (cat !== "all") {
+        filtered = filtered.filter((s) => s.category === cat);
+      }
+      setResults(filtered);
+    },
+    []
+  );
+
+  useEffect(() => {
+    applyFilters(query, activeCategory);
+  }, [query, activeCategory, applyFilters]);
+
+  // Sync URL on filter change, preserving locale
+  useEffect(() => {
+    const params = new URLSearchParams();
+    if (query) params.set("q", query);
+    if (activeCategory !== "all") params.set("category", activeCategory);
+    const qs = params.toString();
+    const target = qs ? `${pathname}?${qs}` : pathname;
+    router.replace(target, { scroll: false });
+  }, [query, activeCategory, pathname, router]);
+
+  const clearSearch = () => {
+    setQuery("");
+    setActiveCategory("all");
+  };
+
+  const hasFilters = query.trim() !== "" || activeCategory !== "all";
+  const activeCategoryMeta = CATEGORIES.find((c) => c.id === activeCategory);
+
+  return (
+    <div>
+      {/* Search & filter bar */}
+      <div className="bg-white border-b border-slate-200 sticky top-16 z-30">
+        <div className="container-main py-4 flex flex-col gap-3">
+          {/* Search input */}
+          <div className="relative max-w-xl">
+            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4.5 h-4.5 text-slate-400" />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={t("searchPlaceholder")}
+              className="w-full pl-10 pr-10 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-400 focus:bg-white transition-all"
+              aria-label={t("searchPlaceholder")}
+            />
+            {query && (
+              <button
+                onClick={() => setQuery("")}
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+                aria-label={t("clear")}
+              >
+                <X className="w-4 h-4" />
+              </button>
+            )}
+          </div>
+
+          {/* Category filters */}
+          <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
+            <button
+              onClick={() => setActiveCategory("all")}
+              className={cn(
+                "flex-shrink-0 text-xs font-medium px-3 py-1.5 rounded-full border transition-all",
+                activeCategory === "all"
+                  ? "bg-slate-900 text-white border-slate-900"
+                  : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
+              )}
+            >
+              {t("allCategories")}
+            </button>
+            {CATEGORIES.map((cat) => (
+              <button
+                key={cat.id}
+                onClick={() =>
+                  setActiveCategory(activeCategory === cat.id ? "all" : cat.id)
+                }
+                className={cn(
+                  "flex-shrink-0 text-xs font-medium px-3 py-1.5 rounded-full border transition-all whitespace-nowrap",
+                  activeCategory === cat.id
+                    ? "bg-teal-600 text-white border-teal-600"
+                    : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
+                )}
+              >
+                {cat.label[locale]}
+              </button>
+            ))}
+            {hasFilters && (
+              <button
+                onClick={clearSearch}
+                className="flex-shrink-0 flex items-center gap-1 text-xs font-medium text-rose-600 hover:text-rose-700 px-2 py-1.5 ml-1"
+              >
+                <X className="w-3.5 h-3.5" /> {t("clear")}
+              </button>
+            )}
+          </div>
+        </div>
+      </div>
+
+      {/* Results */}
+      <div className="container-main py-8">
+        <div className="flex items-center justify-between mb-6">
+          <p className="text-sm text-slate-600">
+            {results.length === 0 ? (
+              t("noServicesFound")
+            ) : (
+              <span>
+                {t("servicesFound", { count: results.length })}
+                {hasFilters && (
+                  <span className="text-slate-400">
+                    {" "}
+                    {query ? t("forQuery", { query }) : ""}
+                    {activeCategory !== "all" && activeCategoryMeta
+                      ? ` ${t("inCategory", {
+                          category: activeCategoryMeta.label[locale],
+                        })}`
+                      : ""}
+                  </span>
+                )}
+              </span>
+            )}
+          </p>
+          <SlidersHorizontal className="w-4 h-4 text-slate-400" />
+        </div>
+
+        {results.length === 0 ? (
+          <EmptyState query={query} onClear={clearSearch} />
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {results.map((service) => (
+              <ServiceCard key={service.id} service={service} />
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function EmptyState({
+  query,
+  onClear,
+}: {
+  query: string;
+  onClear: () => void;
+}) {
+  const t = useTranslations("services");
+
+  return (
+    <div className="flex flex-col items-center justify-center py-20 text-center gap-4">
+      <div className="w-16 h-16 rounded-2xl bg-slate-100 flex items-center justify-center">
+        <Search className="w-7 h-7 text-slate-400" />
+      </div>
+      <div>
+        <h3 className="font-semibold text-slate-900 text-lg">
+          {query ? t("noServicesFoundFor", { query }) : t("noServicesFound")}
+        </h3>
+        <p className="text-slate-500 text-sm mt-1 max-w-xs">
+          {t("emptyHint")}
+        </p>
+      </div>
+      <button onClick={onClear} className="btn-secondary text-sm">
+        {t("clearFilters")}
+      </button>
+    </div>
+  );
+}

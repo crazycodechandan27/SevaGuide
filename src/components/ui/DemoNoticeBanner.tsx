@@ -16,12 +16,12 @@ export function DemoNoticeBanner({ variant = "full", className }: DemoNoticeBann
     return (
       <div
         className={cn(
-          "flex items-start gap-2 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2.5",
+          "flex items-start gap-2 bg-amber-50 border border-amber-300 rounded-lg px-3 py-2.5",
           className
         )}
       >
-        <Info className="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" />
-        <p className="text-xs text-amber-800 leading-relaxed">
+        <Info className="w-4 h-4 text-amber-700 flex-shrink-0 mt-0.5" />
+        <p className="text-xs text-amber-950 leading-relaxed font-medium">
           {t("demoNoticeCompact")}
         </p>
       </div>
@@ -31,14 +31,14 @@ export function DemoNoticeBanner({ variant = "full", className }: DemoNoticeBann
   return (
     <div
       className={cn(
-        "flex items-start gap-3 bg-amber-50 border border-amber-200 rounded-xl px-4 py-4",
+        "flex items-start gap-3 bg-amber-50 border border-amber-300 rounded-xl px-4 py-4",
         className
       )}
     >
-      <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
+      <AlertTriangle className="w-5 h-5 text-amber-700 flex-shrink-0 mt-0.5" />
       <div>
-        <p className="text-sm font-semibold text-amber-900">{t("demoNoticeFullTitle")}</p>
-        <p className="text-sm text-amber-800 mt-1 leading-relaxed">
+        <p className="text-sm font-bold text-amber-950">{t("demoNoticeFullTitle")}</p>
+        <p className="text-sm text-amber-900 mt-1 leading-relaxed">
           {t("demoNoticeFullText")}
         </p>
       </div>
@@ -56,7 +56,7 @@ export function DisclaimerBadge({ className }: DisclaimerBadgeProps) {
   return (
     <div
       className={cn(
-        "inline-flex items-center gap-1.5 bg-slate-100 text-slate-600 text-xs px-3 py-1.5 rounded-full border border-slate-200",
+        "inline-flex items-center gap-1.5 bg-slate-100 text-slate-800 text-xs font-medium px-3 py-1.5 rounded-full border border-slate-300",
         className
       )}
     >

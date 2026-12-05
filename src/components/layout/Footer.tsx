@@ -48,12 +48,12 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-slate-900 text-slate-300">
+    <footer className="bg-[#0b192c] text-slate-100">
       {/* Disclaimer banner */}
-      <div className="bg-amber-900/40 border-b border-amber-800/40">
-        <div className="container-main py-3 flex items-start gap-3">
-          <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
-          <p className="text-xs text-amber-200/90 leading-relaxed">
+      <div className="bg-amber-950/80 border-b border-amber-700/60">
+        <div className="container-main py-3.5 flex items-start gap-3">
+          <AlertTriangle className="w-4 h-4 text-amber-300 flex-shrink-0 mt-0.5" />
+          <p className="text-xs sm:text-sm text-amber-100 leading-relaxed">
             {tCommon("independentNotice")}
           </p>
         </div>
@@ -68,13 +68,13 @@ export function Footer() {
                 SG
               </span>
               <span className="font-bold text-white text-base">
-                Seva<span className="text-teal-400">Guide</span>
+                Seva<span className="text-teal-300">Guide</span>
               </span>
             </Link>
-            <p className="text-sm text-slate-400 leading-relaxed max-w-xs">
+            <p className="text-sm text-slate-200 leading-relaxed max-w-xs">
               {tFooter("brandDescription")}
             </p>
-            <p className="text-xs text-slate-500 mt-4 font-kannada">
+            <p className="text-xs text-teal-300 mt-4 font-kannada font-medium">
               {tFooter("kannadaTagline")}
             </p>
           </div>
@@ -82,7 +82,7 @@ export function Footer() {
           {/* Nav columns */}
           {footerGroups.map((group) => (
             <div key={group.heading}>
-              <h3 className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">
+              <h3 className="text-xs font-bold text-teal-300 uppercase tracking-wider mb-4">
                 {group.heading}
               </h3>
               <ul className="space-y-2.5">
@@ -93,15 +93,15 @@ export function Footer() {
                         href={link.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm text-slate-400 hover:text-teal-400 transition-colors inline-flex items-center gap-1"
+                        className="text-sm text-slate-200 hover:text-teal-300 transition-colors inline-flex items-center gap-1"
                       >
                         {link.label}
-                        <ExternalLink className="w-3 h-3 opacity-60" />
+                        <ExternalLink className="w-3 h-3 opacity-80" />
                       </a>
                     ) : (
                       <Link
                         href={link.href}
-                        className="text-sm text-slate-400 hover:text-teal-400 transition-colors"
+                        className="text-sm text-slate-200 hover:text-teal-300 transition-colors"
                       >
                         {link.label}
                       </Link>
@@ -113,11 +113,11 @@ export function Footer() {
           ))}
         </div>
 
-        <div className="mt-12 pt-6 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-          <p className="text-xs text-slate-500">
+        <div className="mt-12 pt-6 border-t border-slate-700/70 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+          <p className="text-xs text-slate-300">
             {tCommon("copyright", { year: new Date().getFullYear() })}
           </p>
-          <p className="text-xs text-slate-600">
+          <p className="text-xs text-slate-300">
             {tCommon("accuracyNotice")}
           </p>
         </div>

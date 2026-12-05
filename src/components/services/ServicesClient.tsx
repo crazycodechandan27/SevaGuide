@@ -85,14 +85,14 @@ export function ServicesClient() {
           </div>
 
           {/* Category filters */}
-          <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
+          <div className="flex items-center gap-2 overflow-x-auto py-1.5 px-1 scrollbar-none">
             <button
               onClick={() => setActiveCategory("all")}
               className={cn(
-                "flex-shrink-0 text-xs font-medium px-3 py-1.5 rounded-full border transition-all",
+                "interactive-tab flex-shrink-0 text-xs font-medium px-3.5 py-1.5 rounded-full border",
                 activeCategory === "all"
-                  ? "bg-slate-900 text-white border-slate-900"
-                  : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
+                  ? "bg-slate-900 text-white border-slate-900 shadow-sm"
+                  : "bg-white text-slate-600 border-slate-200 hover:border-teal-300 hover:text-teal-700"
               )}
             >
               {t("allCategories")}
@@ -104,10 +104,10 @@ export function ServicesClient() {
                   setActiveCategory(activeCategory === cat.id ? "all" : cat.id)
                 }
                 className={cn(
-                  "flex-shrink-0 text-xs font-medium px-3 py-1.5 rounded-full border transition-all whitespace-nowrap",
+                  "interactive-tab flex-shrink-0 text-xs font-medium px-3.5 py-1.5 rounded-full border whitespace-nowrap",
                   activeCategory === cat.id
-                    ? "bg-teal-600 text-white border-teal-600"
-                    : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
+                    ? "bg-teal-600 text-white border-teal-600 shadow-sm"
+                    : "bg-white text-slate-600 border-slate-200 hover:border-teal-300 hover:text-teal-700"
                 )}
               >
                 {cat.label[locale]}
@@ -116,7 +116,7 @@ export function ServicesClient() {
             {hasFilters && (
               <button
                 onClick={clearSearch}
-                className="flex-shrink-0 flex items-center gap-1 text-xs font-medium text-rose-600 hover:text-rose-700 px-2 py-1.5 ml-1"
+                className="interactive-tab flex-shrink-0 flex items-center gap-1 text-xs font-medium text-rose-600 hover:text-rose-700 px-2.5 py-1.5 ml-1 rounded-full"
               >
                 <X className="w-3.5 h-3.5" /> {t("clear")}
               </button>

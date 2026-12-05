@@ -1,4 +1,5 @@
 import type { GovernmentService } from "@/types/service";
+import { getCategoryById } from "@/data/categories";
 
 // IMPORTANT: The information below is DEMONSTRATION CONTENT ONLY.
 // It has not been verified against official Karnataka government sources.
@@ -1235,19 +1236,32 @@ export function getServicesByCategory(category: string): GovernmentService[] {
 }
 
 /**
- * Searches services across both English and Kannada fields so queries in either language return matches.
+ * Searches services across both English and Kannada fields (including full description,
+ * portal/source names, and associated category/department labels) so queries in either language return matches.
  */
 export function searchServices(query: string): GovernmentService[] {
   const q = query.toLowerCase().trim();
   if (!q) return SERVICES;
-  return SERVICES.filter(
-    (s) =>
+  return SERVICES.filter((s) => {
+    const cat = getCategoryById(s.category);
+    return (
       s.title.en.toLowerCase().includes(q) ||
       s.title.kn.toLowerCase().includes(q) ||
       s.shortDescription.en.toLowerCase().includes(q) ||
       s.shortDescription.kn.toLowerCase().includes(q) ||
+      s.fullDescription.en.toLowerCase().includes(q) ||
+      s.fullDescription.kn.toLowerCase().includes(q) ||
+      s.officialPortalName.en.toLowerCase().includes(q) ||
+      s.officialPortalName.kn.toLowerCase().includes(q) ||
+      s.source.name.en.toLowerCase().includes(q) ||
+      s.source.name.kn.toLowerCase().includes(q) ||
       s.tags.en.some((t) => t.toLowerCase().includes(q)) ||
       s.tags.kn.some((t) => t.toLowerCase().includes(q)) ||
-      s.category.toLowerCase().includes(q)
-  );
+      s.category.toLowerCase().includes(q) ||
+      (cat?.label.en.toLowerCase().includes(q) ?? false) ||
+      (cat?.label.kn.toLowerCase().includes(q) ?? false) ||
+      (cat?.department?.en.toLowerCase().includes(q) ?? false) ||
+      (cat?.department?.kn.toLowerCase().includes(q) ?? false)
+    );
+  });
 }

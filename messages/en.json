@@ -80,6 +80,7 @@
     "categoryLabel": "Category",
     "closeModal": "Close",
     "allCategoriesDesc": "Show services from every department and category",
+    "matchingCategories": "Matching Departments & Categories",
     "clear": "Clear",
     "clearFilters": "Clear filters",
     "servicesFound": "{count, plural, =1 {1 service found} other {# services found}}",

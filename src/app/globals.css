@@ -37,7 +37,7 @@
   }
 
   .card {
-    @apply bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow duration-200;
+    @apply bg-white rounded-xl border border-slate-200 shadow-sm;
   }
 
   .section-heading {
@@ -55,5 +55,146 @@
 
   .badge-teal {
     @apply inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-200;
+  }
+
+  /* Interactive card/tab forward-zoom animation aligned with SevaGuide navy & teal theme */
+  .interactive-card-lift {
+    --seva-spring: linear(0, 0.28 12%, 0.74 30%, 0.99 48%, 1.03 64%, 1.01 80%, 1);
+    position: relative;
+    /* Mandatory base identity transforms to prevent stacking-context shifts on hover */
+    translate: 0 0;
+    scale: 1;
+    transition:
+      box-shadow 260ms ease-out,
+      border-color 220ms ease-out,
+      background-color 220ms ease-out;
+  }
+
+  .interactive-card-lift:hover,
+  .interactive-card-lift:focus-visible {
+    z-index: 10;
+    box-shadow:
+      0 18px 34px -12px rgba(15, 23, 42, 0.14),
+      0 8px 18px -6px rgba(13, 148, 136, 0.18);
+  }
+
+  .interactive-tab {
+    --seva-spring: linear(0, 0.28 12%, 0.74 30%, 0.99 48%, 1.03 64%, 1.01 80%, 1);
+    translate: 0 0;
+    scale: 1;
+    transition:
+      color 180ms ease-out,
+      background-color 180ms ease-out,
+      border-color 180ms ease-out,
+      box-shadow 220ms ease-out;
+  }
+
+  .interactive-tab:hover,
+  .interactive-tab:focus-visible {
+    box-shadow: 0 8px 18px -8px rgba(13, 148, 136, 0.24);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .interactive-card-lift {
+      will-change: translate, scale;
+      /* Standard fallback before modern linear() spring override */
+      transition:
+        translate 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        scale 320ms cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 260ms ease-out,
+        border-color 220ms ease-out,
+        background-color 220ms ease-out;
+      transition-timing-function:
+        var(--seva-spring),
+        var(--seva-spring),
+        ease-out,
+        ease-out,
+        ease-out;
+    }
+
+    @supports not (translate: 0px) {
+      .interactive-card-lift {
+        transform: translateY(0) scale(1);
+        transition:
+          transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 260ms ease-out,
+          border-color 220ms ease-out,
+          background-color 220ms ease-out;
+      }
+
+      .interactive-card-lift:hover,
+      .interactive-card-lift:focus-visible {
+        transform: translateY(-6px) scale(1.035);
+      }
+
+      .interactive-card-lift:active {
+        transform: translateY(-2px) scale(0.99);
+      }
+    }
+
+    @supports (translate: 0px) {
+      .interactive-card-lift:hover,
+      .interactive-card-lift:focus-visible {
+        translate: 0 -6px;
+        scale: 1.035;
+      }
+
+      .interactive-card-lift:active {
+        translate: 0 -2px;
+        scale: 0.99;
+      }
+    }
+
+    .interactive-tab {
+      will-change: translate, scale;
+      transition:
+        translate 260ms cubic-bezier(0.22, 1, 0.36, 1),
+        scale 260ms cubic-bezier(0.22, 1, 0.36, 1),
+        color 180ms ease-out,
+        background-color 180ms ease-out,
+        border-color 180ms ease-out,
+        box-shadow 220ms ease-out;
+      transition-timing-function:
+        var(--seva-spring),
+        var(--seva-spring),
+        ease-out,
+        ease-out,
+        ease-out,
+        ease-out;
+    }
+
+    @supports not (translate: 0px) {
+      .interactive-tab {
+        transform: translateY(0) scale(1);
+        transition:
+          transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+          color 180ms ease-out,
+          background-color 180ms ease-out,
+          border-color 180ms ease-out,
+          box-shadow 220ms ease-out;
+      }
+
+      .interactive-tab:hover,
+      .interactive-tab:focus-visible {
+        transform: translateY(-2px) scale(1.05);
+      }
+
+      .interactive-tab:active {
+        transform: translateY(0) scale(0.97);
+      }
+    }
+
+    @supports (translate: 0px) {
+      .interactive-tab:hover,
+      .interactive-tab:focus-visible {
+        translate: 0 -2px;
+        scale: 1.05;
+      }
+
+      .interactive-tab:active {
+        translate: 0 0;
+        scale: 0.97;
+      }
+    }
   }
 }

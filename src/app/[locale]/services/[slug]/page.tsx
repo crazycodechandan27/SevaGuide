@@ -64,22 +64,22 @@ export default async function ServiceDetailPage({
     currentLocale === "en" ? service.title.kn : service.title.en;
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen bg-[#f8fafc]">
       {/* Breadcrumb */}
       <div className="bg-white border-b border-slate-200">
-        <div className="container-main py-3 flex items-center gap-2 text-sm text-slate-500">
-          <Link href="/" className="hover:text-slate-900 transition-colors">
+        <div className="container-main py-3 flex items-center gap-2 text-sm text-slate-700">
+          <Link href="/" className="hover:text-teal-700 font-medium transition-colors">
             {tDetail("home")}
           </Link>
-          <ChevronRight className="w-4 h-4 text-slate-300" />
+          <ChevronRight className="w-4 h-4 text-slate-500" />
           <Link
             href="/services"
-            className="hover:text-slate-900 transition-colors"
+            className="hover:text-teal-700 font-medium transition-colors"
           >
             {tDetail("services")}
           </Link>
-          <ChevronRight className="w-4 h-4 text-slate-300" />
-          <span className="text-slate-800 font-medium truncate">
+          <ChevronRight className="w-4 h-4 text-slate-500" />
+          <span className="text-slate-950 font-semibold truncate">
             {primaryTitle}
           </span>
         </div>
@@ -89,7 +89,7 @@ export default async function ServiceDetailPage({
         {/* Back button */}
         <Link
           href="/services"
-          className="inline-flex items-center gap-1.5 text-sm text-slate-500 hover:text-slate-800 transition-colors mb-6"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-700 hover:text-slate-950 transition-colors mb-6"
         >
           <ArrowLeft className="w-4 h-4" /> {tCommon("backToServices")}
         </Link>
@@ -98,7 +98,7 @@ export default async function ServiceDetailPage({
           {/* ── Main content ── */}
           <div className="lg:col-span-2 flex flex-col gap-6">
             {/* Service header */}
-            <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-6">
+            <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-6">
               <div className="flex items-start justify-between gap-4 flex-wrap">
                 <div>
                   {category && (
@@ -106,38 +106,38 @@ export default async function ServiceDetailPage({
                       {category.label[currentLocale]}
                     </span>
                   )}
-                  <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">
+                  <h1 className="text-2xl sm:text-3xl font-bold text-slate-950 leading-tight">
                     {primaryTitle}
                   </h1>
                   {secondaryTitle && (
-                    <p className="text-slate-400 mt-1 text-base">
+                    <p className="text-slate-700 font-medium mt-1 text-base">
                       {secondaryTitle}
                     </p>
                   )}
                 </div>
               </div>
-              <p className="mt-4 text-slate-600 leading-relaxed">
+              <p className="mt-4 text-slate-800 leading-relaxed">
                 {service.fullDescription[currentLocale]}
               </p>
               <DemoNoticeBanner variant="compact" className="mt-5" />
             </div>
 
             {/* Eligibility */}
-            <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-6">
-              <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-900 mb-4">
-                <CheckCircle2 className="w-5 h-5 text-teal-600" />
+            <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-6">
+              <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-950 mb-4">
+                <CheckCircle2 className="w-5 h-5 text-teal-700" />
                 {tDetail("eligibility")}
               </h2>
               <div className="flex flex-col gap-3">
                 {service.eligibility.map((item, i) => (
                   <div
                     key={i}
-                    className="flex flex-col sm:flex-row gap-1 sm:gap-4 py-3 border-b border-slate-100 last:border-0 last:pb-0"
+                    className="flex flex-col sm:flex-row gap-1 sm:gap-4 py-3 border-b border-slate-200 last:border-0 last:pb-0"
                   >
-                    <span className="text-sm font-semibold text-slate-700 sm:w-48 flex-shrink-0">
+                    <span className="text-sm font-semibold text-slate-900 sm:w-48 flex-shrink-0">
                       {item.label[currentLocale]}
                     </span>
-                    <span className="text-sm text-slate-600 leading-relaxed">
+                    <span className="text-sm text-slate-800 leading-relaxed">
                       {item.description[currentLocale]}
                     </span>
                   </div>
@@ -146,23 +146,23 @@ export default async function ServiceDetailPage({
             </div>
 
             {/* Required Documents */}
-            <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-6">
-              <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-900 mb-4">
-                <FileText className="w-5 h-5 text-teal-600" />
+            <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-6">
+              <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-950 mb-4">
+                <FileText className="w-5 h-5 text-teal-700" />
                 {tDetail("requiredDocuments")}
               </h2>
               <ul className="flex flex-col gap-3">
                 {service.documents.map((doc, i) => (
                   <li key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 w-6 h-6 rounded-full bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center text-xs font-bold flex-shrink-0">
+                    <span className="mt-0.5 w-6 h-6 rounded-full bg-teal-50 border border-teal-300 text-teal-800 flex items-center justify-center text-xs font-bold flex-shrink-0">
                       {i + 1}
                     </span>
                     <div>
-                      <p className="text-sm font-medium text-slate-800">
+                      <p className="text-sm font-semibold text-slate-900">
                         {doc.name[currentLocale]}
                       </p>
                       {doc.notes && (
-                        <p className="text-xs text-slate-500 mt-0.5">
+                        <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
                           {doc.notes[currentLocale]}
                         </p>
                       )}
@@ -173,9 +173,9 @@ export default async function ServiceDetailPage({
             </div>
 
             {/* Application Steps */}
-            <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-6">
-              <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-900 mb-5">
-                <ClipboardList className="w-5 h-5 text-teal-600" />
+            <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-6">
+              <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-950 mb-5">
+                <ClipboardList className="w-5 h-5 text-teal-700" />
                 {tDetail("howToApply")}
               </h2>
               <ol className="relative flex flex-col gap-0">
@@ -186,16 +186,16 @@ export default async function ServiceDetailPage({
                   >
                     {/* Connecting line */}
                     {i < service.applicationSteps.length - 1 && (
-                      <div className="absolute left-4 top-8 bottom-0 w-px bg-slate-200" />
+                      <div className="absolute left-4 top-8 bottom-0 w-px bg-slate-300" />
                     )}
-                    <span className="relative z-10 w-8 h-8 rounded-full bg-teal-600 text-white text-sm font-bold flex items-center justify-center flex-shrink-0">
+                    <span className="relative z-10 w-8 h-8 rounded-full bg-teal-700 text-white text-sm font-bold flex items-center justify-center flex-shrink-0">
                       {step.step}
                     </span>
                     <div className="pt-1">
-                      <p className="font-semibold text-slate-900 text-sm">
+                      <p className="font-semibold text-slate-950 text-sm">
                         {step.title[currentLocale]}
                       </p>
-                      <p className="text-sm text-slate-500 mt-1 leading-relaxed">
+                      <p className="text-sm text-slate-700 mt-1 leading-relaxed">
                         {step.description[currentLocale]}
                       </p>
                     </div>
@@ -208,18 +208,18 @@ export default async function ServiceDetailPage({
           {/* ── Sidebar ── */}
           <div className="flex flex-col gap-5">
             {/* Apply CTA */}
-            <div className="bg-gradient-to-br from-teal-600 to-teal-700 rounded-xl p-5 text-white shadow-sm">
+            <div className="bg-gradient-to-br from-[#0b192c] to-teal-800 rounded-xl p-5 text-white shadow-sm">
               <h3 className="font-semibold text-base">
                 {tCommon("applyOnPortal")}
               </h3>
-              <p className="text-teal-100 text-sm mt-1 mb-4 leading-relaxed">
+              <p className="text-slate-100 text-sm mt-1 mb-4 leading-relaxed">
                 {tCommon("guidanceOnlyNotice")}
               </p>
               <a
                 href={service.officialPortalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 bg-white text-teal-700 font-semibold text-sm px-4 py-2.5 rounded-lg hover:bg-teal-50 transition-colors w-full"
+                className="flex items-center justify-center gap-2 bg-white text-teal-900 font-bold text-sm px-4 py-2.5 rounded-lg hover:bg-teal-50 transition-colors w-full"
               >
                 {service.officialPortalName[currentLocale]}
                 <ExternalLink className="w-4 h-4" />
@@ -227,39 +227,39 @@ export default async function ServiceDetailPage({
             </div>
 
             {/* Source & verification */}
-            <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
-              <h3 className="flex items-center gap-2 text-sm font-semibold text-slate-700 mb-3">
-                <Info className="w-4 h-4 text-slate-400" />
+            <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-5">
+              <h3 className="flex items-center gap-2 text-sm font-semibold text-slate-900 mb-3">
+                <Info className="w-4 h-4 text-teal-700" />
                 {tDetail("sourceInformation")}
               </h3>
               <div className="flex flex-col gap-2.5">
                 <div>
-                  <p className="text-xs text-slate-500 uppercase tracking-wider mb-0.5">
+                  <p className="text-xs font-semibold text-slate-600 uppercase tracking-wider mb-0.5">
                     {tCommon("source")}
                   </p>
-                  <p className="text-sm text-slate-700">
+                  <p className="text-sm font-medium text-slate-800">
                     {service.source.name[currentLocale]}
                   </p>
                 </div>
                 <div>
-                  <p className="text-xs text-slate-500 uppercase tracking-wider mb-0.5">
+                  <p className="text-xs font-semibold text-slate-600 uppercase tracking-wider mb-0.5">
                     {tDetail("officialUrl")}
                   </p>
                   <a
                     href={service.source.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm text-teal-600 hover:text-teal-700 inline-flex items-center gap-1 break-all"
+                    className="text-sm font-medium text-teal-700 hover:text-teal-800 inline-flex items-center gap-1 break-all"
                   >
                     {service.source.url.replace("https://", "")}
                     <ExternalLink className="w-3 h-3 flex-shrink-0" />
                   </a>
                 </div>
                 <div className="flex items-center gap-1.5 pt-1">
-                  <Calendar className="w-4 h-4 text-slate-400" />
-                  <p className="text-xs text-slate-500">
+                  <Calendar className="w-4 h-4 text-slate-600" />
+                  <p className="text-xs text-slate-700">
                     {tCommon("lastChecked")}:{" "}
-                    <span className="text-slate-700 font-medium">
+                    <span className="text-slate-950 font-semibold">
                       {formatDate(service.lastVerifiedDate, currentLocale)}
                     </span>
                   </p>
@@ -268,14 +268,14 @@ export default async function ServiceDetailPage({
             </div>
 
             {/* Disclaimer */}
-            <div className="bg-amber-50 rounded-xl border border-amber-200 p-5">
+            <div className="bg-amber-50 rounded-xl border border-amber-300 p-5">
               <div className="flex items-start gap-2 mb-2">
-                <AlertTriangle className="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" />
-                <h3 className="text-sm font-semibold text-amber-900">
+                <AlertTriangle className="w-4 h-4 text-amber-700 flex-shrink-0 mt-0.5" />
+                <h3 className="text-sm font-bold text-amber-950">
                   {tCommon("importantDisclaimer")}
                 </h3>
               </div>
-              <p className="text-xs text-amber-800 leading-relaxed">
+              <p className="text-xs sm:text-sm text-amber-900 leading-relaxed">
                 {tCommon("disclaimerDetail")}
               </p>
             </div>

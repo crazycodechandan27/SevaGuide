@@ -131,7 +131,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
               {principles.map(({ icon: Icon, title, description }) => (
                 <div
                   key={title}
-                  className="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col gap-3"
+                  className="interactive-card-lift bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col gap-3 hover:border-teal-300"
                 >
                   <div className="w-9 h-9 rounded-lg bg-teal-50 border border-teal-200 flex items-center justify-center">
                     <Icon className="w-4.5 h-4.5 text-teal-600" />

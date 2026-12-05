@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { getAllCategories, getFeaturedCategories } from "@/data/categories";
-import { getFeaturedServices } from "@/data/services";
+import { fetchFeaturedServices } from "@/lib/services-repo";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { DisclaimerBadge } from "@/components/ui/DemoNoticeBanner";
 import { CategoryIcon } from "@/components/ui/CategoryIcon";
@@ -49,7 +49,7 @@ export default async function HomePage({ params }: HomePageProps) {
   const tCommon = await getTranslations({ locale, namespace: "common" });
 
   const currentLocale = locale as "en" | "kn";
-  const featuredServices = getFeaturedServices();
+  const featuredServices = await fetchFeaturedServices();
 
   const popularTerms = [
     { label: tHome("popularIncome"), query: "income certificate" },

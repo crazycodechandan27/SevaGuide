@@ -23,3 +23,15 @@ export function slugify(text: string): string {
     .replace(/-+/g, "-")
     .trim();
 }
+
+/**
+ * Computes bounded stagger delay in milliseconds for scroll-reveal sibling cards
+ * so large grids remain crisp without excessive cumulative delay.
+ */
+export function getStaggerDelay(
+  index: number,
+  stepMs = 90,
+  maxSteps = 7
+): number {
+  return Math.min(Math.max(index, 0), maxSteps) * stepMs;
+}

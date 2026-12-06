@@ -11,6 +11,7 @@ import {
   getFeaturedCategories,
   searchCategories,
 } from "@/data/categories";
+import { getLifeSituationById } from "@/data/life-situations";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { CategoryExplorerModal } from "@/components/services/CategoryExplorerModal";
 import { CategoryIcon } from "@/components/ui/CategoryIcon";
@@ -64,6 +65,9 @@ export function ServicesClient({
   const [activeCategory, setActiveCategory] = useState(
     searchParams.get("category") ?? "all"
   );
+  const [activeSituation, setActiveSituation] = useState(
+    searchParams.get("situation") ?? ""
+  );
   const [results, setResults] = useState<GovernmentService[]>(initialServices);
   const [isExplorerOpen, setIsExplorerOpen] = useState(
     searchParams.get("showCategories") === "1"
@@ -72,6 +76,9 @@ export function ServicesClient({
   const featuredCategories = getFeaturedCategories();
   const allCategoriesCount = getAllCategories().length;
   const activeCategoryMeta = getCategoryById(activeCategory);
+  const activeSituationMeta = activeSituation
+    ? getLifeSituationById(activeSituation)
+    : undefined;
 
   // If the user selected a non-featured category, include it in the visible chip bar
   const visibleChips =
@@ -86,15 +93,22 @@ export function ServicesClient({
       : [];
 
   const applyFilters = useCallback(
-    (q: string, cat: string) => {
-      setResults(filterServiceList(initialServices, q, cat));
+    (q: string, cat: string, sitId: string) => {
+      let filtered = filterServiceList(initialServices, q, cat);
+      if (sitId) {
+        const sit = getLifeSituationById(sitId);
+        if (sit) {
+          filtered = filtered.filter((s) => sit.serviceSlugs.includes(s.slug));
+        }
+      }
+      setResults(filtered);
     },
     [initialServices]
   );
 
   useEffect(() => {
-    applyFilters(query, activeCategory);
-  }, [query, activeCategory, applyFilters]);
+    applyFilters(query, activeCategory, activeSituation);
+  }, [query, activeCategory, activeSituation, applyFilters]);
 
   // Sync URL query params instantaneously without triggering Next.js router navigation
   useEffect(() => {
@@ -102,6 +116,7 @@ export function ServicesClient({
     const params = new URLSearchParams();
     if (query) params.set("q", query);
     if (activeCategory !== "all") params.set("category", activeCategory);
+    if (activeSituation) params.set("situation", activeSituation);
     const qs = params.toString();
     const target = qs
       ? `${window.location.pathname}?${qs}`
@@ -110,19 +125,22 @@ export function ServicesClient({
     if (target !== current) {
       window.history.replaceState(null, "", target);
     }
-  }, [query, activeCategory]);
+  }, [query, activeCategory, activeSituation]);
 
   const clearSearch = () => {
     setQuery("");
     setActiveCategory("all");
+    setActiveSituation("");
   };
 
   const handleSelectMatchedCategory = (categoryId: string) => {
     setQuery("");
+    setActiveSituation("");
     setActiveCategory(categoryId);
   };
 
-  const hasFilters = query.trim() !== "" || activeCategory !== "all";
+  const hasFilters =
+    query.trim() !== "" || activeCategory !== "all" || activeSituation !== "";
 
   return (
     <div>
@@ -191,6 +209,22 @@ export function ServicesClient({
               {t("viewAllCategories", { count: allCategoriesCount })}
             </button>
 
+            {activeSituationMeta && (
+              <span className="flex-shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-amber-50 text-amber-950 border border-amber-300">
+                {t("situationFilterLabel", {
+                  situation: activeSituationMeta.label[locale],
+                })}
+                <button
+                  type="button"
+                  onClick={() => setActiveSituation("")}
+                  className="text-amber-800 hover:text-amber-950"
+                  aria-label={t("clear")}
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              </span>
+            )}
+
             {hasFilters && (
               <button
                 onClick={clearSearch}
@@ -252,7 +286,23 @@ export function ServicesClient({
               ) : (
                 <span>
                   {t("servicesFound", { count: results.length })}
-                  {hasFilters && (
+                  {activeSituationMeta && (
+              <span className="flex-shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-amber-50 text-amber-950 border border-amber-300">
+                {t("situationFilterLabel", {
+                  situation: activeSituationMeta.label[locale],
+                })}
+                <button
+                  type="button"
+                  onClick={() => setActiveSituation("")}
+                  className="text-amber-800 hover:text-amber-950"
+                  aria-label={t("clear")}
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              </span>
+            )}
+
+            {hasFilters && (
                     <span className="text-slate-600">
                       {" "}
                       {query ? t("forQuery", { query }) : ""}

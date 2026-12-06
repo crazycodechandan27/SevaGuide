@@ -169,7 +169,7 @@ export default async function HomePage({ params }: HomePageProps) {
       </section>
 
       {/* ── Life Situations (Goal-Based Discovery) ── */}
-      <section className="py-12 bg-[#f8fafc] border-b border-slate-200">
+      <section className="py-12 bg-[#f8fafc] dark:bg-[#091324] border-b border-slate-200 dark:border-slate-800">
         <div className="container-main">
           <div className="text-center mb-8">
             <h2 className="section-heading">{tHome("lifeSituationsTitle")}</h2>
@@ -181,16 +181,16 @@ export default async function HomePage({ params }: HomePageProps) {
               <Link
                 key={sit.id}
                 href={`/services?situation=${sit.id}`}
-                className="group flex flex-col gap-2.5 p-4 rounded-xl bg-white border border-slate-300/80 hover:border-teal-600 shadow-xs hover:shadow-md transition-all"
+                className="group flex flex-col gap-2.5 p-4 rounded-xl bg-white dark:bg-[#0f1d32] border border-slate-300/80 dark:border-slate-700 hover:border-teal-600 dark:hover:border-teal-400 shadow-xs hover:shadow-md transition-all"
               >
-                <span className="w-9 h-9 rounded-lg bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center group-hover:bg-teal-700 group-hover:text-white transition-colors">
+                <span className="w-9 h-9 rounded-lg bg-teal-50 dark:bg-teal-950/70 border border-teal-200 dark:border-teal-700 text-teal-700 dark:text-teal-300 flex items-center justify-center group-hover:bg-teal-700 group-hover:text-white transition-colors">
                   <CategoryIcon name={sit.icon} className="w-5 h-5" />
                 </span>
                 <div>
-                  <p className="font-semibold text-sm text-slate-950 group-hover:text-teal-800 leading-snug">
+                  <p className="font-semibold text-sm text-slate-950 dark:text-white group-hover:text-teal-800 dark:group-hover:text-teal-300 leading-snug">
                     {sit.label[currentLocale]}
                   </p>
-                  <p className="text-xs text-slate-700 mt-1 leading-relaxed">
+                  <p className="text-xs text-slate-700 dark:text-slate-300 mt-1 leading-relaxed">
                     {sit.description[currentLocale]}
                   </p>
                 </div>
@@ -201,7 +201,7 @@ export default async function HomePage({ params }: HomePageProps) {
       </section>
 
       {/* ── Service Categories ── */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-white dark:bg-[#070f1e]">
         <div className="container-main">
           <div className="text-center mb-10">
             <h2 className="section-heading">{tHome("browseCategoryTitle")}</h2>
@@ -254,7 +254,7 @@ export default async function HomePage({ params }: HomePageProps) {
       </section>
 
       {/* ── Featured Services ── */}
-      <section className="py-16 bg-slate-50 border-y border-slate-200">
+      <section className="py-16 bg-slate-50 dark:bg-[#091324] border-y border-slate-200 dark:border-slate-800">
         <div className="container-main">
           <div className="flex items-end justify-between mb-10">
             <div>
@@ -263,7 +263,7 @@ export default async function HomePage({ params }: HomePageProps) {
             </div>
             <Link
               href="/services"
-              className="hidden sm:flex items-center gap-1.5 text-sm font-medium text-teal-600 hover:text-teal-700 transition-colors"
+              className="hidden sm:flex items-center gap-1.5 text-sm font-medium text-teal-700 dark:text-teal-300 hover:text-teal-800 transition-colors"
             >
               {tCommon("viewAll")} <ArrowRight className="w-4 h-4" />
             </Link>
@@ -287,7 +287,7 @@ export default async function HomePage({ params }: HomePageProps) {
       </section>
 
       {/* ── How it works ── */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-white dark:bg-[#070f1e]">
         <div className="container-main">
           <div className="text-center mb-12">
             <h2 className="section-heading">{tHome("howItWorksTitle")}</h2>
@@ -301,18 +301,18 @@ export default async function HomePage({ params }: HomePageProps) {
                 className="flex flex-col items-center text-center gap-4"
               >
                 <div className="relative">
-                  <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-teal-50 border border-teal-200">
-                    <Icon className="w-6 h-6 text-teal-600" />
+                  <div className="flex items-center justify-center w-14 h-14 rounded-2xl bg-teal-50 dark:bg-teal-950/70 border border-teal-200 dark:border-teal-700">
+                    <Icon className="w-6 h-6 text-teal-700 dark:text-teal-300" />
                   </div>
-                  <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center">
+                  <span className="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-teal-700 text-white text-xs font-bold flex items-center justify-center">
                     {step}
                   </span>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-slate-950 text-base">
+                  <h3 className="font-semibold text-slate-950 dark:text-white text-base">
                     {title}
                   </h3>
-                  <p className="text-sm text-slate-700 mt-1.5 leading-relaxed">
+                  <p className="text-sm text-slate-700 dark:text-slate-300 mt-1.5 leading-relaxed">
                     {description}
                   </p>
                 </div>

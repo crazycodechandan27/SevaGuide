@@ -11,6 +11,7 @@ import type {
 import type { GovernmentService as PrismaServiceRow } from "@prisma/client";
 
 function mapDbRowToService(row: PrismaServiceRow): GovernmentService {
+  const localEnrichment = getLocalBySlug(row.slug);
   return {
     id: row.id,
     slug: row.slug,
@@ -21,6 +22,8 @@ function mapDbRowToService(row: PrismaServiceRow): GovernmentService {
     eligibility: row.eligibility as unknown as EligibilityCriterion[],
     documents: row.documents as unknown as ServiceDocument[],
     applicationSteps: row.applicationSteps as unknown as ServiceStep[],
+    beforeYouApply: localEnrichment?.beforeYouApply,
+    accessInfo: localEnrichment?.accessInfo,
     officialPortalUrl: row.officialPortalUrl,
     officialPortalName: {
       en: row.officialPortalNameEn,

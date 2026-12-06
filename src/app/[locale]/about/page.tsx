@@ -77,7 +77,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
   ];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white dark:bg-[#070f1e]">
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#0b192c] via-[#102a4c] to-[#0f3460] text-white py-16 md:py-20">
         <div className="container-main max-w-3xl">
@@ -98,17 +98,17 @@ export default async function AboutPage({ params }: AboutPageProps) {
       </section>
 
       {/* Mission / Purpose */}
-      <section className="py-14 border-b border-slate-200">
+      <section className="py-14 border-b border-slate-200 dark:border-slate-800">
         <div className="container-main max-w-3xl">
           <h2 className="section-heading mb-4">{tAbout("purposeHeading")}</h2>
-          <p className="text-slate-800 leading-relaxed text-base">
+          <p className="text-slate-800 dark:text-slate-200 leading-relaxed text-base">
             {tAbout("purposeP1")}
           </p>
-          <p className="text-slate-800 leading-relaxed text-base mt-4">
+          <p className="text-slate-800 dark:text-slate-200 leading-relaxed text-base mt-4">
             {tAbout("purposeP2")}
           </p>
-          <div className="flex items-center gap-2 mt-6 text-sm text-teal-800 font-semibold">
-            <MapPin className="w-4 h-4 text-teal-700" />
+          <div className="flex items-center gap-2 mt-6 text-sm text-teal-800 dark:text-teal-300 font-semibold">
+            <MapPin className="w-4 h-4 text-teal-700 dark:text-teal-300" />
             <span>{tAbout("purposeFocus")}</span>
           </div>
         </div>
@@ -116,7 +116,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
 
       {/* Principles */}
       <section
-        className="py-14 bg-[#f8fafc] border-b border-slate-200"
+        className="py-14 bg-[#f8fafc] dark:bg-[#091324] border-b border-slate-200 dark:border-slate-800"
         id="how-it-works"
       >
         <div className="container-main">
@@ -124,23 +124,23 @@ export default async function AboutPage({ params }: AboutPageProps) {
             <h2 className="section-heading mb-2">
               {tAbout("principlesHeading")}
             </h2>
-            <p className="text-slate-700 mb-10">
+            <p className="text-slate-700 dark:text-slate-300 mb-10">
               {tAbout("principlesSubheading")}
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               {principles.map(({ icon: Icon, title, description }) => (
                 <div
                   key={title}
-                  className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-5 flex flex-col gap-3"
+                  className="bg-white dark:bg-[#0f1d32] rounded-xl border border-slate-300/80 dark:border-slate-700 shadow-sm p-5 flex flex-col gap-3"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-teal-50 border border-teal-300 flex items-center justify-center">
-                    <Icon className="w-4.5 h-4.5 text-teal-700" />
+                  <div className="w-9 h-9 rounded-lg bg-teal-50 dark:bg-teal-950/70 border border-teal-300 dark:border-teal-700 flex items-center justify-center">
+                    <Icon className="w-4.5 h-4.5 text-teal-700 dark:text-teal-300" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-slate-950 text-sm">
+                    <h3 className="font-semibold text-slate-950 dark:text-white text-sm">
                       {title}
                     </h3>
-                    <p className="text-sm text-slate-700 mt-1 leading-relaxed">
+                    <p className="text-sm text-slate-700 dark:text-slate-300 mt-1 leading-relaxed">
                       {description}
                     </p>
                   </div>
@@ -152,19 +152,19 @@ export default async function AboutPage({ params }: AboutPageProps) {
       </section>
 
       {/* What we do / don't do */}
-      <section className="py-14 border-b border-slate-100">
+      <section className="py-14 border-b border-slate-100 dark:border-slate-800">
         <div className="container-main max-w-3xl">
           <h2 className="section-heading mb-8">{tAbout("scopeHeading")}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div>
-              <h3 className="text-sm font-semibold text-green-700 uppercase tracking-wider mb-3 flex items-center gap-1.5">
+              <h3 className="text-sm font-semibold text-green-700 dark:text-emerald-300 uppercase tracking-wider mb-3 flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4" /> {tAbout("whatWeDoTitle")}
               </h3>
               <ul className="flex flex-col gap-2.5">
                 {whatWeDo.map((item) => (
                   <li
                     key={item}
-                    className="flex items-start gap-2 text-sm text-slate-700"
+                    className="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-200"
                   >
                     <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 flex-shrink-0" />
                     <span>{item}</span>
@@ -173,14 +173,14 @@ export default async function AboutPage({ params }: AboutPageProps) {
               </ul>
             </div>
             <div>
-              <h3 className="text-sm font-semibold text-rose-700 uppercase tracking-wider mb-3 flex items-center gap-1.5">
+              <h3 className="text-sm font-semibold text-rose-700 dark:text-rose-300 uppercase tracking-wider mb-3 flex items-center gap-1.5">
                 <AlertTriangle className="w-4 h-4" /> {tAbout("whatWeDontTitle")}
               </h3>
               <ul className="flex flex-col gap-2.5">
                 {whatWeDont.map((item) => (
                   <li
                     key={item}
-                    className="flex items-start gap-2 text-sm text-slate-700"
+                    className="flex items-start gap-2 text-sm text-slate-700 dark:text-slate-200"
                   >
                     <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-rose-400 flex-shrink-0" />
                     <span>{item}</span>
@@ -194,17 +194,17 @@ export default async function AboutPage({ params }: AboutPageProps) {
 
       {/* Disclaimer */}
       <section
-        className="py-14 bg-amber-50 border-y border-amber-300"
+        className="py-14 bg-amber-50 dark:bg-amber-950/50 border-y border-amber-300 dark:border-amber-700/60"
         id="disclaimer"
       >
         <div className="container-main max-w-3xl">
           <div className="flex items-start gap-3 mb-5">
-            <AlertTriangle className="w-6 h-6 text-amber-700 flex-shrink-0 mt-0.5" />
-            <h2 className="text-xl font-bold text-amber-950">
+            <AlertTriangle className="w-6 h-6 text-amber-700 dark:text-amber-300 flex-shrink-0 mt-0.5" />
+            <h2 className="text-xl font-bold text-amber-950 dark:text-amber-100">
               {tAbout("disclaimerTitle")}
             </h2>
           </div>
-          <div className="prose prose-sm prose-amber max-w-none text-amber-950">
+          <div className="prose prose-sm prose-amber max-w-none text-amber-950 dark:text-amber-100">
             <p className="leading-relaxed">{tAbout("disclaimerP1")}</p>
             <p className="leading-relaxed mt-3">{tAbout("disclaimerP2")}</p>
             <p className="leading-relaxed mt-3">{tAbout("disclaimerP3")}</p>
@@ -216,11 +216,11 @@ export default async function AboutPage({ params }: AboutPageProps) {
       {/* CTA */}
       <section className="py-14">
         <div className="container-main max-w-2xl text-center">
-          <Users className="w-10 h-10 text-teal-700 mx-auto mb-4" />
-          <h2 className="text-2xl font-bold text-slate-950 mb-3">
+          <Users className="w-10 h-10 text-teal-700 dark:text-teal-300 mx-auto mb-4" />
+          <h2 className="text-2xl font-bold text-slate-950 dark:text-white mb-3">
             {tAbout("ctaTitle")}
           </h2>
-          <p className="text-slate-700 mb-7">{tAbout("ctaSub")}</p>
+          <p className="text-slate-700 dark:text-slate-300 mb-7">{tAbout("ctaSub")}</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/services" className="btn-primary">
               {tCommon("browseServices")} <ArrowRight className="w-4 h-4" />

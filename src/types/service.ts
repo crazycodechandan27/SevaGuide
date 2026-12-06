@@ -59,6 +59,11 @@ export interface ServiceSource {
   url: string;
 }
 
+export interface ServiceAccessInfo {
+  offlineCenters?: LocalizedString;
+  helpline?: string;
+}
+
 export interface GovernmentService {
   id: string;
   slug: string;
@@ -69,6 +74,8 @@ export interface GovernmentService {
   eligibility: EligibilityCriterion[];
   documents: ServiceDocument[];
   applicationSteps: ServiceStep[];
+  beforeYouApply?: LocalizedString[];
+  accessInfo?: ServiceAccessInfo;
   officialPortalUrl: string;
   officialPortalName: LocalizedString;
   source: ServiceSource;

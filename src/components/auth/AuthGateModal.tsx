@@ -37,7 +37,6 @@ export function AuthGateModal() {
   const [name, setName] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
-  const [includeProfileOnLogin, setIncludeProfileOnLogin] = useState(true);
   const [profile, setProfile] = useState<UserEligibilityProfile>(EMPTY_PROFILE);
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
@@ -148,8 +147,6 @@ export function AuthGateModal() {
     const res = await loginUser({
       name,
       password,
-      profile: includeProfileOnLogin ? profile : undefined,
-      updateProfile: includeProfileOnLogin,
     });
     setSubmitting(false);
     if (!res.ok) {
@@ -311,19 +308,9 @@ export function AuthGateModal() {
                 </div>
               </div>
 
-              <label className="inline-flex items-center gap-2 text-xs font-medium text-slate-700 dark:text-slate-300 cursor-pointer">
-                <input
-                  type="checkbox"
-                  checked={includeProfileOnLogin}
-                  onChange={(e) => setIncludeProfileOnLogin(e.target.checked)}
-                  className="w-4 h-4 rounded border-slate-300 dark:border-slate-600 text-teal-600"
-                />
-                <span>{t("eligibilityLoginToggle")}</span>
-              </label>
-
-              {includeProfileOnLogin && (
-                <ProfileFieldsForm profile={profile} onChange={setProfile} />
-              )}
+              <p className="text-xs text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-[#091324] border border-slate-200 dark:border-slate-700 rounded-lg px-3 py-2">
+                {t("loginSavedNote")}
+              </p>
 
               {error && (
                 <p className="text-xs font-medium text-rose-700 dark:text-rose-300 bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 rounded-lg px-3 py-2">

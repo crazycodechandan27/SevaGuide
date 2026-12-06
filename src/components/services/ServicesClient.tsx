@@ -15,6 +15,8 @@ import { getLifeSituationById } from "@/data/life-situations";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { CategoryExplorerModal } from "@/components/services/CategoryExplorerModal";
 import { CategoryIcon } from "@/components/ui/CategoryIcon";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
+import { getStaggerDelay } from "@/lib/utils";
 import type { GovernmentService } from "@/types/service";
 import { cn } from "@/lib/utils";
 
@@ -246,32 +248,37 @@ export function ServicesClient({
               {t("matchingCategories")} ({matchingCategories.length})
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {matchingCategories.map((cat) => (
-                <button
+              {matchingCategories.map((cat, index) => (
+                <ScrollReveal
                   key={cat.id}
-                  onClick={() => handleSelectMatchedCategory(cat.id)}
-                  className="group flex items-start gap-3.5 p-4 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] hover:border-teal-500 hover:shadow-sm text-left transition-all"
+                  delay={getStaggerDelay(index, 85)}
+                  className="h-full"
                 >
-                  <span className="w-9 h-9 rounded-lg bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-700 flex items-center justify-center flex-shrink-0">
-                    <CategoryIcon name={cat.icon} className="w-4.5 h-4.5" />
-                  </span>
-                  <div className="flex-1 min-w-0">
-                    <div className="flex items-center justify-between gap-2">
-                      <p className="font-semibold text-sm text-slate-950 dark:text-white group-hover:text-teal-800 dark:group-hover:text-teal-300 truncate">
-                        {cat.label[locale]}
-                      </p>
-                      <ArrowRight className="w-3.5 h-3.5 text-slate-600 dark:text-slate-300 group-hover:text-teal-700 dark:group-hover:text-teal-300 flex-shrink-0 transition-transform group-hover:translate-x-0.5" />
-                    </div>
-                    <p className="text-xs text-slate-700 dark:text-slate-300 mt-1 line-clamp-2 leading-relaxed">
-                      {cat.description[locale]}
-                    </p>
-                    <span className="inline-block mt-2 text-[10px] font-semibold px-2 py-0.5 rounded-full border bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-600">
-                      {cat.kind === "department"
-                        ? t("departmentLabel")
-                        : t("categoryLabel")}
+                  <button
+                    onClick={() => handleSelectMatchedCategory(cat.id)}
+                    className="group w-full h-full flex items-start gap-3.5 p-4 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] hover:border-teal-500 hover:shadow-sm text-left transition-all"
+                  >
+                    <span className="w-9 h-9 rounded-lg bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-700 flex items-center justify-center flex-shrink-0">
+                      <CategoryIcon name={cat.icon} className="w-4.5 h-4.5" />
                     </span>
-                  </div>
-                </button>
+                    <div className="flex-1 min-w-0">
+                      <div className="flex items-center justify-between gap-2">
+                        <p className="font-semibold text-sm text-slate-950 dark:text-white group-hover:text-teal-800 dark:group-hover:text-teal-300 truncate">
+                          {cat.label[locale]}
+                        </p>
+                        <ArrowRight className="w-3.5 h-3.5 text-slate-600 dark:text-slate-300 group-hover:text-teal-700 dark:group-hover:text-teal-300 flex-shrink-0 transition-transform group-hover:translate-x-0.5" />
+                      </div>
+                      <p className="text-xs text-slate-700 dark:text-slate-300 mt-1 line-clamp-2 leading-relaxed">
+                        {cat.description[locale]}
+                      </p>
+                      <span className="inline-block mt-2 text-[10px] font-semibold px-2 py-0.5 rounded-full border bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-600">
+                        {cat.kind === "department"
+                          ? t("departmentLabel")
+                          : t("categoryLabel")}
+                      </span>
+                    </div>
+                  </button>
+                </ScrollReveal>
               ))}
             </div>
           </div>
@@ -307,8 +314,14 @@ export function ServicesClient({
             <EmptyState query={query} onClear={clearSearch} />
           ) : results.length > 0 ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {results.map((service) => (
-                <ServiceCard key={service.id} service={service} />
+              {results.map((service, index) => (
+                <ScrollReveal
+                  key={service.id}
+                  delay={getStaggerDelay(index % 3, 90)}
+                  className="h-full"
+                >
+                  <ServiceCard service={service} className="h-full" />
+                </ScrollReveal>
               ))}
             </div>
           ) : null}

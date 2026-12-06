@@ -241,6 +241,7 @@
     "farmerFamilyCheck": "From a Farmer Family (FRUITS ID)",
     "pwdCheck": "Person with Disability (UDID)",
     "loginButton": "Log In to Account",
+    "loginSavedNote": "Your saved eligibility details are remembered automatically — no need to re-enter them.",
     "createAccountButton": "Create Independent Account",
     "saveProfileButton": "Save Details",
     "loggingIn": "Signing in…",

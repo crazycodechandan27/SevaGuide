@@ -5,17 +5,20 @@ import {
   ArrowLeft,
   ExternalLink,
   CheckCircle2,
-  FileText,
   ClipboardList,
   Info,
   Calendar,
   AlertTriangle,
   ChevronRight,
+  ShieldAlert,
+  MapPin,
+  Phone,
 } from "lucide-react";
 import { Link, routing } from "@/i18n/routing";
 import { fetchAllServices, fetchServiceBySlug } from "@/lib/services-repo";
 import { CATEGORIES } from "@/data/categories";
 import { DemoNoticeBanner } from "@/components/ui/DemoNoticeBanner";
+import { DocumentChecklist } from "@/components/services/DocumentChecklist";
 import { formatDate } from "@/lib/utils";
 
 interface ServiceDetailPageProps {
@@ -156,32 +159,29 @@ export default async function ServiceDetailPage({
               </div>
             </div>
 
-            {/* Required Documents */}
-            <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-6">
-              <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-950 mb-4">
-                <FileText className="w-5 h-5 text-teal-700" />
-                {tDetail("requiredDocuments")}
-              </h2>
-              <ul className="flex flex-col gap-3">
-                {service.documents.map((doc, i) => (
-                  <li key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 w-6 h-6 rounded-full bg-teal-50 border border-teal-300 text-teal-800 flex items-center justify-center text-xs font-bold flex-shrink-0">
-                      {i + 1}
-                    </span>
-                    <div>
-                      <p className="text-sm font-semibold text-slate-900">
-                        {doc.name[currentLocale]}
-                      </p>
-                      {doc.notes && (
-                        <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
-                          {doc.notes[currentLocale]}
-                        </p>
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {/* Before You Apply — Common Rejection Warnings */}
+            {service.beforeYouApply && service.beforeYouApply.length > 0 && (
+              <div className="bg-amber-50/90 rounded-xl border border-amber-300 shadow-sm p-6">
+                <h2 className="flex items-center gap-2 text-lg font-semibold text-amber-950 mb-3">
+                  <ShieldAlert className="w-5 h-5 text-amber-700" />
+                  {tDetail("beforeYouApply")}
+                </h2>
+                <ul className="space-y-2.5">
+                  {service.beforeYouApply.map((tip, i) => (
+                    <li
+                      key={i}
+                      className="flex items-start gap-2.5 text-sm text-amber-950 leading-relaxed"
+                    >
+                      <span className="mt-2 w-1.5 h-1.5 rounded-full bg-amber-700 flex-shrink-0" />
+                      <span>{tip[currentLocale]}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {/* Interactive Required Documents Checklist */}
+            <DocumentChecklist documents={service.documents} />
 
             {/* Application Steps */}
             <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-6">
@@ -236,6 +236,41 @@ export default async function ServiceDetailPage({
                 <ExternalLink className="w-4 h-4" />
               </a>
             </div>
+
+            {/* Online & Offline Access + Helplines */}
+            {service.accessInfo && (
+              <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-5">
+                <h3 className="flex items-center gap-2 text-sm font-semibold text-slate-900 mb-3">
+                  <MapPin className="w-4 h-4 text-teal-700" />
+                  {tDetail("onlineAndOffline")}
+                </h3>
+                <div className="space-y-3">
+                  {service.accessInfo.offlineCenters && (
+                    <div>
+                      <p className="text-xs font-semibold text-slate-600 uppercase tracking-wider mb-0.5">
+                        {tDetail("offlineCentersLabel")}
+                      </p>
+                      <p className="text-sm text-slate-800 leading-relaxed">
+                        {service.accessInfo.offlineCenters[currentLocale]}
+                      </p>
+                    </div>
+                  )}
+                  {service.accessInfo.helpline && (
+                    <div className="flex items-center gap-2 pt-1">
+                      <Phone className="w-4 h-4 text-teal-700 flex-shrink-0" />
+                      <div>
+                        <p className="text-xs font-semibold text-slate-600 uppercase tracking-wider">
+                          {tDetail("helplineLabel")}
+                        </p>
+                        <p className="text-sm font-bold text-slate-950">
+                          {service.accessInfo.helpline}
+                        </p>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
 
             {/* Source & verification */}
             <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-5">

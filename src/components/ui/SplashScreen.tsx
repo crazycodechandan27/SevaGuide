@@ -61,11 +61,7 @@ export function SplashScreen() {
 
     const exitTimer = window.setTimeout(() => {
       setPhase("exiting");
-    }, 1720);
-
-    const doneTimer = window.setTimeout(() => {
-      setPhase("done");
-    }, 2280);
+    }, 3100);
 
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -77,7 +73,6 @@ export function SplashScreen() {
     return () => {
       window.cancelAnimationFrame(rafId);
       window.clearTimeout(exitTimer);
-      window.clearTimeout(doneTimer);
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [phase]);
@@ -86,7 +81,7 @@ export function SplashScreen() {
     if (phase !== "exiting") return;
     const cleanupTimer = window.setTimeout(() => {
       setPhase("done");
-    }, 560);
+    }, 700);
     return () => window.clearTimeout(cleanupTimer);
   }, [phase]);
 
@@ -105,7 +100,7 @@ export function SplashScreen() {
       aria-live="polite"
       aria-label={tCommon("appName")}
       className={cn(
-        "fixed inset-0 z-[120] print:hidden flex flex-col items-center justify-center bg-[#0b192c] px-6 select-none overflow-hidden transition-[opacity] duration-[560ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
+        "fixed inset-0 z-[120] print:hidden flex flex-col items-center justify-center bg-[#0b192c] px-6 select-none overflow-hidden transition-[opacity] duration-[700ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
         isExiting ? "opacity-0 pointer-events-none" : "opacity-100"
       )}
     >
@@ -133,7 +128,7 @@ export function SplashScreen() {
       {/* Centerpiece Logo + Letter-by-Letter Reveal */}
       <div
         className={cn(
-          "relative flex flex-col items-center text-center transition-transform duration-[560ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
+          "relative flex flex-col items-center text-center transition-transform duration-[700ms] ease-[cubic-bezier(0.22,1,0.36,1)]",
           isExiting ? "scale-[1.03]" : "scale-100"
         )}
       >
@@ -171,7 +166,7 @@ export function SplashScreen() {
           {BRAND_LETTERS.map((item, idx) => (
             <span
               key={`${item.char}-${idx}`}
-              style={{ animationDelay: `${460 + idx * 45}ms` }}
+              style={{ animationDelay: `${680 + idx * 65}ms` }}
               className={cn(
                 "splash-char inline-block",
                 item.accent ? "text-[#14b8a6]" : "text-white"

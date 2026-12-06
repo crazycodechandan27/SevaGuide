@@ -15,7 +15,7 @@ export async function GET(req: NextRequest) {
 
   if (!session) {
     const res = NextResponse.json({ status: "unauthenticated", user: null });
-    if (token) clearSessionCookie(res);
+    if (token) clearSessionCookie(res, req);
     return res;
   }
 
@@ -23,13 +23,13 @@ export async function GET(req: NextRequest) {
 
   if (session.mode === "guest") {
     const res = NextResponse.json({ status: "guest", user: null });
-    attachSessionCookie(res, { ...session, lastActiveAt: now });
+    attachSessionCookie(res, { ...session, lastActiveAt: now }, req);
     return res;
   }
 
   if (!prisma || !session.userId) {
     const res = NextResponse.json({ status: "unauthenticated", user: null });
-    clearSessionCookie(res);
+    clearSessionCookie(res, req);
     return res;
   }
 
@@ -40,7 +40,7 @@ export async function GET(req: NextRequest) {
 
     if (!account) {
       const res = NextResponse.json({ status: "unauthenticated", user: null });
-      clearSessionCookie(res);
+      clearSessionCookie(res, req);
       return res;
     }
 
@@ -51,7 +51,7 @@ export async function GET(req: NextRequest) {
         user: null,
         expiredReason: "inactivity",
       });
-      clearSessionCookie(res);
+      clearSessionCookie(res, req);
       return res;
     }
 
@@ -64,13 +64,17 @@ export async function GET(req: NextRequest) {
       status: "user",
       user: toPublicAuthUser(updated),
     });
-    attachSessionCookie(res, {
-      mode: "user",
-      userId: updated.id,
-      displayName: updated.displayName,
-      issuedAt: session.issuedAt,
-      lastActiveAt: now,
-    });
+    attachSessionCookie(
+      res,
+      {
+        mode: "user",
+        userId: updated.id,
+        displayName: updated.displayName,
+        issuedAt: session.issuedAt,
+        lastActiveAt: now,
+      },
+      req
+    );
     return res;
   } catch (err) {
     console.error("GET /api/auth/me error:", err);

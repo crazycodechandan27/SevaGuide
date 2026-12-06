@@ -1,5 +1,5 @@
 import crypto from "crypto";
-import { NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import type { UserAccount } from "@prisma/client";
 import {
   INACTIVITY_TIMEOUT_MS,
@@ -134,26 +134,39 @@ export function verifySessionToken(
   }
 }
 
+function isHttpsRequest(req?: NextRequest): boolean {
+  if (!req) return false;
+  const forwardedProto = req.headers.get("x-forwarded-proto");
+  if (forwardedProto) {
+    return forwardedProto.split(",")[0].trim() === "https";
+  }
+  return req.nextUrl.protocol === "https:";
+}
+
 /** Sets the persistent HTTP-only session cookie with an 18-day inactivity sliding window. */
 export function attachSessionCookie(
   res: NextResponse,
-  payload: SessionPayload
+  payload: SessionPayload,
+  req?: NextRequest
 ): void {
   res.cookies.set(SESSION_COOKIE_NAME, signSessionToken(payload), {
     httpOnly: true,
     sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
+    secure: isHttpsRequest(req),
     path: "/",
     maxAge: INACTIVITY_TIMEOUT_SECONDS,
   });
 }
 
 /** Clears the session cookie from the browser. */
-export function clearSessionCookie(res: NextResponse): void {
+export function clearSessionCookie(
+  res: NextResponse,
+  req?: NextRequest
+): void {
   res.cookies.set(SESSION_COOKIE_NAME, "", {
     httpOnly: true,
     sameSite: "lax",
-    secure: process.env.NODE_ENV === "production",
+    secure: isHttpsRequest(req),
     path: "/",
     maxAge: 0,
   });

@@ -326,39 +326,69 @@ export const SERVICES: GovernmentService[] = [
     id: "3",
     slug: "bhoomi-rtc",
     title: {
-      en: "Bhoomi RTC (Land Records)",
-      kn: "ಭೂಮಿ ಆರ್‌ಟಿಸಿ (ಪಹಣಿ ಪತ್ರ)",
+      en: "Bhoomi RTC / i-RTC (Land Records)",
+      kn: "ಭೂಮಿ ಆರ್‌ಟಿಸಿ / ಐ-ಆರ್‌ಟಿಸಿ (ಪಹಣಿ ಪತ್ರ)",
     },
     category: "land-revenue",
     shortDescription: {
-      en: "View and download official land records (Record of Rights, Tenancy and Crops) for any land parcel in Karnataka.",
-      kn: "ಕರ್ನಾಟಕದ ಯಾವುದೇ ಕೃಷಿ ಜಮೀನಿನ ಅಧಿಕೃತ ಪಹಣಿ ಪತ್ರವನ್ನು (RTC - ಹಕ್ಕು ದಾಖಲೆ ಮತ್ತು ಬೆಳೆ ವಿವರ) ವೀಕ್ಷಿಸಿ ಮತ್ತು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+      en: "View free RTC (Pahani) & Mutation status or download digitally signed official i-RTC (₹15) for agricultural land in Karnataka.",
+      kn: "ಕರ್ನಾಟಕದ ಕೃಷಿ ಭೂಮಿಯ ಉಚಿತ ಪಹಣಿ (RTC) ವೀಕ್ಷಿಸಿ ಮತ್ತು ಅಧಿಕೃತ ಡಿಜಿಟಲ್ ಸಹಿ ಇರುವ i-RTC (₹15) ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
     },
     fullDescription: {
-      en: "Bhoomi is Karnataka's online land records management system. It provides access to the Record of Rights, Tenancy and Crops (RTC) for all agricultural land parcels in the state. Citizens can view land ownership details, survey numbers, extent, and crop information. This is a key document for land transactions, loans, and legal purposes.",
-      kn: "ಭೂಮಿ (Bhoomi) ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಪ್ರಮುಖ ಆನ್‌ಲೈನ್ ಜಮೀನು ದಾಖಲೆಗಳ ನಿರ್ವಹಣಾ ವ್ಯವಸ್ಥೆಯಾಗಿದೆ. ಇದು ರಾಜ್ಯದ ಎಲ್ಲಾ ಕೃಷಿ ಭೂಮಿಗಳ ಪಹಣಿ (RTC - ಹಕ್ಕು, ಗೇಣಿ ಮತ್ತು ಬೆಳೆ ದಾಖಲೆ) ವಿವರಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ. ಜಮೀನಿನ ಮಾಲೀಕತ್ವ, ಸರ್ವೇ ನಂಬರ್, ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಬೆಳೆ ವಿವರಗಳನ್ನು ನಾಗರಿಕರು ವೀಕ್ಷಿಸಬಹುದು. ಇದು ಜಮೀನು ಖರೀದಿ, ಮಾರಾಟ, ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಕಾನೂನು ಪ್ರಕ್ರಿಯೆಗಳಿಗೆ ಅತ್ಯಗತ್ಯ ದಾಖಲೆಯಾಗಿದೆ.",
+      en: "Bhoomi (landrecords.karnataka.gov.in) is Karnataka Revenue Department's official digital land records portal. It provides Record of Rights, Tenancy and Crops (RTC / Pahani), Mutation Register (MR) extracts, and Phodi details for agricultural land across Karnataka. Free viewing is open to any citizen, while digitally signed i-RTC extracts (₹15 online / ₹15–₹25 at citizen kiosks) are legally valid for bank loans, crop insurance, and property verification.",
+      kn: "ಭೂಮಿ (landrecords.karnataka.gov.in) ಕರ್ನಾಟಕ ಕಂದಾಯ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಜಮೀನು ದಾಖಲೆಗಳ ಪೋರ್ಟಲ್ ಆಗಿದೆ. ಇದು ರಾಜ್ಯದ ಎಲ್ಲಾ ಕೃಷಿ ಭೂಮಿಗಳ ಪಹಣಿ (RTC), ಮ್ಯುಟೇಷನ್ ದಾಖಲೆ (MR) ಮತ್ತು ಖಾತಾ ವಿವರಗಳನ್ನು ನೀಡುತ್ತದೆ. ಪಹಣಿ ವೀಕ್ಷಣೆ ಸಂಪೂರ್ಣ ಉಚಿತವಾಗಿದ್ದು, ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಕಾನೂನು ಕೆಲಸಗಳಿಗೆ ಮಾನ್ಯವಾದ ಡಿಜಿಟಲ್ ಸಹಿ ಇರುವ i-RTC ಪ್ರತಿಯನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ (₹15) ಪಡೆಯಬಹುದು.",
     },
     eligibility: [
       {
         label: {
-          en: "Access",
-          kn: "ಸಾರ್ವಜನಿಕ ಪ್ರವೇಶ",
+          en: "Public Access (View & Verify)",
+          kn: "ಸಾರ್ವಜನಿಕ ಪ್ರವೇಶ (ಉಚಿತ ವೀಕ್ಷಣೆ)",
         },
         description: {
-          en: "Any citizen can view and download RTC records. No specific eligibility criteria for viewing records.",
-          kn: "ಯಾವುದೇ ನಾಗರಿಕರು ಪಹಣಿ (RTC) ದಾಖಲೆಗಳನ್ನು ವೀಕ್ಷಿಸಬಹುದು ಮತ್ತು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು. ದಾಖಲೆಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಯಾವುದೇ ವಿಶೇಷ ಅರ್ಹತೆ ಅಗತ್ಯವಿಲ್ಲ.",
+          en: "Any citizen can freely view current and old-year RTC / Pahani and Mutation Register (MR) status without login.",
+          kn: "ಯಾವುದೇ ನಾಗರಿಕರು ಲಾಗಿನ್ ಇಲ್ಲದೆಯೇ ಪ್ರಸಕ್ತ ಮತ್ತು ಹಳೆಯ ವರ್ಷಗಳ ಪಹಣಿ ಹಾಗೂ ಮ್ಯುಟೇಷನ್ (MR) ಸ್ಥಿತಿಯನ್ನು ಉಚಿತವಾಗಿ ನೋಡಬಹುದು.",
+        },
+      },
+      {
+        label: {
+          en: "Signed i-RTC Fee & Legal Validity",
+          kn: "i-RTC ಶುಲ್ಕ ಮತ್ತು ಕಾನೂನು ಮಾನ್ಯತೆ",
+        },
+        description: {
+          en: "Digitally signed i-RTC (valid for bank crop loans, PM-KISAN, FRUITS, and registration) costs ₹15 online (nominal kiosk charges ~₹15–₹25 apply at Nadakacheri/Grama One).",
+          kn: "ಡಿಜಿಟಲ್ ಸಹಿ ಹೊಂದಿರುವ i-RTC ಪ್ರತಿಗೆ ಆನ್‌ಲೈನ್ ಶುಲ್ಕ ₹15 ಆಗಿದೆ (ನಾಡಕಚೇರಿ / ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರಗಳಲ್ಲಿ ₹15–₹25 ಸೇವಾ ಶುಲ್ಕವಿರುತ್ತದೆ).",
         },
       },
     ],
     documents: [
       {
         name: {
-          en: "Survey number or owner name",
-          kn: "ಸರ್ವೇ ನಂಬರ್ ಅಥವಾ ಮಾಲೀಕರ ಹೆಸರು",
+          en: "District, Taluk, Hobli & Village Details",
+          kn: "ಜಿಲ್ಲೆ, ತಾಲ್ಲೂಕು, ಹೋಬಳಿ ಮತ್ತು ಗ್ರಾಮದ ವಿವರ",
         },
         notes: {
-          en: "Required to search for the specific land record.",
-          kn: "ನಿರ್ದಿಷ್ಟ ಜಮೀನಿನ ಪಹಣಿ ಹುಡುಕಲು ಅಗತ್ಯವಿರುತ್ತದೆ.",
+          en: "Exact revenue village name where the agricultural survey parcel is located.",
+          kn: "ಜಮೀನು ಇರುವ ಕಂದಾಯ ಗ್ರಾಮದ ನಿಖರ ವಿವರ.",
+        },
+      },
+      {
+        name: {
+          en: "Survey Number, Surnoc & Hissa Number",
+          kn: "ಸರ್ವೇ ನಂಬರ್, ಸರ್ನೋಕ್ ಮತ್ತು ಹಿಸ್ಸಾ ಸಂಖ್ಯೆ",
+        },
+        notes: {
+          en: "Required for instant RTC search (or search by Khata / owner name at Taluk office).",
+          kn: "ತಕ್ಷಣದ ಪಹಣಿ ಹುಡುಕಾಟಕ್ಕೆ ಅಗತ್ಯ (ಅಥವಾ ಮಾಲೀಕರ ಹೆಸರು/ಖಾತಾ ಸಂಖ್ಯೆ).",
+        },
+      },
+      {
+        name: {
+          en: "Mobile Number & Digital Payment (Only for Signed i-RTC)",
+          kn: "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಮತ್ತು ಆನ್‌ಲೈನ್ ಪಾವತಿ (i-RTC ಗೆ ಮಾತ್ರ)",
+        },
+        notes: {
+          en: "UPI/Card/NetBanking for ₹15 signed i-RTC fee via Bhoomi Citizen Portal.",
+          kn: "₹15 ಶುಲ್ಕ ಪಾವತಿಸಿ ಡಿಜಿಟಲ್ ಸಹಿ ಪಹಣಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು.",
         },
       },
     ],
@@ -366,155 +396,171 @@ export const SERVICES: GovernmentService[] = [
       {
         step: 1,
         title: {
-          en: "Visit the Bhoomi portal",
-          kn: "ಭೂಮಿ ಪೋರ್ಟಲ್‌ಗೆ ಭೇಟಿ ನೀಡಿ",
+          en: "Open Official Bhoomi Land Records Portal",
+          kn: "ಅಧಿಕೃತ ಭೂಮಿ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
         },
         description: {
-          en: "[Demonstration content] Go to bhoomi.karnataka.gov.in and select the RTC option.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕೃತ bhoomi.karnataka.gov.in ಜಾಲತಾಣಕ್ಕೆ ತೆರಳಿ RTC ವೀಕ್ಷಣೆ ಆಯ್ಕೆಯನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ.",
+          en: "Visit landrecords.karnataka.gov.in and choose 'View RTC and MR' (free view) or 'i-RTC Wallet / Signed RTC' (for official signed PDF).",
+          kn: "landrecords.karnataka.gov.in ಗೆ ತೆರಳಿ ಉಚಿತ ವೀಕ್ಷಣೆಗೆ 'View RTC and MR' ಅಥವಾ ಅಧಿಕೃತ ಪ್ರತಿಗೆ 'i-RTC' ಆಯ್ಕೆಮಾಡಿ.",
         },
       },
       {
         step: 2,
         title: {
-          en: "Select district, taluk and village",
-          kn: "ಜಿಲ್ಲೆ, ತಾಲೂಕು ಮತ್ತು ಗ್ರಾಮವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          en: "Select Revenue Hierarchy & Survey Details",
+          kn: "ಗ್ರಾಮ ಮತ್ತು ಸರ್ವೇ ನಂಬರ್ ನಮೂದಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Use the dropdown menus to navigate to the correct location.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಡ್ರಾಪ್‌ಡೌನ್ ಮೆನುಗಳಿಂದ ನಿಮ್ಮ ಜಮೀನು ಇರುವ ಸರಿಯಾದ ಸ್ಥಳವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+          en: "Choose District, Taluk, Hobli, and Village, enter your Survey Number, Surnoc, and Hissa Number, and select the Period/Year.",
+          kn: "ಜಿಲ್ಲೆ, ತಾಲ್ಲೂಕು, ಹೋಬಳಿ ಮತ್ತು ಗ್ರಾಮ ಆಯ್ಕೆಮಾಡಿ ಸರ್ವೇ ನಂಬರ್ ಹಾಗೂ ಹಿಸ್ಸಾ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ.",
         },
       },
       {
         step: 3,
         title: {
-          en: "Enter survey number or owner name",
-          kn: "ಸರ್ವೇ ನಂಬರ್ ನಮೂದಿಸಿ",
+          en: "Fetch Record, Verify Owner/Loan Column & Download",
+          kn: "ಪಹಣಿ ವಿವರ ಪರಿಶೀಲಿಸಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
         },
         description: {
-          en: "[Demonstration content] Search using the land survey number or the owner's name.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಜಮೀನಿನ ಸರ್ವೇ ನಂಬರ್, ಹಿಸ್ಸಾ ನಂಬರ್ ನಮೂದಿಸಿ ಹುಡುಕಿ.",
-        },
-      },
-      {
-        step: 4,
-        title: {
-          en: "View and download",
-          kn: "ಪಹಣಿ ವೀಕ್ಷಿಸಿ ಮತ್ತು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
-        },
-        description: {
-          en: "[Demonstration content] The RTC will be displayed. Download and print as required.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಪರದೆಯ ಮೇಲೆ ಪಹಣಿ ಪ್ರದರ್ಶನಗೊಳ್ಳುತ್ತದೆ. ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಪ್ರಿಂಟ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+          en: "Verify Owner Extent (Column 9) and Liabilities/Loans (Column 11). For an official signed copy, pay ₹15 online via i-RTC or collect a stamped copy at Nadakacheri / Grama One.",
+          kn: "ಕಾಲಂ 9 (ಮಾಲೀಕರ ವಿವರ) ಮತ್ತು ಕಾಲಂ 11 (ಸಾಲ/ಋಣಭಾರ) ಪರಿಶೀಲಿಸಿ; ಅಧಿಕೃತ ಪ್ರತಿಗಾಗಿ ₹15 ಪಾವತಿಸಿ ಅಥವಾ ನಾಡಕಚೇರಿಯಲ್ಲಿ ಪಡೆಯಿರಿ.",
         },
       },
     ],
-    officialPortalUrl: "https://bhoomi.karnataka.gov.in",
+    beforeYouApply: [
+      {
+        en: "Always check Mutation (MR) pending status and Column 11 (Rights/Liabilities) before buying land or applying for farm loans.",
+        kn: "ಜಮೀನು ಖರೀದಿ ಅಥವಾ ಕೃಷಿ ಸಾಲದ ಮುನ್ನ ಪಹಣಿಯ ಕಾಲಂ 11 (ಋಣಭಾರ) ಮತ್ತು ಮ್ಯುಟೇಷನ್ ಬಾಕಿ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      },
+      {
+        en: "Free 'View RTC' printouts have an information-only watermark; use ₹15 signed i-RTC or Nadakacheri stamped RTC for banks and courts.",
+        kn: "ಉಚಿತ 'View RTC' ಪ್ರತಿ ಕೇವಲ ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ; ಬ್ಯಾಂಕ್/ಕೋರ್ಟ್ ಕೆಲಸಗಳಿಗೆ ₹15 ಶುಲ್ಕದ ಸಹಿ ಇರುವ i-RTC ಅಥವಾ ನಾಡಕಚೇರಿ ಪ್ರತಿ ಬಳಸಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Atalji Janasnehi Kendra (Nadakacheri), Grama One, Bapuji Seva Kendra, and Taluk Bhoomi Kiosk.",
+        kn: "ಅಟಲ್‌ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ (ನಾಡಕಚೇರಿ), ಗ್ರಾಮ ಒನ್, ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರ ಮತ್ತು ತಾಲ್ಲೂಕು ಭೂಮಿ ಕೇಂದ್ರ.",
+      },
+      helpline: "080-22113255 / 1902 (Bhoomi / Revenue Helpdesk)",
+    },
+    officialPortalUrl: "https://landrecords.karnataka.gov.in",
     officialPortalName: {
-      en: "Bhoomi Karnataka",
-      kn: "ಭೂಮಿ ಕರ್ನಾಟಕ (Bhoomi Portal)",
+      en: "Bhoomi Karnataka (Land Records)",
+      kn: "ಭೂಮಿ ಕರ್ನಾಟಕ (ಕಂದಾಯ ಭೂ ದಾಖಲೆಗಳು)",
     },
     source: {
       name: {
-        en: "Department of Stamps and Registration / Revenue, Karnataka",
-        kn: "ಕರ್ನಾಟಕ ಕಂದಾಯ ಇಲಾಖೆ — ಭೂಮಿ ಯೋಜನೆ",
+        en: "Revenue Department (Bhoomi Monitoring Cell), Government of Karnataka",
+        kn: "ಕಂದಾಯ ಇಲಾಖೆ (ಭೂಮಿ ಉಸ್ತುವಾರಿ ಕೋಶ), ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
       },
-      url: "https://bhoomi.karnataka.gov.in",
+      url: "https://landrecords.karnataka.gov.in",
     },
-    lastVerifiedDate: "2024-02-01",
-    isVerified: false,
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
     isFeatured: false,
     tags: {
-      en: ["land", "RTC", "bhoomi", "survey", "records", "agriculture"],
-      kn: ["ಭೂಮಿ", "ಆರ್‌ಟಿಸಿ", "ಪಹಣಿ", "ಸರ್ವೇ", "ಜಮೀನು ದಾಖಲೆ", "ಕೃಷಿ"],
+      en: ["land", "RTC", "pahani", "i-RTC", "bhoomi", "survey number", "mutation", "MR"],
+      kn: ["ಭೂಮಿ", "ಆರ್‌ಟಿಸಿ", "ಪಹಣಿ", "ಐ-ಆರ್‌ಟಿಸಿ", "ಸರ್ವೇ ನಂಬರ್", "ಮ್ಯುಟೇಷನ್"],
     },
   },
   {
     id: "4",
     slug: "sandhya-suraksha-pension",
     title: {
-      en: "Sandhya Suraksha Pension",
-      kn: "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಪಿಂಚಣಿ ಯೋಜನೆ",
+      en: "Sandhya Suraksha Yojana (Senior Citizen Pension)",
+      kn: "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಯೋಜನೆ (ಹಿರಿಯ ನಾಗರಿಕರ ಮಾಸಾಶನ)",
     },
     category: "social-welfare",
     shortDescription: {
-      en: "Monthly pension scheme for elderly citizens from Below Poverty Line (BPL) families in Karnataka.",
-      kn: "ಕರ್ನಾಟಕದ ಬಡತನ ರೇಖೆಗಿಂತ ಕೆಳಗಿರುವ (BPL) ಕುಟುಂಬಗಳ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಮಾಸಿಕ ಆರ್ಥಿಕ ನೆರವು ನೀಡುವ ಪಿಂಚಣಿ ಯೋಜನೆ.",
+      en: "₹1,200/month DBT social security pension for Karnataka senior citizens aged 65+ from economically weaker unorganised sectors.",
+      kn: "ಕರ್ನಾಟಕದ ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ಮತ್ತು ಅಸಂಘಟಿತ ವಲಯದ 65+ ವರ್ಷದ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ತಿಂಗಳಿಗೆ ₹1,200 ಮಾಸಾಶನ ಯೋಜನೆ.",
     },
     fullDescription: {
-      en: "The Sandhya Suraksha Yojane is a monthly pension scheme run by the Karnataka Government for elderly persons (aged 60 and above) belonging to Below Poverty Line (BPL) families. The scheme provides financial support to help senior citizens meet basic living expenses. Applications are processed through the Department of Social Welfare.",
-      kn: "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಯೋಜನೆಯು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಮಾಸಿಕ ಪಿಂಚಣಿ ಯೋಜನೆಯಾಗಿದ್ದು, ಬಡತನ ರೇಖೆಗಿಂತ ಕೆಳಗಿರುವ (BPL) ಕುಟುಂಬಗಳ 60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಆರ್ಥಿಕ ನೆರವು ನೀಡುತ್ತದೆ. ಹಿರಿಯರು ತಮ್ಮ ದೈನಂದಿನ ಜೀವನ ವೆಚ್ಚಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಇದು ನೆರವಾಗುತ್ತದೆ. ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಮೂಲಕ ಈ ಅರ್ಜಿಗಳನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲಾಗುತ್ತದೆ.",
+      en: "Sandhya Suraksha Yojana is administered by the Karnataka Revenue Department (Directorate of Social Security and Pensions) for senior citizens aged 65 and above from economically weaker backgrounds — including small/marginal farmers, agricultural labourers, weavers, fishermen, and urban unorganised workers. Eligible beneficiaries receive ₹1,200 per month directly via Aadhaar-linked DBT.",
+      kn: "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ ಯೋಜನೆಯನ್ನು ಕರ್ನಾಟಕ ಕಂದಾಯ ಇಲಾಖೆಯ ಸಾಮಾಜಿಕ ಭದ್ರತೆ ಮತ್ತು ಪಿಂಚಣಿ ನಿರ್ದೇಶನಾಲಯವು ನಡೆಸುತ್ತದೆ. ಸಣ್ಣ/ಅತಿಸಣ್ಣ ರೈತರು, ಕೃಷಿ ಕೂಲಿಕಾರರು, ನೇಕಾರರು, ಮೀನುಗಾರರು ಮತ್ತು ಅಸಂಘಟಿತ ವಲಯದ 65 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಅರ್ಹ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ತಿಂಗಳಿಗೆ ₹1,200 ಪಿಂಚಣಿ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ.",
     },
     eligibility: [
       {
         label: {
-          en: "Age",
-          kn: "ವಯೋಮಿತಿ",
+          en: "Age & Karnataka Domicile",
+          kn: "ವಯೋಮಿತಿ (65+) ಮತ್ತು ನಿವಾಸ",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Applicant must be aged 60 years or above.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಅರ್ಜಿದಾರರಿಗೆ 60 ವರ್ಷ ಅಥವಾ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚು ವಯಸ್ಸಾಗಿರಬೇಕು.",
+          en: "Applicant must be 65 years of age or older and a permanent resident of Karnataka.",
+          kn: "ಅರ್ಜಿದಾರರಿಗೆ ಕನಿಷ್ಠ 65 ವರ್ಷ ತುಂಬಿರಬೇಕು ಮತ್ತು ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಕಾಯಂ ನಿವಾಸಿಯಾಗಿರಬೇಕು.",
         },
       },
       {
         label: {
-          en: "BPL Status",
-          kn: "ಬಿಪಿಎಲ್ ಸ್ಥಿತಿ",
+          en: "Income, Deposits & Target Sectors",
+          kn: "ಆದಾಯ, ಠೇವಣಿ ಮಿತಿ ಮತ್ತು ವಲಯ ಅರ್ಹತೆ",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] The applicant must belong to a family listed in the BPL (Below Poverty Line) category.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಅರ್ಜಿದಾರರು ಬಡತನ ರೇಖೆಗಿಂತ ಕೆಳಗಿರುವ (BPL) ಕುಟುಂಬಕ್ಕೆ ಸೇರಿದವರಾಗಿರಬೇಕು.",
+          en: "Annual combined income of applicant & spouse must be within the prescribed Revenue threshold (typically ≤₹20,000/yr or BPL/unorganised sector norm), and combined bank/FD savings must not exceed ₹10,000.",
+          kn: "ಅರ್ಜಿದಾರರು ಮತ್ತು ಸಂಗಾತಿಯ ಒಟ್ಟು ಆದಾಯ ನಿಗದಿತ ಮಿತಿಯೊಳಗಿರಬೇಕು (ಬಿಪಿಎಲ್/ಅಸಂಘಟಿತ ವರ್ಗ) ಮತ್ತು ಒಟ್ಟು ಬ್ಯಾಂಕ್/ಸ್ಥಿರ ಠೇವಣಿ ₹10,000 ಮೀರಿರಬಾರದು.",
         },
       },
       {
         label: {
-          en: "Residency",
-          kn: "ನಿವಾಸ",
+          en: "No Overlapping Pension",
+          kn: "ಬೇರೆ ಪಿಂಚಣಿ ಪಡೆಯುತ್ತಿರಬಾರದು",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Must be a permanent resident of Karnataka.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಕರ್ನಾಟಕ ರಾಜ್ಯದ ಕಾಯಂ ನಿವಾಸಿಯಾಗಿರಬೇಕು.",
+          en: "Applicant must not already be receiving another state/central social security pension (Old Age, Widow, Disability, or PF/govt service pension).",
+          kn: "ಈಗಾಗಲೇ ಇಂದಿರಾಗಾಂಧಿ ವೃದ್ಧಾಪ್ಯ ವೇತನ, ವಿಧವಾ ವೇತನ, ಅಂಗವಿಕಲ ವೇತನ ಅಥವಾ ಇತರೆ ಸರ್ಕಾರಿ ಪಿಂಚಣಿ ಪಡೆಯುತ್ತಿರಬಾರದು.",
         },
       },
     ],
     documents: [
       {
         name: {
-          en: "Aadhaar Card",
-          kn: "ಆಧಾರ್ ಕಾರ್ಡ್",
+          en: "Aadhaar Card (Linked to Mobile & Bank)",
+          kn: "ಆಧಾರ್ ಕಾರ್ಡ್ (ಮೊಬೈಲ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಜೋಡಣೆ)",
         },
         notes: {
-          en: "[Demonstration content] For identity and age verification.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಗುರುತು ಮತ್ತು ವಯಸ್ಸಿನ ಪುರಾವೆಗಾಗಿ.",
+          en: "Mandatory for identity verification and DBT pension transfer.",
+          kn: "ಗುರುತು ಪರಿಶೀಲನೆ ಮತ್ತು DBT ಪಿಂಚಣಿ ಪಾವತಿಗೆ ಕಡ್ಡಾಯ.",
         },
       },
       {
         name: {
-          en: "BPL Ration Card",
-          kn: "ಬಿಪಿಎಲ್ ರೇಷನ್ ಕಾರ್ಡ್",
+          en: "Valid Age Proof (65+ Years)",
+          kn: "ವಯಸ್ಸಿನ ಪುರಾವೆ (65+ ವರ್ಷ)",
         },
         notes: {
-          en: "[Demonstration content] As proof of BPL status.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಬಿಪಿಎಲ್ ಕುಟುಂಬದ ಪುರಾವೆಗಾಗಿ.",
+          en: "EPIC/Voter ID, Ration Card, SSLC/Birth certificate, or District Surgeon Medical Age Certificate.",
+          kn: "ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ, ರೇಷನ್ ಕಾರ್ಡ್, ಶಾಲಾ ದಾಖಲೆ ಅಥವಾ ಸರ್ಕಾರಿ ವೈದ್ಯರ ವಯಸ್ಸಿನ ಪ್ರಮಾಣಪತ್ರ.",
         },
       },
       {
         name: {
-          en: "Bank account details",
-          kn: "ಬ್ಯಾಂಕ್ ಖಾತೆಯ ವಿವರಗಳು",
+          en: "Income Certificate / BPL Ration Card & Residence Proof",
+          kn: "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ / ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಮತ್ತು ನಿವಾಸ ದಾಖಲೆ",
         },
         notes: {
-          en: "[Demonstration content] Pension is transferred directly to the bank account.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಪಿಂಚಣಿ ಹಣವನ್ನು ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಮಾಡಲು.",
+          en: "Nadakacheri Income Certificate / BPL card establishing economic eligibility.",
+          kn: "ನಾಡಕಚೇರಿ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಬಿಪಿಎಲ್ ಪಡಿತರ ಚೀಟಿ.",
         },
       },
       {
         name: {
-          en: "Age proof",
-          kn: "ವಯಸ್ಸಿನ ಪುರಾವೆ",
+          en: "Aadhaar-Seeded Bank or Post Office Passbook",
+          kn: "ಆಧಾರ್ ಜೋಡಣೆಯಾದ ಬ್ಯಾಂಕ್ / ಅಂಚೆ ಕಚೇರಿ ಪಾಸ್‌ಬುಕ್",
         },
         notes: {
-          en: "[Demonstration content] Birth certificate or school certificate.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಜನನ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಶಾಲಾ ದಾಖಲೆ.",
+          en: "For monthly ₹1,200 DBT credit.",
+          kn: "ತಿಂಗಳಿಗೆ ₹1,200 ನೇರ ಜಮೆಗಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Passport Photographs (2 Copies) & Unorganised Occupation Note",
+          kn: "ಪಾಸ್‌ಪೋರ್ಟ್ ಭಾವಚಿತ್ರಗಳು ಮತ್ತು ವೃತ್ತಿ ವಿವರ",
+        },
+        notes: {
+          en: "Self-declaration confirming occupation (farmer/weaver/labourer/etc.) and no duplicate pension.",
+          kn: "ಅಸಂಘಟಿತ ವಲಯದ ವೃತ್ತಿ ಮತ್ತು ಬೇರೆ ಪಿಂಚಣಿ ಪಡೆಯದಿರುವ ಸ್ವಯಂ ಘೋಷಣೆ.",
         },
       },
     ],
@@ -522,166 +568,161 @@ export const SERVICES: GovernmentService[] = [
       {
         step: 1,
         title: {
-          en: "Visit the Seva Sindhu portal or local office",
-          kn: "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್ ಅಥವಾ ಕಚೇರಿಗೆ ಭೇಟಿ ನೀಡಿ",
+          en: "Apply via Seva Sindhu or Nadakacheri / Grama One",
+          kn: "ಸೇವಾ ಸಿಂಧು ಅಥವಾ ನಾಡಕಚೇರಿ / ಗ್ರಾಮ ಒನ್ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Access sevasindhu.karnataka.gov.in or visit your Gram Panchayat or Taluk Social Welfare Office.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕೃತ sevasindhu.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ / ತಾಲೂಕು ಸಮಾಜ ಕಲ್ಯಾಣ ಕಚೇರಿಗೆ ತೆರಳಿ.",
+          en: "Access sevasindhu.karnataka.gov.in (or visit your Hobli Nadakacheri / Grama One / Bangalore One / Karnataka One center) and select Sandhya Suraksha Pension.",
+          kn: "sevasindhu.karnataka.gov.in ಗೆ ತೆರಳಿ ಅಥವಾ ಹತ್ತಿರದ ನಾಡಕಚೇರಿ (AJSK) / ಗ್ರಾಮ ಒನ್ / ಕರ್ನಾಟಕ ಒನ್ ಕೇಂದ್ರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ.",
         },
       },
       {
         step: 2,
         title: {
-          en: "Complete the application form",
-          kn: "ಅರ್ಜಿ ನಮೂನೆಯನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+          en: "Submit Age, Income & Bank Details",
+          kn: "ವಯಸ್ಸು, ಆದಾಯ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಸಲ್ಲಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Fill in personal, family, and bank account details.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವೈಯಕ್ತಿಕ, ಕುಟುಂಬ ಹಾಗೂ ಬ್ಯಾಂಕ್ ಖಾತೆಯ ವಿವರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ.",
+          en: "Fill the application with Aadhaar, age proof, bank passbook, and BPL/income details, and save your acknowledgement / RD application number.",
+          kn: "ಆಧಾರ್, ವಯಸ್ಸಿನ ದಾಖಲೆ, ಆದಾಯ ವಿವರ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಮಾಹಿತಿ ನೀಡಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆ ಪಡೆಯಿರಿ.",
         },
       },
       {
         step: 3,
         title: {
-          en: "Attach required documents",
-          kn: "ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಲಗತ್ತಿಸಿ",
+          en: "Revenue Inspection, Sanction Order & Track on Nadakacheri",
+          kn: "ಕಂದಾಯ ಪರಿಶೀಲನೆ, ಮಂಜೂರಾತಿ ಮತ್ತು ನಾಡಕಚೇರಿ ಟ್ರ್ಯಾಕಿಂಗ್",
         },
         description: {
-          en: "[Demonstration content] Submit copies of the required documents.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಗತ್ಯವಿರುವ ಎಲ್ಲಾ ದಾಖಲೆಗಳ ಪ್ರತಿಗಳನ್ನು ಸಲ್ಲಿಸಿ.",
-        },
-      },
-      {
-        step: 4,
-        title: {
-          en: "Submission and verification",
-          kn: "ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಮತ್ತು ಪರಿಶೀಲನೆ",
-        },
-        description: {
-          en: "[Demonstration content] The application is verified by the Social Welfare Department.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಅಧಿಕಾರಿಗಳು ಅರ್ಜಿಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ.",
-        },
-      },
-      {
-        step: 5,
-        title: {
-          en: "Approval and disbursement",
-          kn: "ಅನುಮೋದನೆ ಮತ್ತು ಪಿಂಚಣಿ ಜಮೆ",
-        },
-        description: {
-          en: "[Demonstration content] Once approved, the pension is disbursed directly to the bank account monthly.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅನುಮೋದನೆ ದೊರೆತ ನಂತರ ಪ್ರತಿ ತಿಂಗಳು ಪಿಂಚಣಿ ಹಣ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ.",
+          en: "Village Accountant / Revenue Inspector verifies eligibility before Tahsildar sanction. Track status using your application number on nadakacheri.karnataka.gov.in.",
+          kn: "ಗ್ರಾಮ ಲೆಕ್ಕಾಧಿಕಾರಿ ಮತ್ತು ಕಂದಾಯ ನಿರೀಕ್ಷಕರ ಪರಿಶೀಲನೆಯ ನಂತರ ತಹಶೀಲ್ದಾರ್ ಮಂಜೂರಾತಿ ನೀಡುತ್ತಾರೆ; nadakacheri.karnataka.gov.in ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ.",
         },
       },
     ],
-    officialPortalUrl: "https://sevasindhu.karnataka.gov.in",
+    beforeYouApply: [
+      {
+        en: "Ensure the senior citizen's bank account has Aadhaar NPCI seeding active and is not dormant before applying.",
+        kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮುನ್ನ ಹಿರಿಯ ನಾಗರಿಕರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ NPCI ಸೀಡಿಂಗ್ ಆಗಿರುವುದನ್ನು ಮತ್ತು ಖಾತೆ ಚಾಲನೆಯಲ್ಲಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      },
+      {
+        en: "For faster local processing, most senior citizens apply assisted at Hobli Nadakacheri (AJSK) or Grama One with original documents.",
+        kn: "ಸುಲಭ ಮತ್ತು ವೇಗದ ಪ್ರಕ್ರಿಯೆಗಾಗಿ ಹತ್ತಿರದ ನಾಡಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಕೇಂದ್ರದಲ್ಲಿ ಮೂಲ ದಾಖಲೆಗಳೊಂದಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Atalji Janasnehi Kendra (Nadakacheri / AJSK), Grama One, Karnataka One, Bangalore One, or Taluk Tahsildar Social Security Cell.",
+        kn: "ಅಟಲ್‌ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ (ನಾಡಕಚೇರಿ), ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ತಾಲ್ಲೂಕು ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ.",
+      },
+      helpline: "155245 / 080-22223821 (DSSP Pension Helpline) | 080-24410574 (Seva Sindhu)",
+    },
+    officialPortalUrl: "https://nadakacheri.karnataka.gov.in",
     officialPortalName: {
-      en: "Seva Sindhu Karnataka",
-      kn: "ಸೇವಾ ಸಿಂಧು ಕರ್ನಾಟಕ (Seva Sindhu)",
+      en: "Nadakacheri (AJSK) / Seva Sindhu",
+      kn: "ನಾಡಕಚೇರಿ (AJSK) / ಸೇವಾ ಸಿಂಧು",
     },
     source: {
       name: {
-        en: "Karnataka Department of Social Welfare",
-        kn: "ಕರ್ನಾಟಕ ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+        en: "Directorate of Social Security & Pensions (Revenue Dept), Karnataka",
+        kn: "ಸಾಮಾಜಿಕ ಭದ್ರತೆ ಮತ್ತು ಪಿಂಚಣಿ ನಿರ್ದೇಶನಾಲಯ (ಕಂದಾಯ ಇಲಾಖೆ), ಕರ್ನಾಟಕ",
       },
-      url: "https://dsw.karnataka.gov.in",
+      url: "https://dssp.karnataka.gov.in",
     },
-    lastVerifiedDate: "2024-01-20",
-    isVerified: false,
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
     isFeatured: false,
     tags: {
-      en: ["pension", "elderly", "BPL", "senior citizen", "social welfare"],
-      kn: ["ಪಿಂಚಣಿ", "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ", "ಹಿರಿಯ ನಾಗರಿಕರು", "ಬಿಪಿಎಲ್", "ಸಮಾಜ ಕಲ್ಯಾಣ"],
+      en: ["pension", "sandhya suraksha", "senior citizen", "65+", "1200", "elderly", "nadakacheri", "social security"],
+      kn: ["ಪಿಂಚಣಿ", "ಸಂಧ್ಯಾ ಸುರಕ್ಷಾ", "ಹಿರಿಯ ನಾಗರಿಕರು", "65 ವರ್ಷ", "ಮಾಸಾಶನ", "ನಾಡಕಚೇರಿ"],
     },
   },
   {
     id: "5",
     slug: "pm-kisan-samman-nidhi",
     title: {
-      en: "PM-KISAN Samman Nidhi",
-      kn: "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ (PM-KISAN)",
+      en: "PM-KISAN Samman Nidhi (with Karnataka FRUITS ID)",
+      kn: "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ (PM-KISAN ಮತ್ತು FRUITS ID)",
     },
     category: "agriculture",
     shortDescription: {
-      en: "Central government income support scheme providing ₹6,000 per year to eligible farmer families in three equal instalments.",
-      kn: "ಅರ್ಹ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹6,000 ಮೊತ್ತವನ್ನು ಮೂರು ಸಮಾನ ಕಂತುಗಳಲ್ಲಿ ಒದಗಿಸುವ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಆದಾಯ ಬೆಂಬಲ ಯೋಜನೆ.",
+      en: "₹6,000/year (3 × ₹2,000 DBT instalments) for landholding farmer families — requires FRUITS ID, Land Seeding & e-KYC in Karnataka.",
+      kn: "ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹6,000 (₹2,000 × 3 ಕಂತುಗಳು) ನೆರವು — ಕರ್ನಾಟಕದಲ್ಲಿ FRUITS ID ಮತ್ತು ಇ-ಕೆವೈಸಿ ಕಡ್ಡಾಯ.",
     },
     fullDescription: {
-      en: "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi) is a central government scheme that provides income support of ₹6,000 per year to small and marginal farmer families across India. The amount is paid in three equal instalments of ₹2,000 each directly into the farmer's bank account. Karnataka farmers can apply and check their status through the official PM-KISAN portal.",
-      kn: "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ (PM-KISAN) ಯೋಜನೆಯು ಭಾರತದ ಸಣ್ಣ ಮತ್ತು ಅತಿ ಸಣ್ಣ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವಾರ್ಷಿಕ ₹6,000 ಆದಾಯ ಬೆಂಬಲವನ್ನು ನೀಡುವ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಯೋಜನೆಯಾಗಿದೆ. ಈ ಹಣವನ್ನು ತಲಾ ₹2,000 ದಂತೆ ಮೂರು ಕಂತುಗಳಲ್ಲಿ ನೇರವಾಗಿ ರೈತರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಮಾಡಲಾಗುತ್ತದೆ. ಕರ್ನಾಟಕದ ರೈತರು ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು ಮತ್ತು ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಬಹುದು.",
+      en: "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) transfers ₹6,000 annually in three equal ₹2,000 instalments to landholding farmer families across India. In Karnataka, PM-KISAN is integrated with the state's FRUITS (Farmer Registration and Unified Beneficiary Information System) database, making an active FRUITS ID (FID), Bhoomi RTC land seeding, Aadhaar e-KYC, and NPCI bank mapping mandatory for uninterrupted payments.",
+      kn: "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ (PM-KISAN) ಯೋಜನೆಯಡಿ ಅರ್ಹ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ ₹6,000 (ತಲಾ ₹2,000 ರಂತೆ 3 ಕಂತುಗಳು) ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ. ಕರ್ನಾಟಕದಲ್ಲಿ ಇದು ರಾಜ್ಯದ FRUITS ತಂತ್ರಾಂಶದೊಂದಿಗೆ ಸಂಪರ್ಕ ಹೊಂದಿದ್ದು, ರೈತರು FRUITS ID (FID), ಭೂಮಿ RTC ಜೋಡಣೆ, ಇ-ಕೆವೈಸಿ ಮತ್ತು NPCI ಬ್ಯಾಂಕ್ ಸೀಡಿಂಗ್ ಹೊಂದಿರುವುದು ಕಡ್ಡಾಯ.",
     },
     eligibility: [
       {
         label: {
-          en: "Farmer Category",
-          kn: "ರೈತರ ವರ್ಗ",
+          en: "Cultivable Land Ownership (Bhoomi RTC)",
+          kn: "ಕೃಷಿ ಭೂಮಿ ಮಾಲೀಕತ್ವ (ಭೂಮಿ RTC)",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Small and marginal farmer families with combined landholding of up to 2 hectares.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] 2 ಹೆಕ್ಟೇರ್‌ವರೆಗೆ ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವ ಸಣ್ಣ ಮತ್ತು ಅತಿ ಸಣ್ಣ ರೈತ ಕುಟುಂಬಗಳು.",
+          en: "Landholding farmer family (husband, wife, minor children) with cultivable agricultural land recorded under their name in Karnataka Bhoomi RTC.",
+          kn: "ರೈತ ಕುಟುಂಬದ ಸದಸ್ಯರ ಹೆಸರಿನಲ್ಲಿ ಕರ್ನಾಟಕದ ಭೂಮಿ RTC ದಾಖಲೆಯಲ್ಲಿ ಕೃಷಿ ಭೂಮಿ ನೋಂದಣಿಯಾಗಿರಬೇಕು.",
         },
       },
       {
         label: {
-          en: "Land Ownership",
-          kn: "ಜಮೀನಿನ ಮಾಲೀಕತ್ವ",
+          en: "FRUITS ID, e-KYC & NPCI Mapping",
+          kn: "FRUITS ID, ಇ-ಕೆವೈಸಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಸೀಡಿಂಗ್",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] The farmer's name should appear in land records.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಜಮೀನಿನ ಪಹಣಿ ಅಥವಾ ಕಂದಾಯ ದಾಖಲೆಗಳಲ್ಲಿ ರೈತರ ಹೆಸರು ಇರಬೇಕು.",
+          en: "Must possess a Karnataka FRUITS ID (FID) linked to RTC survey numbers, complete PM-KISAN e-KYC, and hold an NPCI Aadhaar-seeded bank account.",
+          kn: "RTC ಸರ್ವೇ ನಂಬರ್‌ಗೆ ಲಿಂಕ್ ಆದ FRUITS ID (FID), PM-KISAN ಇ-ಕೆವೈಸಿ ಮತ್ತು NPCI ಆಧಾರ್ ಜೋಡಣೆ ಬ್ಯಾಂಕ್ ಖಾತೆ ಇರಬೇಕು.",
         },
       },
       {
         label: {
-          en: "Exclusions",
-          kn: "ಅನರ್ಹತೆಯ ನಿಯಮಗಳು",
+          en: "Statutory Exclusion Categories",
+          kn: "ಅನರ್ಹ ವರ್ಗಗಳು",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Families with income tax payers, government employees, or institutional land holders may be excluded. Refer to official guidelines.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರು, ಸರ್ಕಾರಿ ನೌಕರರು ಹಾಗೂ ಸಾಂಸ್ಥಿಕ ಭೂ ಮಾಲೀಕರು ಈ ಯೋಜನೆಗೆ ಅರ್ಹರಾಗಿರುವುದಿಲ್ಲ. ಅಧಿಕೃತ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಗಮನಿಸಿ.",
+          en: "Institutional landholders, current/former constitutional & ministerial post holders, serving/retired govt employees (excluding Group D/MTS), pensioners drawing ≥₹10,000/month, income-tax payers, and registered professionals (doctors, engineers, lawyers, CAs) are excluded.",
+          kn: "ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರು, ಸರ್ಕಾರಿ ನೌಕರರು (ಗ್ರೂಪ್-ಡಿ ಹೊರತುಪಡಿಸಿ), ₹10,000+ ಪಿಂಚಣಿದಾರರು, ವೃತ್ತಿಪರರು (ವೈದ್ಯರು, ವಕೀಲರು, ಇಂಜಿನಿಯರ್‌ಗಳು) ಮತ್ತು ಸಾಂಸ್ಥಿಕ ಭೂಮಾಲೀಕರು ಅರ್ಹರಲ್ಲ.",
         },
       },
     ],
     documents: [
       {
         name: {
-          en: "Aadhaar Card",
-          kn: "ಆಧಾರ್ ಕಾರ್ಡ್",
+          en: "Karnataka FRUITS ID (FID Number)",
+          kn: "ಕರ್ನಾಟಕ FRUITS ಗುರುತಿನ ಸಂಖ್ಯೆ (FID)",
         },
         notes: {
-          en: "[Demonstration content] Mandatory for Aadhaar-linked payment.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಆಧಾರ್ ಆಧಾರಿತ ಪಾವತಿಗಾಗಿ ಕಡ್ಡಾಯ.",
+          en: "Generated at fruits.karnataka.gov.in or Raitha Samparka Kendra linking all land parcels.",
+          kn: "fruits.karnataka.gov.in ಅಥವಾ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ ಸೃಜಿಸಿದ ರೈತ ಐಡಿ.",
         },
       },
       {
         name: {
-          en: "Land records / RTC",
-          kn: "ಜಮೀನಿನ ಪಹಣಿ (RTC)",
+          en: "Aadhaar Card & Aadhaar-Linked Mobile Number",
+          kn: "ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಆಧಾರ್ ಜೋಡಣೆ ಮೊಬೈಲ್",
         },
         notes: {
-          en: "[Demonstration content] As proof of agricultural landholding.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿರುವ ಪುರಾವೆಗಾಗಿ.",
+          en: "Mandatory for OTP / biometric e-KYC on pmkisan.gov.in and FRUITS.",
+          kn: "ಇ-ಕೆವೈಸಿ ಮತ್ತು OTP ದೃಢೀಕರಣಕ್ಕಾಗಿ ಕಡ್ಡಾಯ.",
         },
       },
       {
         name: {
-          en: "Bank account passbook",
-          kn: "ಬ್ಯಾಂಕ್ ಖಾತೆಯ ಪಾಸ್‌ಬುಕ್",
+          en: "Bhoomi RTC (Pahani) & Mutation Details",
+          kn: "ಭೂಮಿ ಆರ್‌ಟಿಸಿ (ಪಹಣಿ) ದಾಖಲೆಗಳು",
         },
         notes: {
-          en: "[Demonstration content] For direct benefit transfer.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ನೇರ ನಗದು ವರ್ಗಾವಣೆಗಾಗಿ (DBT).",
+          en: "Confirming farmer's name and survey/hissa numbers in Karnataka land records.",
+          kn: "ಕೃಷಿ ಜಮೀನಿನ ಸರ್ವೇ ಮತ್ತು ಮಾಲೀಕತ್ವ ದೃಢೀಕರಣಕ್ಕಾಗಿ.",
         },
       },
       {
         name: {
-          en: "Mobile number",
-          kn: "ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+          en: "NPCI / Aadhaar-Seeded Bank Passbook",
+          kn: "NPCI / ಆಧಾರ್ ಜೋಡಣೆ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
         },
         notes: {
-          en: "[Demonstration content] Registered mobile number for OTP verification.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಒಟಿಪಿ ಪರಿಶೀಲನೆಗಾಗಿ ನೋಂದಾಯಿತ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ.",
+          en: "Payments are sent strictly via Aadhaar Payment Bridge (APB) to the NPCI-mapped account.",
+          kn: "₹2,000 ಕಂತುಗಳು ನೇರವಾಗಿ NPCI ಆಧಾರ್-ಮ್ಯಾಪ್ ಆದ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತವೆ.",
         },
       },
     ],
@@ -689,136 +730,151 @@ export const SERVICES: GovernmentService[] = [
       {
         step: 1,
         title: {
-          en: "Visit the PM-KISAN portal",
-          kn: "ಪಿಎಂ-ಕಿಸಾನ್ ಅಧಿಕೃತ ಜಾಲತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ",
+          en: "Create & Verify Karnataka FRUITS ID (FID)",
+          kn: "ಕರ್ನಾಟಕ FRUITS ID (FID) ರಚಿಸಿ ಪರಿಶೀಲಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Go to pmkisan.gov.in and choose 'New Farmer Registration'.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] pmkisan.gov.in ಗೆ ತೆರಳಿ 'New Farmer Registration' (ಹೊಸ ರೈತರ ನೋಂದಣಿ) ಆಯ್ಕೆಮಾಡಿ.",
+          en: "Register on fruits.karnataka.gov.in (or visit Raitha Samparka Kendra) using Aadhaar and Bhoomi RTC survey numbers so all agricultural parcels are mapped to one FID.",
+          kn: "fruits.karnataka.gov.in (ಅಥವಾ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ) ಮೂಲಕ ಆಧಾರ್ ಮತ್ತು ಭೂಮಿ RTC ಬಳಸಿ FRUITS ID ಸೃಜಿಸಿ.",
         },
       },
       {
         step: 2,
         title: {
-          en: "Enter Aadhaar details",
-          kn: "ಆಧಾರ್ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ",
+          en: "Register on PM-KISAN & Complete Mandatory e-KYC",
+          kn: "PM-KISAN ನೋಂದಣಿ ಮತ್ತು ಕಡ್ಡಾಯ ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Provide your Aadhaar number and mobile number for verification.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಪರಿಶೀಲನೆಗಾಗಿ ನಿಮ್ಮ ಆಧಾರ್ ಸಂಖ್ಯೆ ಮತ್ತು ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.",
+          en: "On pmkisan.gov.in, use 'New Farmer Registration' (if new) and complete 'e-KYC' via Aadhaar OTP, PM-KISAN Face-Auth app, or CSC/Grama One biometrics.",
+          kn: "pmkisan.gov.in ನಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿ ಆಧಾರ್ OTP, Face-Auth ಆ್ಯಪ್ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಮೂಲಕ ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ.",
         },
       },
       {
         step: 3,
         title: {
-          en: "Fill the registration form",
-          kn: "ನೋಂದಣಿ ನಮೂನೆಯನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+          en: "Verify 'Know Your Status' (Land Seeding, e-KYC & Bank)",
+          kn: "ಲ್ಯಾಂಡ್ ಸೀಡಿಂಗ್, ಇ-ಕೆವೈಸಿ ಮತ್ತು ಪಾವತಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Enter personal, bank, and land details as required.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಹಾಗೂ ಜಮೀನಿನ ಸರ್ವೇ ವಿವರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ.",
-        },
-      },
-      {
-        step: 4,
-        title: {
-          en: "Submit for verification",
-          kn: "ಪರಿಶೀಲನೆಗಾಗಿ ಸಲ್ಲಿಸಿ",
-        },
-        description: {
-          en: "[Demonstration content] The state government verifies the land records and eligibility.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ರಾಜ್ಯ ಸರ್ಕಾರವು ಕೃಷಿ ಭೂಮಿಯ ವಿವರ ಮತ್ತು ಅರ್ಹತೆಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.",
-        },
-      },
-      {
-        step: 5,
-        title: {
-          en: "Receive instalments",
-          kn: "ಕಂತುಗಳ ಹಣ ಸ್ವೀಕರಿಸಿ",
-        },
-        description: {
-          en: "[Demonstration content] Once approved, instalments are transferred directly to the linked bank account.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅನುಮೋದನೆ ದೊರೆತ ನಂತರ ಹಣವು ನೇರವಾಗಿ ಆಧಾರ್ ಜೋಡಣೆಯಾದ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ.",
+          en: "Check 'Know Your Status' on pmkisan.gov.in — confirm all three show 'YES': Land Seeding, e-KYC Status, and Aadhaar Bank Account Seeding.",
+          kn: "pmkisan.gov.in ನಲ್ಲಿ 'Know Your Status' ಪರಿಶೀಲಿಸಿ ಲ್ಯಾಂಡ್ ಸೀಡಿಂಗ್, ಇ-ಕೆವೈಸಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಸೀಡಿಂಗ್ ಮೂರಕ್ಕೂ 'YES' ಇರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Only ONE member per farmer family (husband, wife, minor children) can receive PM-KISAN benefits; duplicate family claims are recovered.",
+        kn: "ಒಂದು ರೈತ ಕುಟುಂಬದಲ್ಲಿ (ಪತಿ, ಪತ್ನಿ, ಅಪ್ರಾಪ್ತ ಮಕ್ಕಳು) ಒಬ್ಬರಿಗೆ ಮಾತ್ರ PM-KISAN ಸೌಲಭ್ಯ ದೊರೆಯುತ್ತದೆ.",
+      },
+      {
+        en: "If 'Land Seeding' shows NO on pmkisan.gov.in, update your RTC survey numbers in your Karnataka FRUITS ID at the nearest Raitha Samparka Kendra.",
+        kn: "'Land Seeding: NO' ಎಂದು ತೋರಿಸಿದರೆ ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ FRUITS ID ಗೆ ನಿಮ್ಮ ಪಹಣಿ ಸರ್ವೇ ನಂಬರ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿಸಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Raitha Samparka Kendra (RSK), Grama One, Common Service Centres (CSC), and Taluk Agriculture / Tahsildar Office.",
+        kn: "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK), ಗ್ರಾಮ ಒನ್, ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ (CSC) ಮತ್ತು ತಾಲ್ಲೂಕು ಕೃಷಿ/ತಹಶೀಲ್ದಾರ್ ಕಚೇರಿ.",
+      },
+      helpline: "155261 / 011-24300606 (PM-KISAN) | 1800-425-3553 (Karnataka Krishi Helpline)",
+    },
     officialPortalUrl: "https://pmkisan.gov.in",
     officialPortalName: {
-      en: "PM-KISAN Official Portal",
-      kn: "ಪಿಎಂ-ಕಿಸಾನ್ ಅಧಿಕೃತ ಪೋರ್ಟಲ್",
+      en: "PM-KISAN Official Portal / FRUITS",
+      kn: "PM-KISAN ಅಧಿಕೃತ ಪೋರ್ಟಲ್ / FRUITS",
     },
     source: {
       name: {
-        en: "Ministry of Agriculture & Farmers Welfare, Government of India",
-        kn: "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ",
+        en: "Ministry of Agriculture & Karnataka Agriculture Dept (FRUITS)",
+        kn: "ಭಾರತ ಸರ್ಕಾರ ಕೃಷಿ ಸಚಿವಾಲಯ ಮತ್ತು ಕರ್ನಾಟಕ ಕೃಷಿ ಇಲಾಖೆ (FRUITS)",
       },
-      url: "https://pmkisan.gov.in",
+      url: "https://fruits.karnataka.gov.in",
     },
-    lastVerifiedDate: "2024-02-10",
-    isVerified: false,
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
     isFeatured: false,
     tags: {
-      en: ["farmer", "PM-KISAN", "agriculture", "subsidy", "income support"],
-      kn: ["ರೈತ", "ಪಿಎಂ ಕಿಸಾನ್", "ಕೃಷಿ", "ಸಹಾಯಧನ", "ಆದಾಯ ನೆರವು"],
+      en: ["PM-KISAN", "FRUITS ID", "farmer", "e-KYC", "land seeding", "6000", "agriculture"],
+      kn: ["ಪಿಎಂ-ಕಿಸಾನ್", "FRUITS ID", "ರೈತ", "ಇ-ಕೆವೈಸಿ", "ಕೃಷಿ", "ಸಹಾಯಧನ"],
     },
   },
   {
     id: "6",
     slug: "ayushman-bharat-pmjay",
     title: {
-      en: "Ayushman Bharat (PM-JAY)",
-      kn: "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ (PM-JAY - ಆರೋಗ್ಯ ಕರ್ನಾಟಕ)",
+      en: "Ayushman Bharat — Arogya Karnataka (AB-ArK / PM-JAY)",
+      kn: "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ — ಆರೋಗ್ಯ ಕರ್ನಾಟಕ (AB-ArK / PM-JAY)",
     },
     category: "health",
     shortDescription: {
-      en: "National health insurance scheme providing coverage up to ₹5 lakh per family per year for hospitalisation.",
-      kn: "ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆಗಾಗಿ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ಉಚಿತ ಆರೋಗ್ಯ ವಿಮೆ ಒದಗಿಸುವ ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ರಕ್ಷಣಾ ಯೋಜನೆ.",
+      en: "Up to ₹5 lakh/year cashless hospitalisation for BPL/AAY families (and subsidized co-pay treatment for APL) via SAST empanelled hospitals.",
+      kn: "ಬಿಪಿಎಲ್/ಅಂತ್ಯೋದಯ ಕುಟುಂಬಗಳಿಗೆ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ಉಚಿತ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ (ಹಾಗೂ ಎಪಿಎಲ್ ಕುಟುಂಬಗಳಿಗೆ ಸಹ-ಪಾವತಿ ರಿಯಾಯಿತಿ ಚಿಕಿತ್ಸೆ).",
     },
     fullDescription: {
-      en: "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (PM-JAY) is India's national health insurance scheme that provides coverage of up to ₹5 lakh per family per year for secondary and tertiary hospitalization. In Karnataka, it is implemented alongside the state's own Arogya Karnataka scheme. Beneficiaries can avail cashless treatment at empanelled hospitals.",
-      kn: "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ - ಪ್ರಧಾನ ಮಂತ್ರಿ ಜನ ಆರೋಗ್ಯ ಯೋಜನೆ (PM-JAY) ಭಾರತ ಸರ್ಕಾರದ ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ವಿಮಾ ಯೋಜನೆಯಾಗಿದ್ದು, ಆಸ್ಪತ್ರೆ ದಾಖಲಾತಿಗಾಗಿ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ಚಿಕಿತ್ಸಾ ವೆಚ್ಚವನ್ನು ಒದಗಿಸುತ್ತದೆ. ಕರ್ನಾಟಕದಲ್ಲಿ ಇದನ್ನು ರಾಜ್ಯದ ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಯೋಜನೆಯೊಂದಿಗೆ ಸಂಯೋಜಿಸಿ ಜಾರಿಗೊಳಿಸಲಾಗಿದೆ. ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ ಪಡೆಯಬಹುದು.",
+      en: "In Karnataka, the central Ayushman Bharat PM-JAY scheme is merged with Karnataka's Arogya Karnataka into AB-ArK, implemented by the Suvarna Arogya Suraksha Trust (SAST). Eligible BPL and Antyodaya (AAY) households receive up to ₹5 lakh per family per year in 100% cashless secondary and tertiary care at empanelled hospitals, while APL households receive subsidized co-pay coverage.",
+      kn: "ಕರ್ನಾಟಕದಲ್ಲಿ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಆಯುಷ್ಮಾನ್ ಭಾರತ್ (PM-JAY) ಮತ್ತು ರಾಜ್ಯದ ಆರೋಗ್ಯ ಕರ್ನಾಟಕ ಯೋಜನೆಯನ್ನು ವಿಲೀನಗೊಳಿಸಿ 'ಆಯುಷ್ಮಾನ್ ಭಾರತ್ - ಆರೋಗ್ಯ ಕರ್ನಾಟಕ (AB-ArK)' ಎಂದು ಸುವರ್ಣ ಆರೋಗ್ಯ ಸುರಕ್ಷಾ ಟ್ರಸ್ಟ್ (SAST) ಮೂಲಕ ಅನುಷ್ಠಾನಗೊಳಿಸಲಾಗಿದೆ. ಬಿಪಿಎಲ್ ಕುಟುಂಬಗಳಿಗೆ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ಸಂಪೂರ್ಣ ನಗದುರಹಿತ ಮತ್ತು ಎಪಿಎಲ್ ಕುಟುಂಬಗಳಿಗೆ ಸಹ-ಪಾವತಿ ದರದಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಲಭ್ಯವಿದೆ.",
     },
     eligibility: [
       {
         label: {
-          en: "SECC Data",
-          kn: "ಸಾಮಾಜಿಕ-ಆರ್ಥಿಕ ಗಣತಿ ಮಾಹಿತಿ",
+          en: "BPL / AAY & SECC Families (100% Cashless)",
+          kn: "ಬಿಪಿಎಲ್ / ಅಂತ್ಯೋದಯ ಕುಟುಂಬಗಳು (ಶೇ. 100 ಉಚಿತ)",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Eligibility is based on Socio-Economic Caste Census (SECC) 2011 data for rural and urban poor.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಗ್ರಾಮೀಣ ಮತ್ತು ನಗರ ಪ್ರದೇಶಗಳ ಬಡ ಕುಟುಂಬಗಳ SECC 2011 ದತ್ತಾಂಶದ ಆಧಾರದ ಮೇಲೆ ಅರ್ಹತೆ ನಿರ್ಧರಿಸಲಾಗುತ್ತದೆ.",
+          en: "Karnataka residents holding valid BPL / AAY Ration Cards or listed in SECC-2011 (plus senior citizens aged 70+ under AB-PMJAY expansion) receive up to ₹5,00,000/family/year cashless care with no cap on family size.",
+          kn: "ಕರ್ನಾಟಕದ ಬಿಪಿಎಲ್/AAY ಪಡಿತರ ಚೀಟಿ ಅಥವಾ SECC ಪಟ್ಟಿಯಲ್ಲಿರುವ ಕುಟುಂಬಗಳಿಗೆ (ಹಾಗೂ 70+ ಹಿರಿಯ ನಾಗರಿಕರ ಕವರ್) ಕುಟುಂಬ ಗಾತ್ರ ಮಿತಿಯಿಲ್ಲದೆ ವಾರ್ಷಿಕ ₹5 ಲಕ್ಷದವರೆಗೆ ಉಚಿತ ಚಿಕಿತ್ಸೆ.",
         },
       },
       {
         label: {
-          en: "No family size cap",
-          kn: "ಕುಟುಂಬದ ಗಾತ್ರದ ಮಿತಿಯಿಲ್ಲ",
+          en: "APL Families (Subsidized Co-Pay)",
+          kn: "ಎಪಿಎಲ್ ಕುಟುಂಬಗಳು (ಸಹ-ಪಾವತಿ ರಿಯಾಯಿತಿ)",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] The scheme covers the entire eligible family with no restriction on family size or age.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಕುಟುಂಬದ ಸದಸ್ಯರ ಸಂಖ್ಯೆ ಅಥವಾ ವಯಸ್ಸಿನ ಮಿತಿಯಿಲ್ಲದೆ ಇಡೀ ಕುಟುಂಬಕ್ಕೆ ಸೌಲಭ್ಯ ಲಭ್ಯವಿರುತ್ತದೆ.",
+          en: "APL ration card holders and residents without BPL are also covered in Karnataka under co-payment terms (30% government subsidy of package cost, up to annual limit) upon referral per SAST rules.",
+          kn: "ಎಪಿಎಲ್ ಕಾರ್ಡ್ ಹೊಂದಿರುವ ನಾಗರಿಕರಿಗೂ SAST ನಿಯಮಗಳ ಪ್ರಕಾರ ಪ್ಯಾಕೇಜ್ ವೆಚ್ಚದ ಶೇ. 30ರಷ್ಟು ಸರ್ಕಾರಿ ನೆರವು (ಸಹ-ಪಾವತಿ ಮಾದರಿ) ಲಭ್ಯವಿದೆ.",
         },
       },
     ],
     documents: [
       {
         name: {
-          en: "Aadhaar Card or Ration Card",
-          kn: "ಆಧಾರ್ ಕಾರ್ಡ್ ಅಥವಾ ರೇಷನ್ ಕಾರ್ಡ್",
+          en: "Aadhaar Card (for Biometric / OTP e-KYC)",
+          kn: "ಆಧಾರ್ ಕಾರ್ಡ್ (ಇ-ಕೆವೈಸಿಗಾಗಿ)",
         },
         notes: {
-          en: "[Demonstration content] For identity verification.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಗುರುತಿನ ಪರಿಶೀಲನೆಗಾಗಿ.",
+          en: "Required for each family member generating an AB-ArK / Ayushman health card.",
+          kn: "ಕುಟುಂಬದ ಪ್ರತಿ ಸದಸ್ಯರ ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ ಪಡೆಯಲು ಕಡ್ಡಾಯ.",
         },
       },
       {
         name: {
-          en: "PM-JAY e-card",
-          kn: "ಆಯುಷ್ಮಾನ್ ಗೋಲ್ಡನ್ ಕಾರ್ಡ್ (PM-JAY e-card)",
+          en: "Karnataka Ration Card (BPL / AAY / APL)",
+          kn: "ಕರ್ನಾಟಕ ಪಡಿತರ ಚೀಟಿ (BPL / AAY / APL)",
         },
         notes: {
-          en: "[Demonstration content] Generated after eligibility check; presented at hospital.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅರ್ಹತಾ ಪರಿಶೀಲನೆಯ ನಂತರ ನೀಡಲಾಗುವ ಕಾರ್ಡ್; ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಚಿಕಿತ್ಸೆಗೆ ಅಗತ್ಯ.",
+          en: "Verified against Karnataka Ahara food database to determine cashless vs APL co-pay category.",
+          kn: "ಬಿಪಿಎಲ್ ಅಥವಾ ಎಪಿಎಲ್ ವರ್ಗ ದೃಢೀಕರಿಸಲು ಪ್ರಮುಖ ದಾಖಲೆ.",
+        },
+      },
+      {
+        name: {
+          en: "Aadhaar-Linked Mobile Number",
+          kn: "ಆಧಾರ್ ಜೋಡಣೆಯಾದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+        },
+        notes: {
+          en: "Used for online card verification and download on setu.pmjay.gov.in or Ayushman App.",
+          kn: "ಆನ್‌ಲೈನ್ OTP ಪರಿಶೀಲನೆ ಮತ್ತು ಕಾರ್ಡ್ ಡೌನ್‌ಲೋಡ್‌ಗಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Govt Hospital Referral Slip (for Specified Tertiary Care)",
+          kn: "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ ರೆಫರಲ್ ಪತ್ರ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        },
+        notes: {
+          en: "Required for non-emergency elective tertiary procedures at private empanelled hospitals per SAST guidelines.",
+          kn: "ತುರ್ತು ಅಲ್ಲದ ಚಿಕಿತ್ಸೆಗಳಿಗೆ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆ ದಾಖಲಾತಿಗಾಗಿ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ ಶಿಫಾರಸು.",
         },
       },
     ],
@@ -826,66 +882,72 @@ export const SERVICES: GovernmentService[] = [
       {
         step: 1,
         title: {
-          en: "Check eligibility",
-          kn: "ಅರ್ಹತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ",
+          en: "Verify Eligibility & Empanelled Hospitals",
+          kn: "ಅರ್ಹತೆ ಮತ್ತು ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Visit the PMJAY portal or call 14555 to check if your family is eligible.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕೃತ pmjay.gov.in ಜಾಲತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ ಅಥವಾ 14555 ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ ನಿಮ್ಮ ಕುಟುಂಬ ಅರ್ಹವಾಗಿದೆಯೇ ಎಂದು ತಿಳಿಯಿರಿ.",
+          en: "Visit arogya.karnataka.gov.in (SAST) to view empanelled hospitals/packages, or check family card status on setu.pmjay.gov.in / Ayushman App.",
+          kn: "arogya.karnataka.gov.in ನಲ್ಲಿ ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳನ್ನು ನೋಡಿ ಮತ್ತು setu.pmjay.gov.in ಅಥವಾ ಆಯುಷ್ಮಾನ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಕಾರ್ಡ್ ಪರಿಶೀಲಿಸಿ.",
         },
       },
       {
         step: 2,
         title: {
-          en: "Locate empanelled hospital",
-          kn: "ನೋಂದಾಯಿತ ಆಸ್ಪತ್ರೆಗಳನ್ನು ಹುಡುಕಿ",
+          en: "Generate AB-ArK Card via e-KYC",
+          kn: "ಇ-ಕೆವೈಸಿ ಮೂಲಕ AB-ArK ಆರೋಗ್ಯ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ",
         },
         description: {
-          en: "[Demonstration content] Use the hospital locator on the portal to find nearby empanelled hospitals.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಯೋಜನೆಗೆ ಒಳಪಟ್ಟ ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳ ಪಟ್ಟಿಯನ್ನು ಜಾಲತಾಣದಲ್ಲಿ ವೀಕ್ಷಿಸಿ.",
+          en: "Complete Aadhaar OTP/biometric e-KYC online via Ayushman App / setu.pmjay.gov.in, or get your laminated AB-ArK card at Karnataka One, Bangalore One, Grama One, or Govt Hospital Arogya Mitra kiosks.",
+          kn: "ಬೆಂಗಳೂರು ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಗ್ರಾಮ ಒನ್ ಅಥವಾ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ 'ಆರೋಗ್ಯ ಮಿತ್ರ' ಕೌಂಟರ್‌ನಲ್ಲಿ ಆಧಾರ್ ಮತ್ತು ರೇಷನ್ ಕಾರ್ಡ್ ನೀಡಿ ಇ-ಕಾರ್ಡ್ ಪಡೆಯಿರಿ.",
         },
       },
       {
         step: 3,
         title: {
-          en: "Get the Ayushman card",
-          kn: "ಆಯುಷ್ಮಾನ್ ಕಾರ್ಡ್ ಪಡೆದುಕೊಳ್ಳಿ",
+          en: "Present Card at Arogya Mitra Desk During Hospitalisation",
+          kn: "ಆಸ್ಪತ್ರೆಗೆ ದಾಖಲಾದಾಗ ಆರೋಗ್ಯ ಮಿತ್ರ ಕೇಂದ್ರದಲ್ಲಿ ಕಾರ್ಡ್ ತೋರಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Obtain the PM-JAY Golden Card from the nearest Common Service Centre or empanelled hospital.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಹತ್ತಿರದ ಗ್ರಾಮ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಆಸ್ಪತ್ರೆಯ ಆಯುಷ್ಮಾನ್ ಮಿತ್ರ ಕೇಂದ್ರದಲ್ಲಿ ಕಾರ್ಡ್ ಪಡೆದುಕೊಳ್ಳಿ.",
-        },
-      },
-      {
-        step: 4,
-        title: {
-          en: "Avail cashless treatment",
-          kn: "ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ ಪಡೆಯಿರಿ",
-        },
-        description: {
-          en: "[Demonstration content] Present the card at the empanelled hospital for cashless treatment.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಆಸ್ಪತ್ರೆಗೆ ಭೇಟಿ ನೀಡಿದಾಗ ಕಾರ್ಡ್ ತೋರಿಸಿ ಉಚಿತ ಚಿಕಿತ್ಸಾ ಸೌಲಭ್ಯ ಪಡೆದುಕೊಳ್ಳಿ.",
+          en: "Present your AB-ArK card and Aadhaar at the hospital's Arogya Mitra helpdesk at admission for pre-authorization and cashless treatment.",
+          kn: "ಆಸ್ಪತ್ರೆಗೆ ದಾಖಲಾದ ತಕ್ಷಣ ಆರೋಗ್ಯ ಮಿತ್ರ ಡೆಸ್ಕ್‌ನಲ್ಲಿ ಕಾರ್ಡ್ ನೀಡಿ ನಗದುರಹಿತ ಚಿಕಿತ್ಸೆ ಅನುಮೋದನೆ ಪಡೆಯಿರಿ.",
         },
       },
     ],
-    officialPortalUrl: "https://pmjay.gov.in",
+    beforeYouApply: [
+      {
+        en: "Every individual family member should complete their own Aadhaar e-KYC to get their personal AB-ArK digital card under the family Ration Card.",
+        kn: "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿರುವ ಕುಟುಂಬದ ಪ್ರತಿಯೊಬ್ಬ ಸದಸ್ಯರೂ ಪ್ರತ್ಯೇಕ ಆಧಾರ್ ಇ-ಕೆವೈಸಿ ಮಾಡಿಸಿ ತಮ್ಮದೇ ಕಾರ್ಡ್ ಪಡೆಯಬೇಕು.",
+      },
+      {
+        en: "Emergency care at private empanelled hospitals does not require a prior govt hospital referral, whereas planned secondary/tertiary care follows SAST referral norms.",
+        kn: "ತುರ್ತು ಚಿಕಿತ್ಸೆಗೆ ನೇರವಾಗಿ ನೋಂದಾಯಿತ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಬಹುದು; ಸಾಮಾನ್ಯ ಚಿಕಿತ್ಸೆಗೆ SAST ರೆಫರಲ್ ನಿಯಮಗಳು ಅನ್ವಯಿಸುತ್ತವೆ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Arogya Mitra Desks at Govt & Empanelled Hospitals, Karnataka One, Bangalore One, Grama One, and Bapuji Seva Kendra.",
+        kn: "ಸರ್ಕಾರಿ ಮತ್ತು ನೋಂದಾಯಿತ ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳ 'ಆರೋಗ್ಯ ಮಿತ್ರ' ಡೆಸ್ಕ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್, ಗ್ರಾಮ ಒನ್.",
+      },
+      helpline: "1800-425-8330 / 104 (SAST / Arogya Karnataka) | 14555 (PM-JAY National)",
+    },
+    officialPortalUrl: "https://arogya.karnataka.gov.in",
     officialPortalName: {
-      en: "Ayushman Bharat PM-JAY Portal",
-      kn: "ಆಯುಷ್ಮಾನ್ ಭಾರತ್ PM-JAY ಅಧಿಕೃತ ಪೋರ್ಟಲ್",
+      en: "SAST Arogya Karnataka / PM-JAY",
+      kn: "ಸುವರ್ಣ ಆರೋಗ್ಯ ಸುರಕ್ಷಾ ಟ್ರಸ್ಟ್ (AB-ArK)",
     },
     source: {
       name: {
-        en: "National Health Authority, Government of India",
-        kn: "ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಪ್ರಾಧಿಕಾರ, ಭಾರತ ಸರ್ಕಾರ",
+        en: "Suvarna Arogya Suraksha Trust (SAST), Dept of Health & Family Welfare, Karnataka",
+        kn: "ಸುವರ್ಣ ಆರೋಗ್ಯ ಸುರಕ್ಷಾ ಟ್ರಸ್ಟ್ (SAST), ಆರೋಗ್ಯ ಇಲಾಖೆ, ಕರ್ನಾಟಕ",
       },
-      url: "https://pmjay.gov.in",
+      url: "https://arogya.karnataka.gov.in",
     },
-    lastVerifiedDate: "2024-01-28",
-    isVerified: false,
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
     isFeatured: false,
     tags: {
-      en: ["health", "insurance", "hospital", "PM-JAY", "Ayushman"],
-      kn: ["ಆರೋಗ್ಯ", "ವಿಮೆ", "ಆಸ್ಪತ್ರೆ", "ಆಯುಷ್ಮಾನ್", "ಆರೋಗ್ಯ ಕರ್ನಾಟಕ"],
+      en: ["health", "insurance", "Ayushman Bharat", "Arogya Karnataka", "AB-ArK", "PM-JAY", "SAST", "5 lakh"],
+      kn: ["ಆರೋಗ್ಯ ಕರ್ನಾಟಕ", "ಆಯುಷ್ಮಾನ್ ಭಾರತ್", "ಆರೋಗ್ಯ ವಿಮೆ", "SAST", "ಆಸ್ಪತ್ರೆ", "5 ಲಕ್ಷ"],
     },
   },
   {
@@ -1115,79 +1177,89 @@ export const SERVICES: GovernmentService[] = [
     id: "8",
     slug: "trade-licence-bbmp",
     title: {
-      en: "Trade Licence (BBMP)",
-      kn: "ಬಿಬಿಎಂಪಿ ವ್ಯಾಪಾರ ಪರವಾನಗಿ (Trade Licence)",
+      en: "Trade Licence (BBMP / Greater Bengaluru Authority)",
+      kn: "ವ್ಯಾಪಾರ ಪರವಾನಗಿ (BBMP / ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ)",
     },
     category: "business",
     shortDescription: {
-      en: "Mandatory licence required to operate a business or commercial establishment within BBMP limits in Bengaluru.",
-      kn: "ಬೆಂಗಳೂರಿನ ಬಿಬಿಎಂಪಿ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಯಾವುದೇ ವ್ಯಾಪಾರ ಅಥವಾ ವಾಣಿಜ್ಯ ಸಂಸ್ಥೆಯನ್ನು ನಡೆಸಲು ಪಡೆಯಬೇಕಾದ ಕಡ್ಡಾಯ ಪರವಾನಗಿ.",
+      en: "Online commercial Trade Licence (1–5 years validity) for shops, restaurants & establishments in Bengaluru via BBMP / GBA.",
+      kn: "ಬೆಂಗಳೂರಿನ ಅಂಗಡಿಗಳು, ಹೋಟೆಲ್‌ಗಳು ಮತ್ತು ವಾಣಿಜ್ಯ ಸಂಸ್ಥೆಗಳಿಗೆ ಆನ್‌ಲೈನ್ ಟ್ರೇಡ್ ಲೈಸೆನ್ಸ್ (1–5 ವರ್ಷಗಳ ಮಾನ್ಯತೆ).",
     },
     fullDescription: {
-      en: "A Trade Licence from the Bruhat Bengaluru Mahanagara Palike (BBMP) is mandatory for running any business, shop, or commercial establishment within BBMP's jurisdiction in Bengaluru. The licence certifies that the establishment meets health, safety, and other local compliance requirements. It must be renewed annually.",
-      kn: "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ (BBMP) ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಯಾವುದೇ ಅಂಗಡಿ, ವ್ಯಾಪಾರ ಅಥವಾ ವಾಣಿಜ್ಯ ಸಂಸ್ಥೆಯನ್ನು ನಡೆಸಲು ಟ್ರೇಡ್ ಲೈಸೆನ್ಸ್ (ವ್ಯಾಪಾರ ಪರವಾನಗಿ) ಕಡ್ಡಾಯವಾಗಿದೆ. ಈ ಸಂಸ್ಥೆಯು ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ, ಸುರಕ್ಷತೆ ಮತ್ತು ಸ್ಥಳೀಯ ನಿಯಮಗಳನ್ನು ಪಾಲಿಸುತ್ತಿದೆ ಎಂದು ಇದು ಪ್ರಮಾಣೀಕರಿಸುತ್ತದೆ. ಇದನ್ನು ಪ್ರತಿ ವರ್ಷ ನವೀಕರಿಸಬೇಕು.",
+      en: "Operating any commercial, retail, hospitality, or industrial establishment within Bengaluru civic limits requires a mandatory municipal Trade Licence issued through the BBMP / Greater Bengaluru Authority (GBA) digital trade portal. Businesses can now apply or renew online for 1 to 5 financial years, with fees calculated automatically by business category and carpet area.",
+      kn: "ಬೆಂಗಳೂರು ನಗರ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಯಾವುದೇ ಅಂಗಡಿ, ರೆಸ್ಟೋರೆಂಟ್, ಕಚೇರಿ ಅಥವಾ ವಾಣಿಜ್ಯ ಸಂಸ್ಥೆಯನ್ನು ನಡೆಸಲು BBMP / ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರದ (GBA) ಆನ್‌ಲೈನ್ ಪೋರ್ಟಲ್ ಮೂಲಕ ವ್ಯಾಪಾರ ಪರವಾನಗಿ (Trade Licence) ಪಡೆಯುವುದು ಕಡ್ಡಾಯ. ವ್ಯಾಪಾರದ ಪ್ರಕಾರ ಮತ್ತು ವಿಸ್ತೀರ್ಣಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಶುಲ್ಕ ಪಾವತಿಸಿ 1 ರಿಂದ 5 ಆರ್ಥಿಕ ವರ್ಷಗಳವರೆಗೆ ಪರವಾನಗಿ ಪಡೆಯಬಹುದು.",
     },
     eligibility: [
       {
         label: {
-          en: "Location",
-          kn: "ವ್ಯಾಪಾರದ ಸ್ಥಳ",
+          en: "Jurisdiction & Zoning Compliance",
+          kn: "ವ್ಯಾಪ್ತಿ ಮತ್ತು ವಾಣಿಜ್ಯ ವಲಯ ನಿಯಮ",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Business premises must be located within BBMP limits.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ವ್ಯಾಪಾರ ಮಳಿಗೆ ಅಥವಾ ಸಂಸ್ಥೆಯು ಬಿಬಿಎಂಪಿ ವ್ಯಾಪ್ತಿಯಲ್ಲಿರಬೇಕು.",
+          en: "Commercial premises must lie within BBMP / Greater Bengaluru Authority limits and comply with local commercial zoning and clear municipal property tax status.",
+          kn: "ವ್ಯಾಪಾರ ಸ್ಥಳವು BBMP / GBA ನಗರ ವ್ಯಾಪ್ತಿಯಲ್ಲಿರಬೇಕು ಮತ್ತು ಆಸ್ತಿ ತೆರಿಗೆ ಬಾಕಿಯಿಲ್ಲದೆ ಸ್ಥಳೀಯ ವಲಯ ನಿಯಮಗಳಿಗೆ ಅನುಗುಣವಾಗಿರಬೇಕು.",
         },
       },
       {
         label: {
-          en: "Business Type",
-          kn: "ವ್ಯಾಪಾರದ ಪ್ರಕಾರ",
+          en: "Multi-Year Validity & April 1 Cycle",
+          kn: "1–5 ವರ್ಷ ಮಾನ್ಯತೆ ಮತ್ತು ನವೀಕರಣ ಅವಧಿ",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Applicable to shops, establishments, restaurants, and commercial premises. Requirements vary by business type.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಅಂಗಡಿಗಳು, ಹೋಟೆಲ್‌ಗಳು, ಕಾರ್ಖಾನೆಗಳು ಮತ್ತು ವಾಣಿಜ್ಯ ಮಳಿಗೆಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ. ನಿಯಮಗಳು ವ್ಯಾಪಾರದ ಪ್ರಕಾರಕ್ಕೆ ಅನುಗುಣವಾಗಿರುತ್ತವೆ.",
+          en: "Licences are valid for 1 to 5 financial years (April 1 to March 31). Timely renewal during February–March avoids late renewal penalties (up to 100%).",
+          kn: "ಪರವಾನಗಿಯನ್ನು 1 ರಿಂದ 5 ಆರ್ಥಿಕ ವರ್ಷಗಳವರೆಗೆ (ಏಪ್ರಿಲ್ 1 – ಮಾರ್ಚ್ 31) ಪಡೆಯಬಹುದು; ಫೆಬ್ರವರಿ–ಮಾರ್ಚ್ ಒಳಗೆ ನವೀಕರಿಸಿದರೆ ದಂಡವಿರುವುದಿಲ್ಲ.",
         },
       },
     ],
     documents: [
       {
         name: {
-          en: "Property tax receipt",
-          kn: "ಆಸ್ತಿ ತೆರಿಗೆ ಪಾವತಿ ರಶೀದಿ (Property Tax Receipt)",
+          en: "Proprietor PAN & Aadhaar Card (with Mobile OTP)",
+          kn: "ಮಾಲೀಕರ ಪ್ಯಾನ್ ಮತ್ತು ಆಧಾರ್ ಕಾರ್ಡ್",
         },
         notes: {
-          en: "[Demonstration content] For the business premises.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವ್ಯಾಪಾರ ನಡೆಯುವ ಕಟ್ಟಡದ ಇತ್ತೀಚಿನ ಆಸ್ತಿ ತೆರಿಗೆ ರಶೀದಿ.",
+          en: "Plus Partnership Deed / Incorporation / GST Registration if registered as a firm.",
+          kn: "ಕಂಪನಿ/ಪಾಲುದಾರಿಕೆ ಸಂಸ್ಥೆಯಾದಲ್ಲಿ ನೋಂದಣಿ/ಜಿಎಸ್‌ಟಿ ದಾಖಲೆಗಳು.",
         },
       },
       {
         name: {
-          en: "Aadhaar Card of proprietor",
-          kn: "ಮಾಲೀಕರ ಆಧಾರ್ ಕಾರ್ಡ್",
+          en: "Latest BBMP Property Tax Paid Receipt",
+          kn: "ಇತ್ತೀಚಿನ BBMP ಆಸ್ತಿ ತೆರಿಗೆ ಪಾವತಿ ರಸೀದಿ",
         },
         notes: {
-          en: "[Demonstration content] Identity proof.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಮಾಲೀಕರ ಗುರುತಿನ ಪುರಾವೆಗಾಗಿ.",
+          en: "Mandatory for both owned and rented commercial premises.",
+          kn: "ಸ್ವಂತ ಅಥವಾ ಬಾಡಿಗೆ ಕಟ್ಟಡದ ಆಸ್ತಿ ತೆರಿಗೆ ಬಾಕಿಯಿಲ್ಲದಿರುವ ಪುರಾವೆ.",
         },
       },
       {
         name: {
-          en: "Rental agreement or ownership document",
-          kn: "ಬಾಡಿಗೆ ಒಪ್ಪಂದ ಅಥವಾ ಮಾಲೀಕತ್ವದ ಪತ್ರ",
+          en: "Registered Lease/Rent Agreement + Landlord NOC (or Sale Deed)",
+          kn: "ಬಾಡಿಗೆ ಒಪ್ಪಂದ + ಮಾಲೀಕರ NOC (ಅಥವಾ ಸ್ವಂತ ಆಸ್ತಿ ಪತ್ರ)",
         },
         notes: {
-          en: "[Demonstration content] As proof of occupancy of the premises.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಜಾಗದ ಸ್ವಾಧೀನತೆಯ ಪುರಾವೆಗಾಗಿ.",
+          en: "Consent letter/NOC from property owner if premises is leased.",
+          kn: "ಬಾಡಿಗೆ ಮಳಿಗೆಯಾಗಿದ್ದರೆ ಕಟ್ಟಡದ ಮಾಲೀಕರ ನಿರಾಕ್ಷೇಪಣಾ ಪತ್ರ (NOC).",
         },
       },
       {
         name: {
-          en: "Photograph of establishment",
-          kn: "ವ್ಯಾಪಾರ ಮಳಿಗೆಯ ಛಾಯಾಚಿತ್ರ",
+          en: "Premises Electricity Bill & Establishment Photo",
+          kn: "ಕಟ್ಟಡದ ವಿದ್ಯುತ್ ಬಿಲ್ ಮತ್ತು ಅಂಗಡಿ ಮುಂಭಾಗದ ಫೋಟೋ",
         },
         notes: {
-          en: "[Demonstration content] May be required.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ನಾಮಫಲಕದೊಂದಿಗೆ ಅಂಗಡಿಯ ಮುಂಭಾಗದ ಫೋಟೋ.",
+          en: "Plus Occupancy Certificate (OC) / commercial building sanction details where applicable.",
+          kn: "ವಾಣಿಜ್ಯ ವಿದ್ಯುತ್ ಬಿಲ್ ಮತ್ತು ನಾಮಫಲಕ ಇರುವ ಮಳಿಗೆಯ ಛಾಯಾಚಿತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "FSSAI / Fire Safety NOC (For Food & High-Risk Trades)",
+          kn: "FSSAI / ಅಗ್ನಿಶಾಮಕ ಸುರಕ್ಷತಾ NOC (ಹೋಟೆಲ್/ಕಾರ್ಖಾನೆಗಳಿಗೆ)",
+        },
+        notes: {
+          en: "Required specifically for restaurants, food businesses, bakeries, or manufacturing units.",
+          kn: "ಆಹಾರ ಮಳಿಗೆಗಳಿಗೆ FSSAI ಮತ್ತು ದೊಡ್ಡ/ಅಪಾಯಕಾರಿ ಘಟಕಗಳಿಗೆ Fire NOC ಕಡ್ಡಾಯ.",
         },
       },
     ],
@@ -1195,76 +1267,71 @@ export const SERVICES: GovernmentService[] = [
       {
         step: 1,
         title: {
-          en: "Visit the BBMP online portal",
-          kn: "ಬಿಬಿಎಂಪಿ ಆನ್‌ಲೈನ್ ಪೋರ್ಟಲ್‌ಗೆ ಭೇಟಿ ನೀಡಿ",
+          en: "Access Official BBMP / GBA Trade Licence Portal",
+          kn: "ಅಧಿಕೃತ BBMP / GBA ಟ್ರೇಡ್ ಲೈಸೆನ್ಸ್ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ",
         },
         description: {
-          en: "[Demonstration content] Access the BBMP citizen services portal and navigate to Trade Licence.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಬಿಬಿಎಂಪಿ ಅಧಿಕೃತ ನಾಗರಿಕ ಸೇವೆಗಳ ಪೋರ್ಟಲ್‌ಗೆ ಭೇಟಿ ನೀಡಿ Trade Licence ವಿಭಾಗಕ್ಕೆ ತೆರಳಿ.",
+          en: "Visit bbmp.gov.in (Citizen Services -> Trade Licence) and log in with your mobile number via OTP.",
+          kn: "bbmp.gov.in ನಲ್ಲಿ 'Trade Licence' ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮೊಬೈಲ್ OTP ಮೂಲಕ ಲಾಗಿನ್ ಆಗಿ.",
         },
       },
       {
         step: 2,
         title: {
-          en: "Select new licence application",
-          kn: "ಹೊಸ ಪರವಾನಗಿ ಅರ್ಜಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+          en: "Enter Business Details & Upload PDF/JPG Documents",
+          kn: "ವ್ಯಾಪಾರದ ವಿವರ ಭರ್ತಿ ಮಾಡಿ ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
         },
         description: {
-          en: "[Demonstration content] Choose your establishment type and sub-type.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ನಿಮ್ಮ ವ್ಯಾಪಾರದ ವರ್ಗ ಮತ್ತು ಉಪ-ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+          en: "Select Ward, trade category, square-foot carpet area, and validity term (1–5 years), then upload property tax receipt, lease/NOC, ID, and sector NOCs.",
+          kn: "ವಾರ್ಡ್, ವ್ಯಾಪಾರದ ವರ್ಗ, ಚದರ ಅಡಿ ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಅವಧಿ (1–5 ವರ್ಷ) ಆಯ್ಕೆಮಾಡಿ ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
         },
       },
       {
         step: 3,
         title: {
-          en: "Fill the form and upload documents",
-          kn: "ಅರ್ಜಿ ಭರ್ತಿ ಮಾಡಿ ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+          en: "Pay Online Fee & Download Digital Trade Licence",
+          kn: "ಆನ್‌ಲೈನ್ ಶುಲ್ಕ ಪಾವತಿಸಿ ಡಿಜಿಟಲ್ ಪರವಾನಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
         },
         description: {
-          en: "[Demonstration content] Provide business and owner details, and upload required documents.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವ್ಯಾಪಾರ ಮತ್ತು ಮಾಲೀಕರ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಲಗತ್ತಿಸಿ.",
-        },
-      },
-      {
-        step: 4,
-        title: {
-          en: "Pay the applicable fee",
-          kn: "ನಿಗದಿತ ಶುಲ್ಕವನ್ನು ಪಾವತಿಸಿ",
-        },
-        description: {
-          en: "[Demonstration content] The fee varies by establishment type and size. Pay online.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಮಳಿಗೆಯ ವಿಸ್ತೀರ್ಣ ಮತ್ತು ವ್ಯಾಪಾರದ ಪ್ರಕಾರಕ್ಕೆ ತಕ್ಕಂತೆ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಶುಲ್ಕ ಪಾವತಿಸಿ.",
-        },
-      },
-      {
-        step: 5,
-        title: {
-          en: "Inspection and approval",
-          kn: "ಪರಿಶೀಲನೆ ಮತ್ತು ಪರವಾನಗಿ ವಿತರಣೆ",
-        },
-        description: {
-          en: "[Demonstration content] An inspector may visit the premises before the licence is issued.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕಾರಿಗಳ ಪರಿಶೀಲನೆಯ ನಂತರ ಡಿಜಿಟಲ್ ಸಹಿ ಮಾಡಿದ ಟ್ರೇಡ್ ಲೈಸೆನ್ಸ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಲಭ್ಯವಿರುತ್ತದೆ.",
+          en: "Pay the system-calculated fee via UPI/NetBanking/Card. After Health Inspector document/site verification, download your digitally signed Trade Licence certificate online.",
+          kn: "UPI/ನೆಟ್‌ಬ್ಯಾಂಕಿಂಗ್ ಮೂಲಕ ನಿಗದಿತ ಶುಲ್ಕ ಪಾವತಿಸಿ; ಆರೋಗ್ಯ ನಿರೀಕ್ಷಕರ ಪರಿಶೀಲನೆಯ ನಂತರ ಡಿಜಿಟಲ್ ಲೈಸೆನ್ಸ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
         },
       },
     ],
-    officialPortalUrl: "https://bbmptax.karnataka.gov.in",
+    beforeYouApply: [
+      {
+        en: "Clear all pending property tax dues for the premises PID number before applying — outstanding tax blocks licence approval.",
+        kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮುನ್ನ ಕಟ್ಟಡದ ಆಸ್ತಿ ತೆರಿಗೆ (Property Tax) ಸಂಪೂರ್ಣ ಪಾವತಿಯಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      },
+      {
+        en: "Always check whether your street/ward permits commercial activity under BDA/BBMP zoning rules before signing a commercial lease.",
+        kn: "ಬಾಡಿಗೆ ಒಪ್ಪಂದ ಮಾಡಿಕೊಳ್ಳುವ ಮುನ್ನ ಆ ಸ್ಥಳದಲ್ಲಿ ವಾಣಿಜ್ಯ ವ್ಯಾಪಾರಕ್ಕೆ ವಲಯ ಅನುಮತಿ (Zoning) ಇದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Zonal BBMP / City Corporation Health Officer Desk, Bangalore One Centres.",
+        kn: "ವಲಯ BBMP / ನಗರ ಪಾಲಿಕೆ ಆರೋಗ್ಯ ಅಧಿಕಾರಿ ಕಚೇರಿ, ಬೆಂಗಳೂರು ಒನ್ ಕೇಂದ್ರಗಳು.",
+      },
+      helpline: "1533 / 080-22660000 (BBMP / Bengaluru Civic Helpline)",
+    },
+    officialPortalUrl: "https://bbmp.gov.in",
     officialPortalName: {
-      en: "BBMP Citizen Services",
-      kn: "ಬಿಬಿಎಂಪಿ ನಾಗರಿಕ ಸೇವಾ ಪೋರ್ಟಲ್",
+      en: "BBMP / GBA Trade Licence Portal",
+      kn: "BBMP / GBA ವ್ಯಾಪಾರ ಪರವಾನಗಿ ಪೋರ್ಟಲ್",
     },
     source: {
       name: {
-        en: "Bruhat Bengaluru Mahanagara Palike (BBMP)",
-        kn: "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ (ಬಿಬಿಎಂಪಿ)",
+        en: "Bruhat Bengaluru Mahanagara Palike (BBMP) / Greater Bengaluru Authority",
+        kn: "ಬೃಹತ್ ಬೆಂಗಳೂರು ಮಹಾನಗರ ಪಾಲಿಕೆ (BBMP) / ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ",
       },
       url: "https://bbmp.gov.in",
     },
-    lastVerifiedDate: "2024-02-05",
-    isVerified: false,
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
     isFeatured: false,
     tags: {
-      en: ["trade licence", "BBMP", "business", "shop", "Bengaluru", "establishment"],
+      en: ["trade licence", "BBMP", "GBA", "business", "shop", "Bengaluru", "commercial", "renewal"],
       kn: ["ವ್ಯಾಪಾರ ಪರವಾನಗಿ", "ಬಿಬಿಎಂಪಿ", "ವ್ಯಾಪಾರ", "ಅಂಗಡಿ", "ಬೆಂಗಳೂರು", "ಉದ್ಯಮ"],
     },
   },
@@ -1375,20 +1442,20 @@ export const SERVICES: GovernmentService[] = [
     ],
     beforeYouApply: [
       {
-        en: "Only one domestic electricity meter per household/family is eligible.",
-        kn: "ಒಂದು ಕುಟುಂಬಕ್ಕೆ ಕೇವಲ ಒಂದು ಗೃಹ ವಿದ್ಯುತ್ ಮೀಟರ್‌ಗೆ ಮಾತ್ರ ಅವಕಾಶವಿದೆ.",
+        en: "You must have remained unemployed for at least 180 days after your final Degree/Diploma exam results and must not be pursuing higher studies.",
+        kn: "ಪದವಿ/ಡಿಪ್ಲೊಮಾ ಫಲಿತಾಂಶ ಪ್ರಕಟವಾದ ಕನಿಷ್ಠ 180 ದಿನಗಳ ನಂತರವೂ ನಿರುದ್ಯೋಗಿಯಾಗಿರಬೇಕು ಮತ್ತು ಉನ್ನತ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬಾರದು.",
       },
       {
-        en: "Your Aadhaar must be linked with the electricity Account ID (check your latest ESCOM bill for the exact Account ID).",
-        kn: "ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ನಿಮ್ಮ ವಿದ್ಯುತ್ ಖಾತೆ ಸಂಖ್ಯೆಗೆ (Account ID) ಜೋಡಣೆ ಮಾಡುವುದು ಕಡ್ಡಾಯ.",
+        en: "Recipients must submit a monthly self-declaration on Seva Sindhu confirming continued unemployment before DBT release.",
+        kn: "ಪ್ರತಿ ತಿಂಗಳು ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿರುದ್ಯೋಗ ಸ್ವಯಂ ಘೋಷಣೆಯನ್ನು ಸಲ್ಲಿಸುವುದು ಕಡ್ಡಾಯ.",
       },
     ],
     accessInfo: {
       offlineCenters: {
-        en: "Grama One, Karnataka One, Bangalore One, or local ESCOM subdivision office.",
-        kn: "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಸ್ಥಳೀಯ ವಿದ್ಯುತ್ (ESCOM) ಕಚೇರಿ.",
+        en: "Grama One, Karnataka One, Bangalore One, or District Skill Development Office.",
+        kn: "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಜಿಲ್ಲಾ ಕೌಶಲ್ಯಾಭಿವೃದ್ಧಿ ಕಚೇರಿ.",
       },
-      helpline: "1912 (ESCOM Helpline)",
+      helpline: "1800-599-9918 (Yuva Nidhi) | 080-24410574 (Seva Sindhu)",
     },
     officialPortalUrl: "https://sevasindhugs.karnataka.gov.in",
     officialPortalName: {
@@ -1797,20 +1864,20 @@ export const SERVICES: GovernmentService[] = [
     ],
     beforeYouApply: [
       {
-        en: "Only one domestic electricity meter per household/family is eligible.",
-        kn: "ಒಂದು ಕುಟುಂಬಕ್ಕೆ ಕೇವಲ ಒಂದು ಗೃಹ ವಿದ್ಯುತ್ ಮೀಟರ್‌ಗೆ ಮಾತ್ರ ಅವಕಾಶವಿದೆ.",
+        en: "You must have remained unemployed for at least 180 days after your final Degree/Diploma exam results and must not be pursuing higher studies.",
+        kn: "ಪದವಿ/ಡಿಪ್ಲೊಮಾ ಫಲಿತಾಂಶ ಪ್ರಕಟವಾದ ಕನಿಷ್ಠ 180 ದಿನಗಳ ನಂತರವೂ ನಿರುದ್ಯೋಗಿಯಾಗಿರಬೇಕು ಮತ್ತು ಉನ್ನತ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬಾರದು.",
       },
       {
-        en: "Your Aadhaar must be linked with the electricity Account ID (check your latest ESCOM bill for the exact Account ID).",
-        kn: "ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ನಿಮ್ಮ ವಿದ್ಯುತ್ ಖಾತೆ ಸಂಖ್ಯೆಗೆ (Account ID) ಜೋಡಣೆ ಮಾಡುವುದು ಕಡ್ಡಾಯ.",
+        en: "Recipients must submit a monthly self-declaration on Seva Sindhu confirming continued unemployment before DBT release.",
+        kn: "ಪ್ರತಿ ತಿಂಗಳು ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿರುದ್ಯೋಗ ಸ್ವಯಂ ಘೋಷಣೆಯನ್ನು ಸಲ್ಲಿಸುವುದು ಕಡ್ಡಾಯ.",
       },
     ],
     accessInfo: {
       offlineCenters: {
-        en: "Grama One, Karnataka One, Bangalore One, or local ESCOM subdivision office.",
-        kn: "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಸ್ಥಳೀಯ ವಿದ್ಯುತ್ (ESCOM) ಕಚೇರಿ.",
+        en: "Grama One, Karnataka One, Bangalore One, or District Skill Development Office.",
+        kn: "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಜಿಲ್ಲಾ ಕೌಶಲ್ಯಾಭಿವೃದ್ಧಿ ಕಚೇರಿ.",
       },
-      helpline: "1912 (ESCOM Helpline)",
+      helpline: "1800-599-9918 (Yuva Nidhi) | 080-24410574 (Seva Sindhu)",
     },
     officialPortalUrl: "https://sevasindhugs.karnataka.gov.in",
     officialPortalName: {

@@ -2,9 +2,10 @@
 
 import { useState, useRef, useEffect } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Menu, X, Globe, ChevronDown, Check, Sun, Moon } from "lucide-react";
+import { Menu, X, Globe, ChevronDown, Check, Sun, Moon, Sparkles } from "lucide-react";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
+import { useAuth } from "@/components/auth/AuthContext";
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -16,6 +17,7 @@ export function Navbar() {
   const tCommon = useTranslations("common");
   const tNav = useTranslations("nav");
   const locale = useLocale() as "en" | "kn";
+  const { status } = useAuth();
 
   const router = useRouter();
   const pathname = usePathname();
@@ -81,8 +83,11 @@ export function Navbar() {
   };
 
   const navLinks = [
-    { label: tNav("services"), href: "/services" },
-    { label: tNav("about"), href: "/about" },
+    { label: tNav("services"), href: "/services", isForYou: false },
+    ...(status === "user"
+      ? [{ label: tNav("forYou"), href: "/for-you", isForYou: true }]
+      : []),
+    { label: tNav("about"), href: "/about", isForYou: false },
   ];
 
   return (
@@ -113,12 +118,15 @@ export function Navbar() {
                 href={link.href}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "px-3.5 py-1.5 rounded-lg border text-sm transition-all cursor-pointer",
+                  "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border text-sm transition-all cursor-pointer",
                   isActive
                     ? "border-teal-700 dark:border-teal-400 bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-200 font-semibold shadow-xs"
-                    : "border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-slate-200 font-medium hover:border-teal-600 dark:hover:border-teal-400 hover:bg-teal-50/70 dark:hover:bg-teal-950/50 hover:text-teal-800 dark:hover:text-teal-200"
+                    : link.isForYou
+                      ? "border-teal-500/70 dark:border-teal-500/70 bg-teal-50/40 dark:bg-teal-950/30 text-teal-800 dark:text-teal-200 font-semibold hover:border-teal-600 dark:hover:border-teal-400 hover:bg-teal-50 dark:hover:bg-teal-950/60"
+                      : "border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-slate-200 font-medium hover:border-teal-600 dark:hover:border-teal-400 hover:bg-teal-50/70 dark:hover:bg-teal-950/50 hover:text-teal-800 dark:hover:text-teal-200"
                 )}
               >
+                {link.isForYou && <Sparkles className="w-3.5 h-3.5 text-teal-600 dark:text-teal-300" />}
                 {link.label}
               </Link>
             );
@@ -253,13 +261,16 @@ export function Navbar() {
                 href={link.href}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "text-sm py-2 px-3 rounded-lg border transition-colors",
+                  "inline-flex items-center gap-1.5 text-sm py-2 px-3 rounded-lg border transition-colors",
                   isActive
                     ? "border-teal-700 dark:border-teal-400 bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-200 font-semibold"
-                    : "border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-slate-200 font-medium hover:border-teal-600 dark:hover:border-teal-400 hover:text-teal-700 dark:hover:text-teal-300 hover:bg-teal-50/60 dark:hover:bg-slate-800/70"
+                    : link.isForYou
+                      ? "border-teal-500/70 dark:border-teal-500/70 bg-teal-50/40 dark:bg-teal-950/30 text-teal-800 dark:text-teal-200 font-semibold"
+                      : "border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-slate-200 font-medium hover:border-teal-600 dark:hover:border-teal-400 hover:text-teal-700 dark:hover:text-teal-300 hover:bg-teal-50/60 dark:hover:bg-slate-800/70"
                 )}
                 onClick={() => setMobileOpen(false)}
               >
+                {link.isForYou && <Sparkles className="w-3.5 h-3.5 text-teal-600 dark:text-teal-300" />}
                 {link.label}
               </Link>
             );

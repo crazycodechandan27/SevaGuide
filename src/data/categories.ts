@@ -106,8 +106,8 @@ export const CATEGORIES: CategoryMeta[] = [
       kn: "ಶಿಕ್ಷಣ",
     },
     description: {
-      en: "School admissions, scholarships, certificates and training",
-      kn: "ಶಾಲಾ-ಕಾಲೇಜು ಪ್ರವೇಶ, ವಿದ್ಯಾರ್ಥಿವೇತನ, ಪ್ರಮಾಣಪತ್ರಗಳು ಹಾಗೂ ತರಬೇತಿ",
+      en: "Pre & Post-Matric scholarships, government hostels, RTE admissions, student bus pass & incentives",
+      kn: "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಮತ್ತು ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ, ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್‌ಗಳು, RTE ಪ್ರವೇಶ, ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಮತ್ತು ಪ್ರೋತ್ಸಾಹಧನ",
     },
     icon: "GraduationCap",
     color: "violet",

@@ -7,6 +7,7 @@ import "../globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CustomCursor } from "@/components/ui/CustomCursor";
+import { SplashScreen } from "@/components/ui/SplashScreen";
 import { AuthProvider } from "@/components/auth/AuthContext";
 import { AuthGateModal } from "@/components/auth/AuthGateModal";
 import { FloatingAccountBadge } from "@/components/auth/FloatingAccountBadge";
@@ -100,6 +101,9 @@ export default async function LocaleLayout({
                   } else {
                     document.documentElement.classList.remove('auth-locked');
                   }
+                  if (!sessionStorage.getItem('sevaguide-splash-seen') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    document.documentElement.classList.add('splash-pending');
+                  }
                 } catch (e) {}
               })();
             `,
@@ -108,6 +112,7 @@ export default async function LocaleLayout({
       </head>
       <body className="min-h-screen flex flex-col bg-white dark:bg-[#070f1e] text-slate-900 dark:text-slate-100">
         <NextIntlClientProvider messages={messages}>
+          <SplashScreen />
           <AuthProvider>
             <CustomCursor />
             <Navbar />

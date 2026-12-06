@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ExternalLink, AlertTriangle } from "lucide-react";
 import { Link } from "@/i18n/routing";
@@ -63,10 +64,14 @@ export function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
-            <Link href="/" className="inline-flex items-center gap-2 mb-4">
-              <span className="flex items-center justify-center w-7 h-7 rounded-md bg-teal-600 text-white font-bold text-xs">
-                SG
-              </span>
+            <Link href="/" className="inline-flex items-center gap-2.5 mb-4">
+              <Image
+                src="/logo.png"
+                alt="SevaGuide logo"
+                width={36}
+                height={36}
+                className="w-9 h-9 rounded-xl shadow-sm ring-1 ring-teal-500/35 shrink-0"
+              />
               <span className="font-bold text-white text-base">
                 Seva<span className="text-teal-300">Guide</span>
               </span>

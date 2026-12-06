@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type FormEvent } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   ShieldCheck,
   UserCheck,
@@ -9,7 +9,9 @@ import {
   Compass,
   X,
   Lock,
+  Globe,
 } from "lucide-react";
+import { usePathname, useRouter } from "@/i18n/routing";
 import { useAuth } from "@/components/auth/AuthContext";
 import {
   EMPTY_PROFILE,
@@ -32,6 +34,16 @@ export function AuthGateModal() {
     updateProfile,
   } = useAuth();
   const t = useTranslations("auth");
+  const tCommon = useTranslations("common");
+  const locale = useLocale() as "en" | "kn";
+  const router = useRouter();
+  const pathname = usePathname();
+
+  const switchLanguage = (newLocale: "en" | "kn") => {
+    if (newLocale === locale) return;
+    const search = typeof window !== "undefined" ? window.location.search : "";
+    router.replace(`${pathname}${search}`, { locale: newLocale });
+  };
 
   const [tab, setTab] = useState<AuthTab>("guest");
   const [name, setName] = useState("");
@@ -192,13 +204,48 @@ export function AuthGateModal() {
       <div className="w-full max-w-xl rounded-2xl bg-white dark:bg-[#0f1d32] border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden my-auto">
         {/* Header */}
         <div className="bg-gradient-to-br from-[#0b192c] via-[#102642] to-teal-900 text-white px-6 py-5">
-          <div className="flex items-center gap-2.5 mb-2">
-            <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-teal-500/20 border border-teal-400/40 text-teal-200 font-bold text-sm">
-              SG
-            </span>
-            <h2 className="text-lg font-bold tracking-tight">
-              {t("welcomeTitle")}
-            </h2>
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
+            <div className="flex items-center gap-2.5">
+              <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-teal-500/20 border border-teal-400/40 text-teal-200 font-bold text-sm">
+                SG
+              </span>
+              <h2 className="text-lg font-bold tracking-tight">
+                {t("welcomeTitle")}
+              </h2>
+            </div>
+
+            {/* Bilingual Language Switcher directly inside Login/Register modal */}
+            <div
+              className="inline-flex items-center gap-1 rounded-lg bg-white/10 border border-white/20 p-1"
+              role="group"
+              aria-label={tCommon("switchLanguage")}
+            >
+              <Globe className="w-3.5 h-3.5 text-teal-300 ml-1.5 mr-0.5 shrink-0" />
+              <button
+                type="button"
+                onClick={() => switchLanguage("en")}
+                className={cn(
+                  "px-2.5 py-1 rounded-md text-xs font-semibold transition-colors cursor-pointer",
+                  locale === "en"
+                    ? "bg-teal-500 text-white shadow-xs"
+                    : "text-slate-200 hover:bg-white/10 hover:text-white"
+                )}
+              >
+                English
+              </button>
+              <button
+                type="button"
+                onClick={() => switchLanguage("kn")}
+                className={cn(
+                  "px-2.5 py-1 rounded-md text-xs font-semibold font-kannada transition-colors cursor-pointer",
+                  locale === "kn"
+                    ? "bg-teal-500 text-white shadow-xs"
+                    : "text-slate-200 hover:bg-white/10 hover:text-white"
+                )}
+              >
+                ಕನ್ನಡ
+              </button>
+            </div>
           </div>
           <p className="text-xs sm:text-sm text-slate-200">
             {t("welcomeSubtitle")}

@@ -7,6 +7,9 @@ import "../globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CustomCursor } from "@/components/ui/CustomCursor";
+import { AuthProvider } from "@/components/auth/AuthContext";
+import { AuthGateModal } from "@/components/auth/AuthGateModal";
+import { FloatingAccountBadge } from "@/components/auth/FloatingAccountBadge";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -97,10 +100,14 @@ export default async function LocaleLayout({
       </head>
       <body className="min-h-screen flex flex-col bg-white dark:bg-[#070f1e] text-slate-900 dark:text-slate-100">
         <NextIntlClientProvider messages={messages}>
-          <CustomCursor />
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer />
+          <AuthProvider>
+            <CustomCursor />
+            <Navbar />
+            <main className="flex-1">{children}</main>
+            <Footer />
+            <AuthGateModal />
+            <FloatingAccountBadge />
+          </AuthProvider>
         </NextIntlClientProvider>
       </body>
     </html>

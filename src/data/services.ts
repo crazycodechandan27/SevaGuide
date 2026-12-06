@@ -892,99 +892,139 @@ export const SERVICES: GovernmentService[] = [
     id: "7",
     slug: "pre-matric-scholarship-sc-st",
     title: {
-      en: "Pre-Matric Scholarship (SC/ST)",
-      kn: "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ (SC/ST)",
+      en: "Pre-Matric Scholarship (Class 1–10) — SSP Karnataka",
+      kn: "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ (1–10ನೇ ತರಗತಿ) — SSP ಕರ್ನಾಟಕ",
     },
     category: "education",
     shortDescription: {
-      en: "Scholarship for SC and ST students studying in Class 1 to 10, covering maintenance allowance and fees.",
-      kn: "1 ರಿಂದ 10 ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ ಪರಿಶಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನಿರ್ವಹಣಾ ಭತ್ಯೆ ಮತ್ತು ಶುಲ್ಕ ಸಹಾಯ ಒದಗಿಸುವ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+      en: "Annual DBT scholarship on Karnataka SSP for Class 1–10 students (SC, ST, OBC & Minorities) covering maintenance allowance and fees.",
+      kn: "1 ರಿಂದ 10ನೇ ತರಗತಿಯಲ್ಲಿ ಓದುತ್ತಿರುವ SC, ST, OBC ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕರ್ನಾಟಕ SSP ಮೂಲಕ ವಾರ್ಷಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
     },
     fullDescription: {
-      en: "The Pre-Matric Scholarship for SC/ST students is a centrally sponsored scheme aimed at supporting students belonging to Scheduled Castes and Scheduled Tribes from Class 1 to Class 10. It provides financial assistance including maintenance allowance and fee reimbursement to encourage school attendance and reduce dropout rates.",
-      kn: "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC) ಮತ್ತು ಪರಿಶಿಷ್ಟ ಪಂಗಡದ (ST) 1 ರಿಂದ 10 ನೇ ತರಗತಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೀಡಲಾಗುತ್ತದೆ. ಶಾಲಾ ಹಾಜರಾತಿಯನ್ನು ಹೆಚ್ಚಿಸಲು ಮತ್ತು ಶಿಕ್ಷಣವನ್ನು ಅರ್ಧಕ್ಕೆ ನಿಲ್ಲಿಸುವುದನ್ನು ತಡೆಯಲು ನಿರ್ವಹಣಾ ಭತ್ಯೆ ಹಾಗೂ ಶುಲ್ಕ ಮರುಪಾವತಿ ಸೇರಿದಂತೆ ಆರ್ಥಿಕ ನೆರವು ಒದಗಿಸಲಾಗುತ್ತದೆ.",
+      en: "The Karnataka Pre-Matric Scholarship (processed through the unified State Scholarship Portal — SSP) provides annual financial assistance directly to bank accounts of Class 1 to 10 students belonging to SC, ST, Backward Classes (Cat-1, 2A, 3A, 3B), Minorities, and children of families engaged in unclean occupations. Verification is linked digitally with School SATS ID, Nadakacheri RD numbers, and Kutumba Family ID.",
+      kn: "ಕರ್ನಾಟಕ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ತಂತ್ರಾಂಶ (SSP) ಮೂಲಕ ನೀಡಲಾಗುವ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನವು 1 ರಿಂದ 10ನೇ ತರಗತಿಯ SC, ST, ಹಿಂದುಳಿದ ವರ್ಗಗಳು (ಪ್ರವರ್ಗ-1, 2A, 3A, 3B) ಹಾಗೂ ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶೈಕ್ಷಣಿಕ ನಿರ್ವಹಣಾ ಭತ್ಯೆ ಮತ್ತು ಪ್ರೋತ್ಸಾಹಧನವನ್ನು ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ (DBT) ಜಮೆ ಮಾಡುತ್ತದೆ.",
     },
     eligibility: [
       {
         label: {
-          en: "Caste",
-          kn: "ಜಾತಿ ಅರ್ಹತೆ",
+          en: "Domicile & Class Level",
+          kn: "ನಿವಾಸ ಮತ್ತು ತರಗತಿ ಅರ್ಹತೆ",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] The student must belong to Scheduled Caste or Scheduled Tribe as notified.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ವಿದ್ಯಾರ್ಥಿಯು ಅಧಿಕೃತವಾಗಿ ಅಧಿಸೂಚಿತ ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC) ಅಥವಾ ಪರಿಶಿಷ್ಟ ಪಂಗಡಕ್ಕೆ (ST) ಸೇರಿದವರಾಗಿರಬೇಕು.",
+          en: "Must be a permanent resident of Karnataka enrolled as a regular student in Class 1 to Class 10 in a government, aided, or recognised school with an active SATS ID.",
+          kn: "ಕರ್ನಾಟಕದ ಖಾಯಂ ನಿವಾಸಿಯಾಗಿರಬೇಕು ಮತ್ತು ಸರ್ಕಾರಿ, ಅನುದಾನಿತ ಅಥವಾ ಮಾನ್ಯತೆ ಪಡೆದ ಶಾಲೆಯಲ್ಲಿ 1 ರಿಂದ 10ನೇ ತರಗತಿಯಲ್ಲಿ SATS ID ಯೊಂದಿಗೆ ಕಲಿಯುತ್ತಿರಬೇಕು.",
         },
       },
       {
         label: {
-          en: "Income",
-          kn: "ಕುಟುಂಬದ ಆದಾಯ",
+          en: "Category Eligibility",
+          kn: "ಪ್ರವರ್ಗ ಅರ್ಹತೆ",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Annual family income must be below the specified limit. Please refer to official scholarship guidelines.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯವು ನಿಗದಿಪಡಿಸಿದ ಮಿತಿಯೊಳಗಿರಬೇಕು. ಅಧಿಕೃತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+          en: "Open to Scheduled Castes (SC), Scheduled Tribes (ST), Other Backward Classes (Category 1, 2A, 3A, 3B), and notified Minorities (Muslim, Christian, Jain, Buddhist, Sikh, Parsi).",
+          kn: "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC), ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST), ಹಿಂದುಳಿದ ವರ್ಗಗಳು (ಪ್ರವರ್ಗ 1, 2A, 3A, 3B) ಹಾಗೂ ಅಧಿಸೂಚಿತ ಅಲ್ಪಸಂಖ್ಯಾತ ವಿದ್ಯಾರ್ಥಿಗಳು ಅರ್ಹರಾಗಿರುತ್ತಾರೆ.",
         },
       },
       {
         label: {
-          en: "Class",
-          kn: "ತರಗತಿ",
+          en: "Annual Family Income Limits",
+          kn: "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಮಿತಿ",
         },
         description: {
-          en: "[Demonstration content — awaiting official verification] Student must be enrolled in Class 1 to 10 in a recognised school.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ — ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇದೆ] ಮಾನ್ಯತೆ ಪಡೆದ ಶಾಲೆಯಲ್ಲಿ 1 ರಿಂದ 10 ನೇ ತರಗತಿಯಲ್ಲಿ ಕಲಿಯುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿಯಾಗಿರಬೇಕು.",
+          en: "SC/ST: Up to ₹2,50,000 per annum (depending on scheme component). OBC Category-1: Up to ₹2,50,000; Category-2A, 3A, 3B & Minorities: Up to ₹1,00,000 per annum.",
+          kn: "SC/ST: ವಾರ್ಷಿಕ ₹2.50 ಲಕ್ಷದವರೆಗೆ; OBC ಪ್ರವರ್ಗ-1: ₹2.50 ಲಕ್ಷದವರೆಗೆ; ಪ್ರವರ್ಗ 2A, 3A, 3B ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತರು: ವಾರ್ಷಿಕ ₹1.00 ಲಕ್ಷದವರೆಗೆ.",
+        },
+      },
+      {
+        label: {
+          en: "Attendance & DBT Bank Account",
+          kn: "ಹಾಜರಾತಿ ಮತ್ತು ಆಧಾರ್ ಜೋಡಣೆ ಖಾತೆ",
+        },
+        description: {
+          en: "Student must have satisfactory attendance and passing marks in the previous class, plus an active Aadhaar-seeded (NPCI-mapped) bank account in student or joint parent name.",
+          kn: "ಹಿಂದಿನ ತರಗತಿಯಲ್ಲಿ ಉತ್ತೀರ್ಣರಾಗಿರಬೇಕು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನ ಜಮೆಯಾಗಲು ಆಧಾರ್ ಹಾಗೂ NPCI ಜೋಡಣೆಯಾದ ಸಕ್ರಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹೊಂದಿರಬೇಕು.",
         },
       },
     ],
     documents: [
       {
         name: {
-          en: "Caste Certificate",
-          kn: "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+          en: "Student & Parent Aadhaar Cards",
+          kn: "ವಿದ್ಯಾರ್ಥಿ ಮತ್ತು ಪೋಷಕರ ಆಧಾರ್ ಕಾರ್ಡ್",
         },
         notes: {
-          en: "[Demonstration content] Issued by Karnataka Revenue Department.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಕಂದಾಯ ಇಲಾಖೆಯಿಂದ ನೀಡಲಾದ ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (RD ಸಂಖ್ಯೆ).",
+          en: "Mandatory for SSP account creation, e-KYC photo verification, and mobile OTP.",
+          kn: "SSP ಖಾತೆ ರಚನೆ, ಇ-ಕೆವೈಸಿ ಭಾವಚಿತ್ರ ದೃಢೀಕರಣ ಮತ್ತು OTP ಗಾಗಿ ಕಡ್ಡಾಯ.",
         },
       },
       {
         name: {
-          en: "Income Certificate",
-          kn: "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+          en: "Student SATS ID",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ SATS ಗುರುತಿನ ಸಂಖ್ಯೆ",
         },
         notes: {
-          en: "[Demonstration content] Issued by Revenue Department.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಕಂದಾಯ ಇಲಾಖೆಯಿಂದ ನೀಡಲಾದ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ.",
+          en: "Issued by the student's school under Karnataka School Education SATS portal.",
+          kn: "ಶಾಲೆಯ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಂದ ಪಡೆಯುವ 9-ಅಂಕಿಯ SATS ಸಂಖ್ಯೆ.",
         },
       },
       {
         name: {
-          en: "Previous year marksheet",
-          kn: "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ",
+          en: "Caste Certificate (RD Number)",
+          kn: "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (RD ಸಂಖ್ಯೆ)",
         },
         notes: {
-          en: "[Demonstration content] As academic proof.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಶೈಕ್ಷಣಿಕ ಪ್ರಗತಿಯ ಪುರಾವೆಗಾಗಿ.",
+          en: "Digital RD number issued by Karnataka Revenue Department (Nadakacheri).",
+          kn: "ನಾಡಕಚೇರಿ / ಕಂದಾಯ ಇಲಾಖೆಯಿಂದ ನೀಡಲಾದ ಮಾನ್ಯ RD ಸಂಖ್ಯೆ ಸಹಿತ ಪ್ರಮಾಣಪತ್ರ.",
         },
       },
       {
         name: {
-          en: "Bank account details",
-          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ",
+          en: "Income Certificate (RD Number)",
+          kn: "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (RD ಸಂಖ್ಯೆ)",
         },
         notes: {
-          en: "[Demonstration content] For direct benefit transfer.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವಿದ್ಯಾರ್ಥಿವೇತನ ಹಣ ಜಮೆಯಾಗಲು ಆಧಾರ್ ಜೋಡಣೆಯಾದ ಖಾತೆ.",
+          en: "Valid income certificate with RD number matching department ceiling.",
+          kn: "ಇಲಾಖಾ ಮಿತಿಯೊಳಗಿರುವ ಮಾನ್ಯ RD ಸಂಖ್ಯೆ ಸಹಿತ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ.",
         },
       },
       {
         name: {
-          en: "School enrolment proof",
-          kn: "ಶಾಲಾ ಪ್ರವೇಶ ಪುರಾವೆ / ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ",
+          en: "Kutumba Family ID",
+          kn: "ಕುಟುಂಬ ತಂತ್ರಾಂಶದ ಗುರುತಿನ ಸಂಖ್ಯೆ (Kutumba ID)",
         },
         notes: {
-          en: "[Demonstration content] Issued by the school.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಸಂಬಂಧಪಟ್ಟ ಶಾಲೆಯ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಂದ ಪಡೆದ ದಾಖಲೆ.",
+          en: "Used on SSP to auto-fetch verified resident family members and caste/income data.",
+          kn: "SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕುಟುಂಬ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ ವಿವರಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪಡೆಯಲು.",
+        },
+      },
+      {
+        name: {
+          en: "Previous Year Marks Card & Fee Receipt",
+          kn: "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+        },
+        notes: {
+          en: "Promotion proof / marks card from previous class and current school admission details.",
+          kn: "ಹಿಂದಿನ ತರಗತಿ ಉತ್ತೀರ್ಣ ದಾಖಲೆ ಮತ್ತು ಪ್ರಸ್ತುತ ಶಾಲಾ ದಾಖಲಾತಿ ವಿವರ.",
+        },
+      },
+      {
+        name: {
+          en: "Aadhaar-Seeded (NPCI Mapped) Bank Passbook",
+          kn: "ಆಧಾರ್ ಮತ್ತು NPCI ಜೋಡಣೆಯಾದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        },
+        notes: {
+          en: "Student account or joint account with mother/father enabled for DBT transfers.",
+          kn: "DBT ಮೂಲಕ ಹಣ ಜಮೆಯಾಗಲು ಸಕ್ರಿಯ NPCI ಮ್ಯಾಪಿಂಗ್ ಇರುವ ಖಾತೆ.",
+        },
+      },
+      {
+        name: {
+          en: "UDID Card (Only for Differently-Abled Students)",
+          kn: "ಅಂಗವಿಕಲರ UDID ಕಾರ್ಡ್ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        },
+        notes: {
+          en: "Required if claiming additional disability allowance.",
+          kn: "ವಿಶೇಷ ಚೇತನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಹೆಚ್ಚುವರಿ ಭತ್ಯೆ ಪಡೆಯಲು.",
         },
       },
     ],
@@ -992,66 +1032,83 @@ export const SERVICES: GovernmentService[] = [
       {
         step: 1,
         title: {
-          en: "Visit the State Scholarship Portal (SSP)",
-          kn: "ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ತಂತ್ರಾಂಶ (SSP) ಪೋರ್ಟಲ್‌ಗೆ ಭೇಟಿ ನೀಡಿ",
+          en: "Verify SATS ID & RD Numbers First",
+          kn: "ಮೊದಲು SATS ID ಮತ್ತು RD ಸಂಖ್ಯೆಗಳನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ",
         },
         description: {
-          en: "[Demonstration content] Go to ssp.postmatric.karnataka.gov.in / National Scholarship Portal.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಕೃತ SSP ಪೋರ್ಟಲ್‌ಗೆ ಭೇಟಿ ನೀಡಿ.",
+          en: "Confirm with your school that your child's SATS profile, Aadhaar, and Kutumba details match, and keep valid Caste & Income RD numbers ready.",
+          kn: "ಶಾಲೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯ SATS ವಿವರಗಳು ಮತ್ತು ಆಧಾರ್ ಸರಿಯಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಹಾಗೂ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರದ RD ಸಂಖ್ಯೆ ಸಿದ್ಧವಾಗಿಟ್ಟುಕೊಳ್ಳಿ.",
         },
       },
       {
         step: 2,
         title: {
-          en: "Register as a new applicant",
-          kn: "ವಿದ್ಯಾರ್ಥಿ ಖಾತೆ ಸೃಜಿಸಿ (Student ID)",
+          en: "Create SSP Pre-Matric Student Account",
+          kn: "SSP ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿ ಖಾತೆ ರಚಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Create an account using your Aadhaar-linked mobile number.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಆಧಾರ್ ಸಂಖ್ಯೆ ಮತ್ತು ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಬಳಸಿ ವಿದ್ಯಾರ್ಥಿ ಐಡಿ ರಚಿಸಿ.",
+          en: "Visit ssp.karnataka.gov.in, select Pre-Matric Scholarship, create a Student ID using the student's Aadhaar number, and complete parent/student e-KYC OTP verification.",
+          kn: "ssp.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ, ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಿದ್ಯಾರ್ಥಿವೇತನ ಆಯ್ಕೆಮಾಡಿ, ಆಧಾರ್ ಬಳಸಿ ಖಾತೆ ತೆರೆದು OTP ಮೂಲಕ ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ.",
         },
       },
       {
         step: 3,
         title: {
-          en: "Fill in the application",
-          kn: "ಅರ್ಜಿ ವಿವರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ",
+          en: "Enter Kutumba, RD Numbers & SATS Details",
+          kn: "ಕುಟುಂಬ, RD ಸಂಖ್ಯೆ ಮತ್ತು SATS ವಿವರ ನಮೂದಿಸಿ",
         },
         description: {
-          en: "[Demonstration content] Enter student details, school details, and bank account information.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಶಾಲಾ ದಾಖಲಾತಿ ಸಂಖ್ಯೆ (SATS ID), ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಸಂಖ್ಯೆಗಳನ್ನು ನಮೂದಿಸಿ.",
+          en: "Log in with your SSP Student ID and password, fetch school details via SATS ID, and enter Caste/Income RD numbers and hostel status (day scholar or hosteller).",
+          kn: "SSP ಲಾಗಿನ್ ಆಗಿ SATS ಸಂಖ್ಯೆಯ ಮೂಲಕ ಶಾಲಾ ವಿವರಗಳನ್ನು ಪಡೆದು ಜಾತಿ/ಆದಾಯ RD ಸಂಖ್ಯೆ ಹಾಗೂ ಹಾಸ್ಟೆಲ್ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ.",
         },
       },
       {
         step: 4,
         title: {
-          en: "Submit and track",
-          kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಮತ್ತು ಸ್ಥಿತಿ ಗಮನಿಸಿ",
+          en: "Preview, Submit & Inform School Nodal Officer",
+          kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಶಾಲೆಯ ಅನುಮೋದನೆ ಪಡೆಯಿರಿ",
         },
         description: {
-          en: "[Demonstration content] Submit the application and track its status on the portal.",
-          kn: "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಿ, ಶಾಲೆಯ ಅನುಮೋದನೆ ಮತ್ತು ಇಲಾಖೆಯ ಪರಿಶೀಲನೆ ಸ್ಥಿತಿಯನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಗಮನಿಸಿ.",
+          en: "Submit the application online, download the acknowledgement slip, and verify on SSP that the school Headmaster/Taluk Welfare Officer has pushed your form for DBT.",
+          kn: "ಅರ್ಜಿಯನ್ನು ಅಂತಿಮವಾಗಿ ಸಲ್ಲಿಸಿ ಸ್ವೀಕೃತಿ ಪತ್ರ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ಶಾಲಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಂದ ಆನ್‌ಲೈನ್ ಅನುಮೋದನೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
         },
       },
     ],
-    officialPortalUrl: "https://scholarships.gov.in",
+    beforeYouApply: [
+      {
+        en: "Student's name on Aadhaar, SATS school record, Caste/Income certificate, and Bank Passbook must match accurately.",
+        kn: "ಆಧಾರ್, ಶಾಲೆಯ SATS ದಾಖಲೆ, ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್‌ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು ಒಂದೇ ರೀತಿ ಇರಬೇಕು.",
+      },
+      {
+        en: "Minority/SC/ST applicants in eligible schemes should check whether NSP OTR registration is additionally notified for their class.",
+        kn: "ಅನ್ವಯವಾಗುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪ್ರಸಕ್ತ ಸಾಲಿನ ಅಧಿಸೂಚನೆಯಂತೆ NSP OTR ನೋಂದಣಿ ಅಗತ್ಯವಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "School Nodal Teacher, Bapuji Seva Kendra, Grama One, Karnataka One, or Taluk Social Welfare / BCWD Office.",
+        kn: "ಶಾಲೆಯ ನೋಡಲ್ ಶಿಕ್ಷಕರು, ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರ, ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್ ಅಥವಾ ತಾಲ್ಲೂಕು ಕಲ್ಯಾಣ ಇಲಾಖೆ ಕಚೇರಿ.",
+      },
+      helpline: "1902 (SSP Helpdesk) | SWD: 080-22634300 | BCWD: 8050770004 | Minorities: 080-22535907",
+    },
+    officialPortalUrl: "https://ssp.karnataka.gov.in",
     officialPortalName: {
-      en: "State Scholarship Portal / NSP",
-      kn: "ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ತಂತ್ರಾಂಶ (SSP) / NSP",
+      en: "State Scholarship Portal (SSP) Karnataka",
+      kn: "ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ತಂತ್ರಾಂಶ (SSP) ಕರ್ನಾಟಕ",
     },
     source: {
       name: {
-        en: "Karnataka Social Welfare Department",
-        kn: "ಕರ್ನಾಟಕ ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ",
+        en: "Karnataka Social Welfare, Tribal Welfare, BCWD & Minorities Welfare Departments",
+        kn: "ಸಮಾಜ ಕಲ್ಯಾಣ, ಪರಿಶಿಷ್ಟ ಪಂಗಡ, ಹಿಂದುಳಿದ ವರ್ಗ ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತರ ಕಲ್ಯಾಣ ಇಲಾಖೆಗಳು",
       },
-      url: "https://sw.kar.nic.in",
+      url: "https://ssp.karnataka.gov.in",
     },
-    lastVerifiedDate: "2024-01-10",
-    isVerified: false,
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
     isFeatured: false,
     tags: {
-      en: ["scholarship", "SC", "ST", "education", "pre-matric", "school"],
-      kn: ["ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಎಸ್‍ಸಿ", "ಎಸ್‍ಟಿ", "ಶಿಕ್ಷಣ", "ಶಾಲೆ", "ಸ್ಕಾಲರ್‌ಶಿಪ್"],
+      en: ["scholarship", "pre-matric", "SSP", "SC", "ST", "OBC", "minorities", "school", "SATS", "DBT"],
+      kn: ["ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ", "ಎಸ್‌ಎಸ್‌ಪಿ", "ಎಸ್‍ಸಿ", "ಎಸ್‍ಟಿ", "ಹಿಂದುಳಿದ ವರ್ಗ", "ಶಾಲೆ", "ಸ್ಕಾಲರ್‌ಶಿಪ್"],
     },
   },
   {
@@ -2146,6 +2203,1797 @@ export const SERVICES: GovernmentService[] = [
     tags: {
       en: ["e-swathu", "form 9", "form 11b", "e-khata", "RDPR", "gram panchayat", "rural", "property"],
       kn: ["ಇ-ಸ್ವತ್ತು", "ನಮೂನೆ 9", "ನಮೂನೆ 11B", "ಇ-ಖಾತಾ", "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ", "ಗ್ರಾಮೀಣ", "ಆಸ್ತಿ"],
+    },
+  },
+  {
+    id: "16",
+    slug: "post-matric-scholarship-ssp",
+    title: {
+      en: "Post-Matric Scholarship & Fee Reimbursement (SSP Karnataka)",
+      kn: "ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಶುಲ್ಕ ಮರುಪಾವತಿ (SSP ಕರ್ನಾಟಕ)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Unified Karnataka SSP portal for PUC, ITI, Diploma, Degree, PG, Professional & PhD scholarships and tuition fee concessions.",
+      kn: "ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಸ್ನಾತಕೋತ್ತರ ಮತ್ತು ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ SSP ಮೂಲಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಶುಲ್ಕ ವಿನಾಯಿತಿ.",
+    },
+    fullDescription: {
+      en: "The Karnataka Post-Matric State Scholarship Portal (SSP — ssp.postmatric.karnataka.gov.in) is the single-window platform covering Social Welfare (SC), Tribal Welfare (ST), Backward Classes Welfare (OBC), Minorities Welfare, Department of Collegiate Education, Technical Education, and Medical Education schemes. It disburses maintenance allowance and tuition fee reimbursement/concession via DBT.",
+      kn: "ಕರ್ನಾಟಕದ ಮೆಟ್ರಿಕ್ ನಂತರದ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ತಂತ್ರಾಂಶ (SSP) ಸಮಾಜ ಕಲ್ಯಾಣ (SC), ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST), ಹಿಂದುಳಿದ ವರ್ಗ (OBC), ಅಲ್ಪಸಂಖ್ಯಾತರ ಕಲ್ಯಾಣ ಹಾಗೂ ಉನ್ನತ/ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ಇಲಾಖೆಗಳ ಎಲ್ಲಾ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಶುಲ್ಕ ಮರುಪಾವತಿ ಯೋಜನೆಗಳಿಗೆ ಏಕಗವಾಕ್ಷಿ ವೇದಿಕೆಯಾಗಿದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Domicile & Course Level",
+          kn: "ನಿವಾಸ ಮತ್ತು ಕೋರ್ಸ್ ಮಟ್ಟ",
+        },
+        description: {
+          en: "Permanent resident of Karnataka studying after Class 10 in a recognised PUC, ITI, Polytechnic Diploma, Undergraduate Degree, Post-Graduate, Engineering/Medical/Law, or PhD course.",
+          kn: "ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು ಮತ್ತು 10ನೇ ತರಗತಿಯ ನಂತರ ಮಾನ್ಯತೆ ಪಡೆದ ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಪಿಜಿ, ಇಂಜಿನಿಯರಿಂಗ್/ವೈದ್ಯಕೀಯ ಅಥವಾ ಪಿಎಚ್‌ಡಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Category & Annual Income Ceilings",
+          kn: "ಪ್ರವರ್ಗ ಮತ್ತು ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಮಿತಿ",
+        },
+        description: {
+          en: "SC/ST: Full scholarship & fee reimbursement up to ₹2.50 Lakh (partial fee concession slab up to ₹10 Lakh). OBC Cat-1: Up to ₹2.50 Lakh; Cat-2A/3A/3B: Up to ₹1.00 Lakh (or ₹1.50 Lakh per scheme). Minorities: Up to ₹2.00 Lakh (₹2.50 Lakh for Merit-cum-Means).",
+          kn: "SC/ST: ₹2.50 ಲಕ್ಷದವರೆಗೆ ಪೂರ್ಣ ಶುಲ್ಕ ಮರುಪಾವತಿ (₹10 ಲಕ್ಷದವರೆಗೆ ಭಾಗಶಃ ಶುಲ್ಕ ವಿನಾಯಿತಿ). OBC ಪ್ರವರ್ಗ-1: ₹2.50 ಲಕ್ಷ; 2A/3A/3B: ₹1.00 ಲಕ್ಷ. ಅಲ್ಪಸಂಖ್ಯಾತರು: ₹2.00 ಲಕ್ಷ (ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳಿಗೆ ₹2.50 ಲಕ್ಷ).",
+        },
+      },
+      {
+        label: {
+          en: "E-Attestation, Aadhaar E-KYC & NSP OTR",
+          kn: "ಇ-ದೃಢೀಕರಣ, ಆಧಾರ್ ಇ-ಕೆವೈಸಿ ಮತ್ತು NSP OTR",
+        },
+        description: {
+          en: "Mandatory Aadhaar e-KYC on SSP, college verification (UUCMS/College Reg ID), online E-Attestation by College E-Attestation Officer (for professional/non-auto-verified docs), and NSP OTR where applicable.",
+          kn: "SSP ಯಲ್ಲಿ ಕಡ್ಡಾಯ ಆಧಾರ್ ಇ-ಕೆವೈಸಿ, ಕಾಲೇಜು ನೋಂದಣಿ/UUCMS ID, ಕಾಲೇಜು ಅಧಿಕಾರಿಯಿಂದ ಆನ್‌ಲೈನ್ ಇ-ದೃಢೀಕರಣ (E-Attestation) ಹಾಗೂ ಅಗತ್ಯವಿದ್ದಲ್ಲಿ NSP OTR ಕಡ್ಡಾಯ.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Student & Parent Aadhaar Cards (with E-KYC)",
+          kn: "ವಿದ್ಯಾರ್ಥಿ ಮತ್ತು ಪೋಷಕರ ಆಧಾರ್ ಕಾರ್ಡ್ (ಇ-ಕೆವೈಸಿ ಸಹಿತ)",
+        },
+        notes: {
+          en: "Active Aadhaar-linked mobile number required for OTP e-KYC on SSP.",
+          kn: "SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ OTP ಆಧಾರಿತ ಇ-ಕೆವೈಸಿಗಾಗಿ ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ.",
+        },
+      },
+      {
+        name: {
+          en: "Caste & Income Certificates (Valid RD Numbers)",
+          kn: "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು (ಮಾನ್ಯ RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Digital RD numbers from Nadakacheri auto-validated via Kutumba.",
+          kn: "ನಾಡಕಚೇರಿ RD ಸಂಖ್ಯೆಗಳು ಕುಟುಂಬ ಡೇಟಾಬೇಸ್ ಮೂಲಕ ಸ್ವಯಂ ಪರಿಶೀಲಿಸಲ್ಪಡುತ್ತವೆ.",
+        },
+      },
+      {
+        name: {
+          en: "Kutumba Family ID",
+          kn: "ಕುಟುಂಬ ತಂತ್ರಾಂಶದ ಗುರುತಿನ ಸಂಖ್ಯೆ (Kutumba ID)",
+        },
+        notes: {
+          en: "Mandatory on Karnataka SSP to auto-populate verified family details.",
+          kn: "ಕುಟುಂಬದ ಸದಸ್ಯರ ವಿವರಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪಡೆಯಲು ಕಡ್ಡಾಯ.",
+        },
+      },
+      {
+        name: {
+          en: "SSLC Registration No & Previous Marks Cards",
+          kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ನೋಂದಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಹಿಂದಿನ ಅಂಕಪಟ್ಟಿಗಳು",
+        },
+        notes: {
+          en: "SSLC Reg No (fetched from KSEAB) plus PUC/previous semester marks cards.",
+          kn: "SSLC ನೋಂದಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಹಿಂದಿನ ವರ್ಷದ/ಸೆಮಿಸ್ಟರ್ ಅಂಕಪಟ್ಟಿಗಳು.",
+        },
+      },
+      {
+        name: {
+          en: "College Fee Receipt, Admission Letter & UUCMS / SATS ID",
+          kn: "ಕಾಲೇಜು ಶುಲ್ಕ ರಸೀದಿ, ಪ್ರವೇಶ ಪತ್ರ ಮತ್ತು UUCMS / ಕಾಲೇಜು ಸಂಖ್ಯೆ",
+        },
+        notes: {
+          en: "Includes CET/NEET/KEA allotment order if admitted under government quota.",
+          kn: "ಸರ್ಕಾರಿ ಕೋಟಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ CET/NEET ಹಂಚಿಕೆ ಪತ್ರ ಮತ್ತು ಪ್ರಸ್ತುತ ಶುಲ್ಕ ರಸೀದಿ.",
+        },
+      },
+      {
+        name: {
+          en: "E-Attestation ID (for Degree / PG / Professional Docs)",
+          kn: "ಇ-ದೃಢೀಕರಣ ಸಂಖ್ಯೆ (E-Attestation ID)",
+        },
+        notes: {
+          en: "Generated after your college E-Attestation Officer approves uploaded fee receipts, marks cards, or study certificates.",
+          kn: "ಕಾಲೇಜು ಇ-ದೃಢೀಕರಣ ಅಧಿಕಾರಿಯು ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಅನುಮೋದಿಸಿದ ನಂತರ ದೊರೆಯುವ ಸಂಖ್ಯೆ.",
+        },
+      },
+      {
+        name: {
+          en: "NPCI / Aadhaar-Seeded Student Bank Account",
+          kn: "NPCI / ಆಧಾರ್ ಜೋಡಣೆಯಾದ ವಿದ್ಯಾರ್ಥಿ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+        },
+        notes: {
+          en: "Payments fail if bank account is not NPCI-seeded with Aadhaar.",
+          kn: "DBT ಹಣ ಜಮೆಯಾಗಲು ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ NPCI ಸೀಡಿಂಗ್ ಕಡ್ಡಾಯ.",
+        },
+      },
+      {
+        name: {
+          en: "Hostel Residency Certificate / NSP OTR (if applicable)",
+          kn: "ಹಾಸ್ಟೆಲ್ ಪ್ರಮಾಣಪತ್ರ / NSP OTR ಸಂಖ್ಯೆ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        },
+        notes: {
+          en: "Hostel certificate if staying in govt/private hostel; Disability UDID card if PwD.",
+          kn: "ಹಾಸ್ಟೆಲ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಸತಿ ನಿಲಯದ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಅನ್ವಯಿಸಿದಲ್ಲಿ NSP OTR / UDID.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Create Account & Complete SSP Aadhaar E-KYC",
+          kn: "SSP ಖಾತೆ ತೆರೆದು ಆಧಾರ್ ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ",
+        },
+        description: {
+          en: "Visit ssp.postmatric.karnataka.gov.in, create a student account (or log in for renewal), verify your photo via 'Click for E-KYC', and link your Kutumba ID.",
+          kn: "ssp.postmatric.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ ಹೊಸ ಖಾತೆ ತೆರೆಯಿರಿ (ಅಥವಾ ನವೀಕರಣ ಲಾಗಿನ್ ಮಾಡಿ), ಇ-ಕೆವೈಸಿ ಪೂರ್ಣಗೊಳಿಸಿ ಕುಟುಂಬ ಐಡಿ ಜೋಡಿಸಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Complete E-Attestation of Documents (if required)",
+          kn: "ಅಗತ್ಯ ದಾಖಲೆಗಳ ಇ-ದೃಢೀಕರಣ (E-Attestation) ಪಡೆಯಿರಿ",
+        },
+        description: {
+          en: "Click 'E-Attestation of documents for Students' on SSP, upload clear fee receipts/marks cards/hostel certificates, and ask your college E-Attestation Officer to approve and generate your E-Attestation ID.",
+          kn: "SSP ನಲ್ಲಿ 'E-Attestation' ವಿಭಾಗದಲ್ಲಿ ಅಂಕಪಟ್ಟಿ/ಶುಲ್ಕ ರಸೀದಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಕಾಲೇಜು ಅಧಿಕಾರಿಯಿಂದ ದೃಢೀಕರಣ ID ಪಡೆಯಿರಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Fill Academic, RD Numbers & Hostel Details",
+          kn: "ಶೈಕ್ಷಣಿಕ, RD ಸಂಖ್ಯೆ ಮತ್ತು ಹಾಸ್ಟೆಲ್ ವಿವರ ಭರ್ತಿ ಮಾಡಿ",
+        },
+        description: {
+          en: "Select your university/college, enter UUCMS/Roll number, SSLC details, Caste & Income RD numbers, NSP OTR (if prompted), and E-Attestation IDs.",
+          kn: "ವಿಶ್ವವಿದ್ಯಾಲಯ/ಕಾಲೇಜು, UUCMS ಸಂಖ್ಯೆ, ಜಾತಿ/ಆದಾಯ RD ಸಂಖ್ಯೆಗಳು ಮತ್ತು ಇ-ದೃಢೀಕರಣ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.",
+        },
+      },
+      {
+        step: 4,
+        title: {
+          en: "Final Submit & Track DBT Disbursement",
+          kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ DBT ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ",
+        },
+        description: {
+          en: "Preview carefully, e-sign/submit, print the acknowledgement, and check 'Student Status' on SSP for Department approval and DBT credit status.",
+          kn: "ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಸ್ವೀಕೃತಿ ಪತ್ರ ಪಡೆಯಿರಿ ಹಾಗೂ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಇಲಾಖಾ ಅನುಮೋದನೆ ಮತ್ತು DBT ಹಣ ಜಮೆ ಸ್ಥಿತಿ ಗಮನಿಸಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Confirm NPCI Aadhaar Seeding status at your bank branch or UIDAI portal — unseeded accounts block DBT fee reimbursement.",
+        kn: "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಯು ಆಧಾರ್ ಮತ್ತು NPCI ಗೆ ಸೀಡ್ ಆಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ — ಇಲ್ಲದಿದ್ದರೆ ಹಣ ಜಮೆಯಾಗುವುದಿಲ್ಲ.",
+      },
+      {
+        en: "Ensure your Caste & Income certificates are freshly mapped inside the Karnataka Kutumba database before entering RD numbers.",
+        kn: "RD ಸಂಖ್ಯೆ ನಮೂದಿಸುವ ಮುನ್ನ ನಿಮ್ಮ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು ಕುಟುಂಬ ತಂತ್ರಾಂಶದಲ್ಲಿ ಅಪ್‌ಡೇಟ್ ಆಗಿವೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "College Scholarship Nodal Officer, Karnataka One, Grama One, Bangalore One, or District Social Welfare / BCWD / Minorities Office.",
+        kn: "ಕಾಲೇಜಿನ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೋಡಲ್ ಅಧಿಕಾರಿ, ಕರ್ನಾಟಕ ಒನ್, ಗ್ರಾಮ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಜಿಲ್ಲಾ ಕಲ್ಯಾಣ ಕಚೇರಿಗಳು.",
+      },
+      helpline: "1902 (SSP General) | SWD: 080-22634300 | BCWD: 8050770004 | Tribal: 080-22261702 | Minorities: 080-22535907",
+    },
+    officialPortalUrl: "https://ssp.postmatric.karnataka.gov.in",
+    officialPortalName: {
+      en: "SSP Karnataka — Post-Matric Portal",
+      kn: "SSP ಕರ್ನಾಟಕ — ಮೆಟ್ರಿಕ್ ನಂತರದ ಪೋರ್ಟಲ್",
+    },
+    source: {
+      name: {
+        en: "Centre for e-Governance & Karnataka Welfare Departments (SWD/TWD/BCWD/DMW)",
+        kn: "ಇ-ಆಡಳಿತ ಕೇಂದ್ರ ಮತ್ತು ಕರ್ನಾಟಕ ಕಲ್ಯಾಣ ಇಲಾಖೆಗಳು",
+      },
+      url: "https://ssp.postmatric.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["post-matric", "SSP", "scholarship", "fee reimbursement", "e-attestation", "degree", "PUC", "engineering", "SC", "ST", "OBC", "minorities"],
+      kn: ["ಮೆಟ್ರಿಕ್ ನಂತರ", "SSP", "ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಶುಲ್ಕ ಮರುಪಾವತಿ", "ಇ-ದೃಢೀಕರಣ", "ಪದವಿ", "ಪಿಯುಸಿ", "ಇಂಜಿನಿಯರಿಂಗ್"],
+    },
+  },
+  {
+    id: "17",
+    slug: "pre-matric-hostel-admission-shp",
+    title: {
+      en: "Government Pre-Matric Hostel Admission (Class 5–10 — SHP)",
+      kn: "ಸರ್ಕಾರಿ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ವಸತಿ ನಿಲಯ ಪ್ರವೇಶ (5–10ನೇ ತರಗತಿ — SHP)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Free boarding, lodging, study materials & coaching in Karnataka Govt Pre-Matric Hostels for Class 5 to 10 students via SHP.",
+      kn: "5 ರಿಂದ 10ನೇ ತರಗತಿಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ವಸತಿ, ಊಟ, ಪಠ್ಯಪುಸ್ತಕ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ ನೀಡುವ ಸರ್ಕಾರಿ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಹಾಸ್ಟೆಲ್ ಪ್ರವೇಶ.",
+    },
+    fullDescription: {
+      en: "The Karnataka State Hostel Portal (SHP — shp.karnataka.gov.in) handles unified online applications for Government Pre-Matric Student Hostels operated by the Social Welfare Department (SC), Tribal Welfare Department (ST), Backward Classes Welfare Department (BCWD), and Minorities Welfare Department. Selected Class 5–10 students receive free accommodation, nutritious meals, uniforms, bedding, and academic coaching.",
+      kn: "ಕರ್ನಾಟಕ ರಾಜ್ಯ ವಸತಿ ನಿಲಯ ತಂತ್ರಾಂಶ (SHP — shp.karnataka.gov.in) ಮೂಲಕ ಸಮಾಜ ಕಲ್ಯಾಣ (SC), ಪರಿಶಿಷ್ಟ ಪಂಗಡ (ST), ಹಿಂದುಳಿದ ವರ್ಗ (BCWD) ಹಾಗೂ ಅಲ್ಪಸಂಖ್ಯಾತರ ಇಲಾಖೆಗಳ ಸರ್ಕಾರಿ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಹಾಸ್ಟೆಲ್‌ಗಳಿಗೆ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು. ಆಯ್ಕೆಯಾದ 5–10ನೇ ತರಗತಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ಊಟ, ವಸತಿ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಬೋಧನಾ ಸೌಲಭ್ಯ ದೊರೆಯುತ್ತದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Class & Domicile",
+          kn: "ತರಗತಿ ಮತ್ತು ನಿವಾಸ",
+        },
+        description: {
+          en: "Permanent resident of Karnataka enrolled in Class 5 to Class 10 in a government or government-recognised school.",
+          kn: "ಕರ್ನಾಟಕದ ಖಾಯಂ ನಿವಾಸಿಯಾಗಿದ್ದು ಸರ್ಕಾರಿ ಅಥವಾ ಮಾನ್ಯತೆ ಪಡೆದ ಶಾಲೆಯಲ್ಲಿ 5 ರಿಂದ 10ನೇ ತರಗತಿಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Distance & Need Criteria",
+          kn: "ದೂರದ ಮಿತಿ ನಿಯಮ",
+        },
+        description: {
+          en: "Student's native village/residence must generally be at least 5 km away from the school or hostel location (local residents within town limits are usually ineligible unless special merit/orphan rules apply).",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಸ್ವಂತ ಮನೆ/ಗ್ರಾಮವು ಶಾಲೆ ಅಥವಾ ಹಾಸ್ಟೆಲ್ ಇರುವ ಸ್ಥಳದಿಂದ ಕನಿಷ್ಠ 5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Annual Family Income Limits",
+          kn: "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಮಿತಿ",
+        },
+        description: {
+          en: "SC/ST and OBC Category-1 students: Parent's annual income generally up to ₹1,00,000 (or ₹2,50,000 for notified schemes). OBC Categories 2A, 2B, 3A, 3B: Up to ₹44,500–₹1,00,000 as per department notification.",
+          kn: "SC/ST ಮತ್ತು ಪ್ರವರ್ಗ-1: ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹1.00 ಲಕ್ಷ (ಕೆಲ ಯೋಜನೆಗಳಲ್ಲಿ ₹2.50 ಲಕ್ಷ) ಮಿತಿಯೊಳಗಿರಬೇಕು. ಪ್ರವರ್ಗ 2A, 2B, 3A, 3B: ಇಲಾಖಾ ಅಧಿಸೂಚನೆಯಂತೆ ₹44,500–₹1.00 ಲಕ್ಷ ಮಿತಿ.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Student Aadhaar Card (e-KYC OTP)",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಕಾರ್ಡ್",
+        },
+        notes: {
+          en: "Linked to active mobile number for SHP/SSP e-KYC verification.",
+          kn: "SHP ಇ-ಕೆವೈಸಿ ಮತ್ತು OTP ದೃಢೀಕರಣಕ್ಕಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Caste & Income Certificates (Valid RD Numbers)",
+          kn: "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು (RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Issued by Nadakacheri/Tahsildar verifying category and income limits.",
+          kn: "ನಾಡಕಚೇರಿ / ತಹಶೀಲ್ದಾರ್ ನೀಡಿದ RD ಸಂಖ್ಯೆ ಸಹಿತ ಪ್ರಮಾಣಪತ್ರಗಳು.",
+        },
+      },
+      {
+        name: {
+          en: "SATS ID & Previous Class Marks Card",
+          kn: "SATS ಗುರುತಿನ ಸಂಖ್ಯೆ ಮತ್ತು ಹಿಂದಿನ ತರಗತಿ ಅಂಕಪಟ್ಟಿ",
+        },
+        notes: {
+          en: "Current school enrolment proof / Study certificate and previous annual exam marks.",
+          kn: "ಶಾಲಾ ಪ್ರವೇಶ/ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Residence / Distance Proof & Passport Photos",
+          kn: "ನಿವಾಸ ಪುರಾವೆ ಮತ್ತು ಪಾಸ್‌ಪೋರ್ಟ್ ಭಾವಚಿತ್ರಗಳು",
+        },
+        notes: {
+          en: "Ration card or residence certificate confirming home-to-school distance.",
+          kn: "ಮನೆ ಮತ್ತು ಶಾಲೆಯ ನಡುವಿನ ದೂರ ದೃಢೀಕರಿಸುವ ರೇಷನ್ ಕಾರ್ಡ್ / ನಿವಾಸ ದಾಖಲೆ.",
+        },
+      },
+      {
+        name: {
+          en: "UDID Disability Certificate / Orphan Certificate (if applicable)",
+          kn: "ಅಂಗವಿಕಲರ UDID / ಅನಾಥ ಪ್ರಮಾಣಪತ್ರ (ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        },
+        notes: {
+          en: "For priority allotment under special quotas.",
+          kn: "ವಿಶೇಷ ಮೀಸಲಾತಿ ಅಡಿಯಲ್ಲಿ ಆದ್ಯತೆಯ ಪ್ರವೇಶಕ್ಕಾಗಿ.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Check District Hostel Availability on SHP",
+          kn: "SHP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಜಿಲ್ಲಾವಾರು ಹಾಸ್ಟೆಲ್ ಸೀಟುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+        },
+        description: {
+          en: "Visit shp.karnataka.gov.in during the annual Pre-Matric admission window and check Taluk-wise SWD, TWD, BCWD, or Minorities hostel vacancies.",
+          kn: "shp.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ ನಿಮ್ಮ ತಾಲ್ಲೂಕಿನ ಸಮಾಜ ಕಲ್ಯಾಣ, ಹಿಂದುಳಿದ ವರ್ಗ ಅಥವಾ ಅಲ್ಪಸಂಖ್ಯಾತರ ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಹಾಸ್ಟೆಲ್ ಲಭ್ಯತೆ ನೋಡಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Apply Online with Aadhaar, SATS & RD Numbers",
+          kn: "ಆಧಾರ್, SATS ಮತ್ತು RD ಸಂಖ್ಯೆಗಳೊಂದಿಗೆ ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Log in or register on SHP (linked with SSP profile), enter SATS ID, Caste/Income RD numbers, and select preferred hostels in priority order.",
+          kn: "SHP ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ SATS ID, ಜಾತಿ/ಆದಾಯ RD ಸಂಖ್ಯೆಗಳನ್ನು ನಮೂದಿಸಿ ಆದ್ಯತೆಯ ಕ್ರಮದಲ್ಲಿ ಹಾಸ್ಟೆಲ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Submit Printed Slip to Hostel Warden",
+          kn: "ಮುದ್ರಿತ ಅರ್ಜಿಯನ್ನು ಹಾಸ್ಟೆಲ್ ವಾರ್ಡನ್‌ಗೆ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Download the SHP acknowledgement slip and submit copies of marks cards, RD certificates, and photos to the Hostel Warden / Taluk Welfare Office for merit/distance verification and allotment.",
+          kn: "ಅರ್ಜಿ ಸ್ವೀಕೃತಿ ಪತ್ರವನ್ನು ಪ್ರಿಂಟ್ ತೆಗೆದು ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರಗಳೊಂದಿಗೆ ಹಾಸ್ಟೆಲ್ ವಾರ್ಡನ್ ಅಥವಾ ತಾಲ್ಲೂಕು ಕಲ್ಯಾಣ ಕಚೇರಿಯಲ್ಲಿ ಪರಿಶೀಲನೆಗೆ ಸಲ್ಲಿಸಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Apply promptly when district notifications open (usually May–July each year); seats are allotted strictly by merit, category quota, and distance.",
+        kn: "ಜಿಲ್ಲಾವಾರು ಅಧಿಸೂಚನೆ ಪ್ರಕಟವಾದ ತಕ್ಷಣ (ಸಾಮಾನ್ಯವಾಗಿ ಮೇ–ಜುಲೈ) ಅರ್ಜಿ ಸಲ್ಲಿಸಿ; ದೂರ ಮತ್ತು ಅಂಕಗಳ ಆಧಾರದಲ್ಲಿ ಸೀಟು ಹಂಚಿಕೆಯಾಗುತ್ತದೆ.",
+      },
+      {
+        en: "Existing pre-matric hostellers must submit renewal confirmation if required by their respective department.",
+        kn: "ಈಗಾಗಲೇ ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಸಂಬಂಧಿತ ಇಲಾಖೆಯ ನಿಯಮದಂತೆ ನವೀಕರಣ ಸಲ್ಲಿಸಬೇಕು.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Nearest Govt Pre-Matric Hostel Warden, Taluk Social Welfare / BCWD / Minorities Office, Grama One, or Karnataka One.",
+        kn: "ಹತ್ತಿರದ ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್ ವಾರ್ಡನ್, ತಾಲ್ಲೂಕು ಸಮಾಜ ಕಲ್ಯಾಣ / BCWD ಕಚೇರಿ, ಗ್ರಾಮ ಒನ್ ಅಥವಾ ಕರ್ನಾಟಕ ಒನ್.",
+      },
+      helpline: "1902 | SWD: 080-22634300 | BCWD: 8050770004 | Tribal: 080-22261702 | Minorities: 080-22535907",
+    },
+    officialPortalUrl: "https://shp.karnataka.gov.in",
+    officialPortalName: {
+      en: "State Hostel Portal (SHP) Karnataka",
+      kn: "ರಾಜ್ಯ ವಸತಿ ನಿಲಯ ತಂತ್ರಾಂಶ (SHP) ಕರ್ನಾಟಕ",
+    },
+    source: {
+      name: {
+        en: "Social Welfare, Tribal Welfare, BCWD & Minorities Welfare Departments, Karnataka",
+        kn: "ಸಮಾಜ ಕಲ್ಯಾಣ, ಪರಿಶಿಷ್ಟ ಪಂಗಡ, ಹಿಂದುಳಿದ ವರ್ಗ ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತರ ಕಲ್ಯಾಣ ಇಲಾಖೆಗಳು",
+      },
+      url: "https://shp.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["hostel", "pre-matric hostel", "SHP", "free hostel", "Class 5 to 10", "BCWD", "SWD", "TWD", "minorities"],
+      kn: ["ಹಾಸ್ಟೆಲ್", "ವಸತಿ ನಿಲಯ", "ಮೆಟ್ರಿಕ್ ಪೂರ್ವ ಹಾಸ್ಟೆಲ್", "SHP", "ಉಚಿತ ವಸತಿ", "ಶಾಲಾ ಹಾಸ್ಟೆಲ್"],
+    },
+  },
+  {
+    id: "18",
+    slug: "post-matric-hostel-admission-shp",
+    title: {
+      en: "Government Post-Matric Hostel Admission (PUC, Degree, PG & Professional — SHP)",
+      kn: "ಸರ್ಕಾರಿ ಮೆಟ್ರಿಕ್ ನಂತರದ ವಸತಿ ನಿಲಯ ಪ್ರವೇಶ (ಪಿಯುಸಿ, ಪದವಿ, ಪಿಜಿ — SHP)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Apply via SHP Karnataka for free Govt Post-Matric Hostels (SWD, TWD, BCWD & Minorities) for PUC, ITI, Diploma, UG, PG & Professional students.",
+      kn: "ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಪಿಜಿ ಮತ್ತು ವೃತ್ತಿಪರ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ SHP ಮೂಲಕ ಉಚಿತ ಸರ್ಕಾರಿ ಮೆಟ್ರಿಕ್ ನಂತರದ ಹಾಸ್ಟೆಲ್ ಪ್ರವೇಶ.",
+    },
+    fullDescription: {
+      en: "The Government of Karnataka offers free Post-Matric Student Hostels across all districts via the State Hostel Portal (SHP — shp.karnataka.gov.in) under Social Welfare (SC), Tribal Welfare (ST), Backward Classes Welfare (BCWD), and Minorities Welfare Departments. Eligible college and professional-course students get free boarding, lodging, library access, and competitive exam coaching.",
+      kn: "ಕರ್ನಾಟಕ ರಾಜ್ಯ ವಸತಿ ನಿಲಯ ತಂತ್ರಾಂಶ (SHP — shp.karnataka.gov.in) ಮೂಲಕ ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಸ್ನಾತಕೋತ್ತರ, ಇಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ವೈದ್ಯಕೀಯ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸಮಾಜ ಕಲ್ಯಾಣ, ಪರಿಶಿಷ್ಟ ಪಂಗಡ, ಹಿಂದುಳಿದ ವರ್ಗ ಮತ್ತು ಅಲ್ಪಸಂಖ್ಯಾತರ ಇಲಾಖೆಗಳ ಸರ್ಕಾರಿ ಮೆಟ್ರಿಕ್ ನಂತರದ ಹಾಸ್ಟೆಲ್‌ಗಳಲ್ಲಿ ಉಚಿತ ಊಟ ಮತ್ತು ವಸತಿ ಸೌಲಭ್ಯ ದೊರೆಯುತ್ತದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Course & Residency",
+          kn: "ಕೋರ್ಸ್ ಮತ್ತು ನಿವಾಸ",
+        },
+        description: {
+          en: "Permanent Karnataka resident who passed SSLC/Class 10 and is admitted to a recognised PUC, ITI, Diploma, Degree, PG, Engineering, Medical, Law, Nursing, or PhD course.",
+          kn: "ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿರಬೇಕು ಹಾಗೂ SSLC ನಂತರ ಮಾನ್ಯತೆ ಪಡೆದ ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಪಿಜಿ, ಇಂಜಿನಿಯರಿಂಗ್ ಅಥವಾ ವೈದ್ಯಕೀಯ ಕೋರ್ಸ್‌ಗೆ ಪ್ರವೇಶ ಪಡೆದಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Category & Family Income Ceilings",
+          kn: "ಪ್ರವರ್ಗ ಮತ್ತು ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಮಿತಿ",
+        },
+        description: {
+          en: "SC / ST / OBC Category-1: Annual family income up to ₹2,50,000. OBC Categories 2A, 2B, 3A, 3B: Up to ₹1,00,000. Minorities: Up to ₹2,00,000–₹2,50,000 per department guidelines.",
+          kn: "SC / ST / ಪ್ರವರ್ಗ-1: ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ₹2.50 ಲಕ್ಷದವರೆಗೆ. ಪ್ರವರ್ಗ 2A, 2B, 3A, 3B: ವಾರ್ಷಿಕ ₹1.00 ಲಕ್ಷದವರೆಗೆ. ಅಲ್ಪಸಂಖ್ಯಾತರು: ಇಲಾಖಾ ಮಾರ್ಗಸೂಚಿಯಂತೆ ₹2.00–₹2.50 ಲಕ್ಷ.",
+        },
+      },
+      {
+        label: {
+          en: "Distance & Merit Priority",
+          kn: "ದೂರ ಮತ್ತು ಮೆರಿಟ್ ಆದ್ಯತೆ",
+        },
+        description: {
+          en: "Student's home/native residence must be outside the college city/town (typically 5–10+ km away). Selection is merit-based on previous qualifying marks.",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಸ್ವಂತ ಊರು ಕಾಲೇಜು ಇರುವ ನಗರ/ಪಟ್ಟಣದಿಂದ ಕನಿಷ್ಠ 5–10 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರಬೇಕು. ಹಿಂದಿನ ತರಗತಿ ಅಂಕಗಳ ಆಧಾರದ ಮೇಲೆ ಆಯ್ಕೆ ನಡೆಯುತ್ತದೆ.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Student Aadhaar Card (OTP / Biometric e-KYC)",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಕಾರ್ಡ್ (ಇ-ಕೆವೈಸಿ)",
+        },
+        notes: {
+          en: "Required for SHP / SSP synchronization and authentication.",
+          kn: "SHP ಮತ್ತು SSP ಖಾತೆ ಪರಿಶೀಲನೆಗಾಗಿ ಕಡ್ಡಾಯ.",
+        },
+      },
+      {
+        name: {
+          en: "Caste Certificate (Valid RD Number)",
+          kn: "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Issued by Revenue Department confirming SC/ST/OBC/Minority category.",
+          kn: "ತಹಶೀಲ್ದಾರ್ / ನಾಡಕಚೇರಿಯಿಂದ ಪಡೆದ ಮಾನ್ಯ RD ಸಂಖ್ಯೆ.",
+        },
+      },
+      {
+        name: {
+          en: "Income Certificate (Valid RD Number)",
+          kn: "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ (RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Valid within the income cap of your specific department.",
+          kn: "ನಿಗದಿತ ಇಲಾಖಾ ಆದಾಯ ಮಿತಿಯೊಳಗಿರುವ ಪ್ರಮಾಣಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "SSLC & Previous Year / Semester Marks Cards",
+          kn: "SSLC ಮತ್ತು ಹಿಂದಿನ ವರ್ಷದ / ಸೆಮಿಸ್ಟರ್ ಅಂಕಪಟ್ಟಿಗಳು",
+        },
+        notes: {
+          en: "Used for automated merit ranking during seat allocation.",
+          kn: "ಮೆರಿಟ್ ಪಟ್ಟಿ ತಯಾರಿಸಲು SSLC ಮತ್ತು ಹಿಂದಿನ ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Current Year College Admission / Fee Receipt & USN / Reg No",
+          kn: "ಕಾಲೇಜು ಪ್ರವೇಶ ಪತ್ರ / ಶುಲ್ಕ ರಸೀದಿ ಮತ್ತು USN / ನೋಂದಣಿ ಸಂಖ್ಯೆ",
+        },
+        notes: {
+          en: "Study / Bonafide Certificate with SSP/UUCMS ID from college.",
+          kn: "ಕಾಲೇಜು ಬೋನಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Aadhaar-Seeded Bank Passbook & UDID Card (if PwD)",
+          kn: "ಆಧಾರ್ ಜೋಡಣೆ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ (ಹಾಗೂ UDID ಕಾರ್ಡ್ ಅನ್ವಯಿಸಿದಲ್ಲಿ)",
+        },
+        notes: {
+          en: "Required for DBT stipends/allowances and disability quota claims.",
+          kn: "ವಿದ್ಯಾರ್ಥಿವೇತನ/ಭತ್ಯೆ ಮತ್ತು ಅಂಗವಿಕಲ ಮೀಸಲಾತಿಗಾಗಿ.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Keep SSP Student ID & RD Numbers Ready",
+          kn: "SSP ವಿದ್ಯಾರ್ಥಿ ID ಮತ್ತು RD ಸಂಖ್ಯೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿ",
+        },
+        description: {
+          en: "Ensure your SSP post-matric profile/Aadhaar e-KYC is active and keep Caste/Income RD numbers plus college admission details handy.",
+          kn: "SSP ಮೆಟ್ರಿಕ್ ನಂತರದ ಪ್ರೊಫೈಲ್/ಇ-ಕೆವೈಸಿ ಸಕ್ರಿಯವಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಮತ್ತು ಕಾಲೇಜು ಪ್ರವೇಶ ಪತ್ರ ಸಿದ್ಧಪಡಿಸಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Apply on State Hostel Portal (SHP)",
+          kn: "ರಾಜ್ಯ ವಸತಿ ನಿಲಯ ತಂತ್ರಾಂಶದಲ್ಲಿ (SHP) ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Visit shp.karnataka.gov.in (or BCWD/SWD/Minorities hostel link), log in with Aadhaar/SSP credentials, enter academic & RD details, and select multiple hostel preferences in priority order.",
+          kn: "shp.karnataka.gov.in ಗೆ ತೆರಳಿ ಆಧಾರ್/SSP ವಿವರಗಳೊಂದಿಗೆ ಲಾಗಿನ್ ಆಗಿ, ಶೈಕ್ಷಣಿಕ ಮಾಹಿತಿ ನಮೂದಿಸಿ ಆದ್ಯತೆಯ ಮೇರೆಗೆ ಹಾಸ್ಟೆಲ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Track Merit List & Report to Allotted Hostel",
+          kn: "ಆಯ್ಕೆ ಪಟ್ಟಿ ಗಮನಿಸಿ ವಸತಿ ನಿಲಯಕ್ಕೆ ಹಾಜರಾಗಿ",
+        },
+        description: {
+          en: "Download your SHP acknowledgement, monitor the merit selection list, and report to the allotted hostel Warden with original documents before the deadline.",
+          kn: "ಅರ್ಜಿ ಸ್ವೀಕೃತಿ ಪತ್ರ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ಆಯ್ಕೆ ಪಟ್ಟಿಯಲ್ಲಿ ಹೆಸರು ಬಂದ ನಂತರ ಮೂಲ ದಾಖಲೆಗಳೊಂದಿಗೆ ಹಾಸ್ಟೆಲ್ ವಾರ್ಡನ್ ಬಳಿ ಪ್ರವೇಶ ಪಡೆಯಿರಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Select multiple nearby hostels in preference order so you are considered for a second choice if your first-choice hostel is full.",
+        kn: "ಮೊದಲ ಆದ್ಯತೆಯ ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಸೀಟು ಭರ್ತಿಯಾದರೆ ಮುಂದಿನ ಹಾಸ್ಟೆಲ್‌ಗೆ ಪರಿಗಣಿಸಲು ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಹಾಸ್ಟೆಲ್ ಆಯ್ಕೆಗಳನ್ನು ನೀಡಿ.",
+      },
+      {
+        en: "Students who are eligible but miss a Govt hostel seat due to limited capacity can apply for Vidyasiri (OBC) or departmental food & accommodation assistance on SSP.",
+        kn: "ಸೀಟು ಕೊರತೆಯಿಂದ ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್ ಸಿಗದ ಅರ್ಹ ವಿದ್ಯಾರ್ಥಿಗಳು SSP ಮೂಲಕ ವಿದ್ಯಾಸಿರಿ (OBC) ಅಥವಾ ಊಟ/ವಸತಿ ಭತ್ಯೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Taluk/District Social Welfare, BCWD, Tribal Welfare, or Minorities Office, Karnataka One, and Grama One.",
+        kn: "ತಾಲ್ಲೂಕು/ಜಿಲ್ಲಾ ಸಮಾಜ ಕಲ್ಯಾಣ, BCWD, ಪರಿಶಿಷ್ಟ ಪಂಗಡ ಅಥವಾ ಅಲ್ಪಸಂಖ್ಯಾತರ ಕಚೇರಿ, ಕರ್ನಾಟಕ ಒನ್, ಗ್ರಾಮ ಒನ್.",
+      },
+      helpline: "1902 | SWD: 080-22634300 | BCWD: 8050770004 / 8050770005 | Minorities: 080-22535907",
+    },
+    officialPortalUrl: "https://shp.karnataka.gov.in",
+    officialPortalName: {
+      en: "State Hostel Portal (SHP) Karnataka",
+      kn: "ರಾಜ್ಯ ವಸತಿ ನಿಲಯ ತಂತ್ರಾಂಶ (SHP) ಕರ್ನಾಟಕ",
+    },
+    source: {
+      name: {
+        en: "Centre for e-Governance & Karnataka Welfare Departments (SWD/BCWD/TWD/DMW)",
+        kn: "ಇ-ಆಡಳಿತ ಕೇಂದ್ರ ಮತ್ತು ಕರ್ನಾಟಕ ಕಲ್ಯಾಣ ಇಲಾಖೆಗಳು",
+      },
+      url: "https://shp.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["hostel", "post-matric hostel", "SHP", "college hostel", "PUC", "degree", "PG", "BCWD", "SWD", "free hostel"],
+      kn: ["ಹಾಸ್ಟೆಲ್", "ಮೆಟ್ರಿಕ್ ನಂತರದ ಹಾಸ್ಟೆಲ್", "ಕಾಲೇಜು ಹಾಸ್ಟೆಲ್", "SHP", "ವಸತಿ ನಿಲಯ", "ಉಚಿತ ಊಟ ವಸತಿ"],
+    },
+  },
+  {
+    id: "19",
+    slug: "vidyasiri-scholarship-karnataka",
+    title: {
+      en: "Vidyasiri Food & Accommodation Scholarship (BCWD / OBC)",
+      kn: "ವಿದ್ಯಾಸಿರಿ — ಊಟ ಮತ್ತು ವಸತಿ ಸಹಾಯಧನ ಯೋಜನೆ (ಹಿಂದುಳಿದ ವರ್ಗಗಳು)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "₹1,500/month (₹15,000/year for 10 months) DBT stipend via SSP for Karnataka OBC post-matric students without Govt hostel seats.",
+      kn: "ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್ ಸಿಗದ ಹಿಂದುಳಿದ ವರ್ಗದ (OBC) ಮೆಟ್ರಿಕ್ ನಂತರದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 10 ತಿಂಗಳು ತಿಂಗಳಿಗೆ ₹1,500 (ವಾರ್ಷಿಕ ₹15,000) ಸಹಾಯಧನ.",
+    },
+    fullDescription: {
+      en: "The Vidyasiri Food and Accommodation Scholarship Scheme (VFAS), run by the Karnataka Backward Classes Welfare Department (BCWD) and processed through SSP, supports post-matric OBC students (Categories 1, 2A, 3A, 3B) who could not secure admission in a Government/aided hostel and stay in rented accommodation or PGs while studying away from home. Beneficiaries receive ₹1,500 per month for 10 academic months (₹15,000/year).",
+      kn: "ಕರ್ನಾಟಕ ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ (BCWD) ಮಹತ್ವಾಕಾಂಕ್ಷಿ 'ವಿದ್ಯಾಸಿರಿ' ಯೋಜನೆಯು ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಪ್ರವೇಶ ಸಿಗದೆ ಬಾಡಿಗೆ ಮನೆ ಅಥವಾ ಪಿಜಿಯಲ್ಲಿ ಉಳಿದು ಉನ್ನತ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ಪ್ರವರ್ಗ-1, 2A, 3A ಮತ್ತು 3B ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವರ್ಷದ 10 ತಿಂಗಳು ತಿಂಗಳಿಗೆ ₹1,500 (ಒಟ್ಟು ₹15,000) ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆ ಮಾಡುತ್ತದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Caste & Course Requirement",
+          kn: "ಪ್ರವರ್ಗ ಮತ್ತು ಕೋರ್ಸ್ ಅರ್ಹತೆ",
+        },
+        description: {
+          en: "Permanent Karnataka resident belonging to Backward Classes (Category 1, 2A, 3A, or 3B) studying in a recognised Post-Matric course (PUC, ITI, Diploma, Degree, PG, or Professional).",
+          kn: "ಕರ್ನಾಟಕದ ನಿವಾಸಿಯಾಗಿದ್ದು ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಪ್ರವರ್ಗ-1, 2A, 3A ಅಥವಾ 3B ಗೆ ಸೇರಿರಬೇಕು ಹಾಗೂ ಮಾನ್ಯತೆ ಪಡೆದ ಮೆಟ್ರಿಕ್ ನಂತರದ ಕೋರ್ಸ್‌ನಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Hostel Non-Allotment & Distance",
+          kn: "ಹಾಸ್ಟೆಲ್ ಲಭ್ಯವಾಗದಿರುವುದು ಮತ್ತು ದೂರ ಮಿತಿ",
+        },
+        description: {
+          en: "Student must NOT be residing in any Government or departmental hostel and must be studying at a college at least 5 km away from their permanent residence.",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯು ಯಾವುದೇ ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ವಾಸಿಸುತ್ತಿರಬಾರದು ಮತ್ತು ಕಾಲೇಜು ಸ್ವಂತ ಮನೆಯಿಂದ ಕನಿಷ್ಠ 5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Income Limit & Academic Marks",
+          kn: "ಆದಾಯ ಮಿತಿ ಮತ್ತು ಕನಿಷ್ಠ ಅಂಕಗಳು",
+        },
+        description: {
+          en: "Category 1: Family annual income up to ₹2,50,000 (minimum 55% previous marks in general norms / 40%+ in renewals). Categories 2A, 3A, 3B: Family income up to ₹1,00,000 (generally 65% minimum previous exam marks for fresh applicants).",
+          kn: "ಪ್ರವರ್ಗ-1: ವಾರ್ಷಿಕ ಆದಾಯ ₹2.50 ಲಕ್ಷದವರೆಗೆ; ಪ್ರವರ್ಗ 2A, 3A, 3B: ವಾರ್ಷಿಕ ಆದಾಯ ₹1.00 ಲಕ್ಷದವರೆಗೆ (ಇಲಾಖಾ ಅಧಿಸೂಚನೆಯಂತೆ ಹಿಂದಿನ ತರಗತಿಯ ಕನಿಷ್ಠ ಅಂಕಗಳ ಅರ್ಹತೆ ಇರಬೇಕು).",
+        },
+      },
+      {
+        label: {
+          en: "Minimum Attendance",
+          kn: "ಕನಿಷ್ಠ ಹಾಜರಾತಿ",
+        },
+        description: {
+          en: "Students must maintain at least 75% monthly college attendance verified digitally to receive regular ₹1,500 monthly DBT credits.",
+          kn: "ಪ್ರತಿ ತಿಂಗಳು ₹1,500 ಭತ್ಯೆ ಪಡೆಯಲು ಕಾಲೇಜಿನಲ್ಲಿ ಕನಿಷ್ಠ ಶೇ. 75% ಹಾಜರಾತಿ ಹೊಂದಿರುವುದು ಕಡ್ಡಾಯ.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Student Aadhaar Card & Kutumba Family ID",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಕುಟುಂಬ ಐಡಿ",
+        },
+        notes: {
+          en: "Mandatory for SSP e-KYC and family linkage.",
+          kn: "SSP ಇ-ಕೆವೈಸಿ ಮತ್ತು ಕುಟುಂಬ ಪರಿಶೀಲನೆಗೆ ಕಡ್ಡಾಯ.",
+        },
+      },
+      {
+        name: {
+          en: "Valid Caste & Income Certificates (RD Numbers)",
+          kn: "ಮಾನ್ಯ ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು (RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Verifying Cat-1 (≤₹2.5L) or Cat-2A/3A/3B (≤₹1L) eligibility.",
+          kn: "ನಿಗದಿತ ಪ್ರವರ್ಗ ಮತ್ತು ಆದಾಯ ಮಿತಿ ದೃಢೀಕರಿಸುವ ನಾಡಕಚೇರಿ RD ಸಂಖ್ಯೆ.",
+        },
+      },
+      {
+        name: {
+          en: "Previous Year Marks Card & SSLC Reg No",
+          kn: "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ ಮತ್ತು SSLC ನೋಂದಣಿ ಸಂಖ್ಯೆ",
+        },
+        notes: {
+          en: "To verify minimum percentage requirement.",
+          kn: "ಕನಿಷ್ಠ ಅಂಕಗಳ ಅರ್ಹತೆಯನ್ನು ಪರಿಶೀಲಿಸಲು.",
+        },
+      },
+      {
+        name: {
+          en: "College Admission / Bonafide Proof & Fee Receipt",
+          kn: "ಕಾಲೇಜು ಪ್ರವೇಶ / ಬೋನಫೈಡ್ ಪತ್ರ ಮತ್ತು ಶುಲ್ಕ ರಸೀದಿ",
+        },
+        notes: {
+          en: "With UUCMS / College Registration number and E-Attestation ID.",
+          kn: "UUCMS/ಕಾಲೇಜು ನೋಂದಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಇ-ದೃಢೀಕರಣ (E-Attestation) ಸಹಿತ.",
+        },
+      },
+      {
+        name: {
+          en: "Self-Declaration / PG / Rental Address Proof (Distance > 5 km)",
+          kn: "ಬಾಡಿಗೆ/ಪಿಜಿ ವಸತಿ ಪುರಾವೆ ಮತ್ತು ದೂರದ ಸ್ವಯಂ ಘೋಷಣೆ",
+        },
+        notes: {
+          en: "Proof of residence away from home (or Hostel Non-Allotment status from SHP).",
+          kn: "ಮನೆಯಿಂದ ದೂರವಿದ್ದು ಖಾಸಗಿ ವಸತಿ/ಪಿಜಿಯಲ್ಲಿರುವುದರ ಪುರಾವೆ ಅಥವಾ SHP ಹಾಸ್ಟೆಲ್ ಸಿಗದಿರುವ ವಿವರ.",
+        },
+      },
+      {
+        name: {
+          en: "NPCI / Aadhaar-Seeded Bank Passbook",
+          kn: "NPCI ಜೋಡಣೆಯಾದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        },
+        notes: {
+          en: "For ₹1,500/month DBT payouts over 10 months.",
+          kn: "10 ತಿಂಗಳು ಮಾಸಿಕ ₹1,500 ನೇರ ಜಮೆಗಾಗಿ.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Log In to SSP Post-Matric Portal",
+          kn: "SSP ಮೆಟ್ರಿಕ್ ನಂತರದ ಪೋರ್ಟಲ್‌ಗೆ ಲಾಗಿನ್ ಆಗಿ",
+        },
+        description: {
+          en: "Go to ssp.postmatric.karnataka.gov.in (applications formerly on ePASS are now unified inside SSP Karnataka) and sign in with your Student ID.",
+          kn: "ssp.postmatric.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ (ಹಿಂದಿನ ePASS ಅರ್ಜಿಗಳು ಈಗ SSP ನಲ್ಲೇ ಲಭ್ಯವಿವೆ) ನಿಮ್ಮ ವಿದ್ಯಾರ್ಥಿ ID ಯಿಂದ ಲಾಗಿನ್ ಆಗಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Select BCWD Vidyasiri Option & Non-Hosteller Status",
+          kn: "BCWD ವಿದ್ಯಾಸಿರಿ ಆಯ್ಕೆ ಮತ್ತು ವಸತಿ ವಿವರ ನಮೂದಿಸಿ",
+        },
+        description: {
+          en: "In your SSP Post-Matric application, confirm you are NOT residing in a govt hostel, select Vidyasiri Food & Accommodation assistance under BCWD, and fill distance/accommodation details.",
+          kn: "SSP ಅರ್ಜಿಯಲ್ಲಿ ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿಲ್ಲ ಎಂದು ದೃಢೀಕರಿಸಿ, BCWD 'ವಿದ್ಯಾಸಿರಿ' ಸೌಲಭ್ಯ ಆಯ್ಕೆಮಾಡಿ ವಸತಿ ಮತ್ತು ದೂರದ ಮಾಹಿತಿ ಭರ್ತಿ ಮಾಡಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Complete E-Attestation & College Verification",
+          kn: "ಇ-ದೃಢೀಕರಣ ಮತ್ತು ಕಾಲೇಜು ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳಿಸಿ",
+        },
+        description: {
+          en: "Get required receipts/residence documents E-Attested by your college E-Attestation Officer and ensure your college updates monthly attendance for DBT disbursement.",
+          kn: "ಕಾಲೇಜು ಇ-ದೃಢೀಕರಣ ಅಧಿಕಾರಿಯಿಂದ ದಾಖಲೆಗಳನ್ನು ಅನುಮೋದಿಸಿ, ಮಾಸಿಕ ಹಾಜರಾತಿ ಆಧಾರದಲ್ಲಿ DBT ಹಣ ಜಮೆಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Vidyasiri is now applied inside SSP (ssp.postmatric.karnataka.gov.in) rather than the legacy ePASS URL — use your single SSP login.",
+        kn: "ವಿದ್ಯಾಸಿರಿ ಅರ್ಜಿಯನ್ನು ಹಳೆಯ ePASS ಬದಲಾಗಿ ಈಗ SSP ಪೋರ್ಟಲ್ (ssp.postmatric.karnataka.gov.in) ಒಳಗೇ ಸಲ್ಲಿಸಲಾಗುತ್ತದೆ.",
+      },
+      {
+        en: "Ensure your bank account is NPCI Aadhaar-mapped and college attendance stays above 75% every month.",
+        kn: "ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ NPCI ಮ್ಯಾಪಿಂಗ್ ಇರುವುದನ್ನು ಮತ್ತು ಕಾಲೇಜು ಹಾಜರಾತಿ ಶೇ. 75ಕ್ಕಿಂತ ಹೆಚ್ಚಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Taluk/District Backward Classes Welfare Office (BCWD), College Scholarship Cell, Grama One, or Karnataka One.",
+        kn: "ತಾಲ್ಲೂಕು/ಜಿಲ್ಲಾ ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಕಚೇರಿ (BCWD), ಕಾಲೇಜು ನೋಡಲ್ ಕೇಂದ್ರ, ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್.",
+      },
+      helpline: "8050770004 / 8050770005 (BCWD Helpline) | 1902 (SSP)",
+    },
+    officialPortalUrl: "https://ssp.postmatric.karnataka.gov.in",
+    officialPortalName: {
+      en: "SSP Karnataka (BCWD Vidyasiri)",
+      kn: "SSP ಕರ್ನಾಟಕ (BCWD ವಿದ್ಯಾಸಿರಿ)",
+    },
+    source: {
+      name: {
+        en: "Backward Classes Welfare Department (BCWD), Government of Karnataka",
+        kn: "ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ (BCWD), ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
+      },
+      url: "https://bcwd.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["vidyasiri", "OBC", "BCWD", "epass", "food and accommodation", "15000", "SSP", "hostel stipend"],
+      kn: ["ವಿದ್ಯಾಸಿರಿ", "ಹಿಂದುಳಿದ ವರ್ಗ", "BCWD", "ಇ-ಪಾಸ್", "ಊಟ ವಸತಿ ಸಹಾಯಧನ", "SSP"],
+    },
+  },
+  {
+    id: "20",
+    slug: "raitha-vidya-nidhi-scholarship",
+    title: {
+      en: "Chief Minister Raitha Vidya Nidhi Scholarship (Farmers' Children)",
+      kn: "ಮುಖ್ಯಮಂತ್ರಿ ರೈತ ವಿದ್ಯಾನಿಧಿ ವಿದ್ಯಾರ್ಥಿವೇತನ (ರೈತರ ಮಕ್ಕಳಿಗೆ)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Annual DBT scholarship (₹2,000 to ₹11,000) via SSP for children of Karnataka farmers (FRUITS ID) & agricultural labourers across all categories.",
+      kn: "ಕರ್ನಾಟಕದ ರೈತರ (FRUITS ID) ಮತ್ತು ಕೃಷಿ ಕೂಲಿಕಾರ್ಮಿಕರ ಮಕ್ಕಳ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ವಾರ್ಷಿಕ ₹2,000 ರಿಂದ ₹11,000 ವರೆಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+    },
+    fullDescription: {
+      en: "Chief Minister Raitha Vidya Nidhi is a dedicated Karnataka Government scholarship providing ₹2,000 to ₹11,000 annually via DBT to children of agricultural landholding farmers (registered with a FRUITS ID) and agricultural labourers. Available across all caste categories with no upper income bar, it encourages rural students—with higher incentives for girl students—to pursue secondary and higher education.",
+      kn: "ಮುಖ್ಯಮಂತ್ರಿ ರೈತ ವಿದ್ಯಾನಿಧಿ ಯೋಜನೆಯು FRUITS ಗುರುತಿನ ಚೀಟಿ ಹೊಂದಿರುವ ಕರ್ನಾಟಕದ ರೈತರು ಹಾಗೂ ಕೃಷಿ ಕೂಲಿಕಾರ್ಮಿಕರ ಮಕ್ಕಳ ಶಿಕ್ಷಣವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸಲು ವಾರ್ಷಿಕ ₹2,000 ರಿಂದ ₹11,000 ವರೆಗೆ ನೇರ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೀಡುತ್ತದೆ. ಜಾತಿ ಅಥವಾ ಆದಾಯದ ಮಿತಿಯಿಲ್ಲದೆ ಎಲ್ಲಾ ವರ್ಗದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ (ಹೆಣ್ಣುಮಕ್ಕಳಿಗೆ ಹೆಚ್ಚುವರಿ ದರ) ಇದು ಲಭ್ಯವಿದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Farmer Parent (FRUITS ID) / Agri-Labourer",
+          kn: "ಪೋಷಕರ ಕೃಷಿ ಭೂಮಿ (FRUITS ID) ಅರ್ಹತೆ",
+        },
+        description: {
+          en: "Student must be a permanent resident of Karnataka whose parent/guardian holds agricultural land in Karnataka registered in the FRUITS portal (Farmer Registration and Unified Beneficiary Information System), or belongs to an eligible agricultural labourer family per notified guidelines.",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ತಂದೆ ಅಥವಾ ತಾಯಿ ಕರ್ನಾಟಕದಲ್ಲಿ ಕೃಷಿ ಭೂಮಿ ಹೊಂದಿದ್ದು FRUITS ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿತ FRUITS ID ಹೊಂದಿರಬೇಕು (ಹಾಗೂ ಅಧಿಸೂಚಿತ ಕೃಷಿ ಕೂಲಿಕಾರ್ಮಿಕ ಕುಟುಂಬಗಳಿಗೂ ಅನ್ವಯ).",
+        },
+      },
+      {
+        label: {
+          en: "Courses & Annual Scholarship Rates",
+          kn: "ಕೋರ್ಸ್‌ಗಳು ಮತ್ತು ವಾರ್ಷಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮೊತ್ತ",
+        },
+        description: {
+          en: "Class 8–10 (Girls only): ₹2,000 | PUC / ITI / Diploma: ₹2,500 (Boys), ₹3,000 (Girls) | Degree (BA/BSc/BCom/BCA/BBA): ₹5,000 (Boys), ₹5,500 (Girls) | LLB / Paramedical / Nursing / Pharmacy: ₹7,500 (Boys), ₹8,000 (Girls) | MBBS, BE/BTech, Agri/Vet & PG: ₹10,000 (Boys), ₹11,000 (Girls).",
+          kn: "8–10ನೇ ತರಗತಿ (ಬಾಲಕಿಯರು): ₹2,000 | ಪಿಯುಸಿ/ಐಟಿಐ/ಡಿಪ್ಲೊಮಾ: ₹2,500 (ಬಾಲಕರು), ₹3,000 (ಬಾಲಕಿಯರು) | ಪದವಿ: ₹5,000 / ₹5,500 | ಎಲ್‌ಎಲ್‌ಬಿ/ನರ್ಸಿಂಗ್/ಫಾರ್ಮಸಿ: ₹7,500 / ₹8,000 | MBBS, ಇಂಜಿನಿಯರಿಂಗ್, ಕೃಷಿ ಮತ್ತು ಪಿಜಿ: ₹10,000 (ಬಾಲಕರು), ₹11,000 (ಬಾಲಕಿಯರು).",
+        },
+      },
+      {
+        label: {
+          en: "No Caste / Income Bar (Clubbing Allowed)",
+          kn: "ಜಾತಿ/ಆದಾಯ ಮಿತಿಯಿಲ್ಲ (ಇತರೆ ಸ್ಕಾಲರ್‌ಶಿಪ್‌ಗಳೊಂದಿಗೆ ಲಭ್ಯ)",
+        },
+        description: {
+          en: "Applicable to all categories (General, OBC, SC, ST, Minority) with no income limit. Eligible even if receiving another state/central scholarship, for up to 2 years per course level.",
+          kn: "ಎಲ್ಲಾ ಜಾತಿ/ವರ್ಗದವರಿಗೆ ಆದಾಯ ಮಿತಿಯಿಲ್ಲದೆ ಲಭ್ಯವಿದೆ. ಬೇರೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪಡೆಯುತ್ತಿದ್ದರೂ ಸಹ ರೈತ ವಿದ್ಯಾನಿಧಿಗೆ ಅರ್ಹರಿರುತ್ತಾರೆ.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Parent's FRUITS ID (FID Number)",
+          kn: "ಪೋಷಕರ FRUITS ಗುರುತಿನ ಸಂಖ್ಯೆ (FID)",
+        },
+        notes: {
+          en: "Farmer Registration ID obtained from Raitha Samparka Kendra / FRUITS portal.",
+          kn: "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ ಅಥವಾ FRUITS ಪೋರ್ಟಲ್‌ನಿಂದ ಪಡೆದ ರೈತ ಗುರುತಿನ ಸಂಖ್ಯೆ.",
+        },
+      },
+      {
+        name: {
+          en: "Student & Parent Aadhaar Cards",
+          kn: "ವಿದ್ಯಾರ್ಥಿ ಮತ್ತು ಪೋಷಕರ ಆಧಾರ್ ಕಾರ್ಡ್",
+        },
+        notes: {
+          en: "Student Aadhaar must match FRUITS / Kutumba family mapping and bank account.",
+          kn: "FRUITS / ಕುಟುಂಬ ಡೇಟಾಬೇಸ್ ಹಾಗೂ ಬ್ಯಾಂಕ್ ಖಾತೆಯೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆಯಾಗಬೇಕು.",
+        },
+      },
+      {
+        name: {
+          en: "SSLC Reg No / SATS ID / College UUCMS Registration No",
+          kn: "SSLC ಸಂಖ್ಯೆ / SATS ID / ಕಾಲೇಜು UUCMS ನೋಂದಣಿ ಸಂಖ್ಯೆ",
+        },
+        notes: {
+          en: "Current academic year admission/enrolment verification.",
+          kn: "ಪ್ರಸ್ತುತ ಶೈಕ್ಷಣಿಕ ವರ್ಷದ ದಾಖಲಾತಿ ದೃಢೀಕರಣಕ್ಕಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Previous Year Marks Card & Bonafide Proof",
+          kn: "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ ಮತ್ತು ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ",
+        },
+        notes: {
+          en: "Must have passed previous qualifying exam (distance/correspondence courses ineligible).",
+          kn: "ದೂರಶಿಕ್ಷಣ/ಅಂಚೆ ತೆರಪಿನ ಕೋರ್ಸ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ; ನಿಯಮಿತ ಕೋರ್ಸ್ ಕಡ್ಡಾಯ.",
+        },
+      },
+      {
+        name: {
+          en: "NPCI / Aadhaar-Seeded Student Bank Passbook",
+          kn: "NPCI / ಆಧಾರ್ ಜೋಡಣೆಯಾದ ವಿದ್ಯಾರ್ಥಿ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        },
+        notes: {
+          en: "Required for automatic DBT credit under Raitha Vidya Nidhi.",
+          kn: "DBT ಮೂಲಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪಡೆಯಲು ಸಕ್ರಿಯ NPCI ಖಾತೆ.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Ensure Parent Has FRUITS ID & Student Is Linked",
+          kn: "ಪೋಷಕರ FRUITS ID ಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಜೋಡಣೆ ಖಚಿತಪಡಿಸಿ",
+        },
+        description: {
+          en: "Verify at your nearest Raitha Samparka Kendra (RSK) or fruits.karnataka.gov.in that your parent's RTC/land record is linked with a FRUITS ID (FID) and family member Aadhaar.",
+          kn: "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (RSK) ಅಥವಾ fruits.karnataka.gov.in ನಲ್ಲಿ ಪೋಷಕರ ಪಹಣಿಗೆ FRUITS ID (FID) ರಚನೆಯಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Apply on SSP Portal Under Department of Agriculture",
+          kn: "SSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕೃಷಿ ಇಲಾಖೆ ವಿಭಾಗದಡಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Log in to ssp.postmatric.karnataka.gov.in (or ssp.karnataka.gov.in for Class 8–10 girls), select Raitha Vidya Nidhi, and enter your parent's FRUITS ID.",
+          kn: "ssp.postmatric.karnataka.gov.in (ಅಥವಾ 8–10ನೇ ತರಗತಿ ಬಾಲಕಿಯರಿಗೆ ssp.karnataka.gov.in) ನಲ್ಲಿ ಲಾಗಿನ್ ಆಗಿ ಪೋಷಕರ FRUITS ID ನಮೂದಿಸಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Verify Academic Data & Submit for Auto-DBT",
+          kn: "ಶೈಕ್ಷಣಿಕ ವಿವರ ದೃಢೀಕರಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Confirm SATS/UUCMS college verification and submit. Subsequent year renewals are often auto-processed once college enrolment is updated on SSP.",
+          kn: "SATS/UUCMS ಮೂಲಕ ವ್ಯಾಸಂಗ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಸಲ್ಲಿಸಿ; ನಂತರದ ವರ್ಷಗಳಲ್ಲಿ ಕಾಲೇಜು ದೃಢೀಕರಣದೊಂದಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನವೀಕರಣಗೊಳ್ಳುತ್ತದೆ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Raitha Vidya Nidhi applies only to full-time regular students; distance education, part-time, and supplementary repeaters are not eligible.",
+        kn: "ನಿಯಮಿತ (Regular) ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತದೆ; ದೂರಶಿಕ್ಷಣ ಅಥವಾ ಅನುತ್ತೀರ್ಣರಾದವರಿಗೆ ಲಭ್ಯವಿಲ್ಲ.",
+      },
+      {
+        en: "Even General category farmer families qualify — no caste or income certificate is required solely for Raitha Vidya Nidhi if FRUITS ID is verified.",
+        kn: "ಸಾಮಾನ್ಯ ವರ್ಗದ ರೈತರ ಮಕ್ಕಳೂ ಅರ್ಹರು; FRUITS ID ಇದ್ದರೆ ಜಾತಿ/ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಕಡ್ಡಾಯವಲ್ಲ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Raitha Samparka Kendra (for FRUITS ID linking), Grama One, Karnataka One, and Bapuji Seva Kendra.",
+        kn: "ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರ (FRUITS ID ಜೋಡಣೆಗಾಗಿ), ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್ ಮತ್ತು ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರ.",
+      },
+      helpline: "1902 (SSP Helpline) | 1800-425-3553 (Krishi / Raitha Helpline)",
+    },
+    officialPortalUrl: "https://ssp.postmatric.karnataka.gov.in",
+    officialPortalName: {
+      en: "SSP Karnataka — Raitha Vidya Nidhi",
+      kn: "SSP ಕರ್ನಾಟಕ — ರೈತ ವಿದ್ಯಾನಿಧಿ",
+    },
+    source: {
+      name: {
+        en: "Department of Agriculture, Government of Karnataka",
+        kn: "ಕೃಷಿ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
+      },
+      url: "https://raitamitra.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["raitha vidya nidhi", "farmer scholarship", "FRUITS ID", "agriculture", "SSP", "girls incentive"],
+      kn: ["ರೈತ ವಿದ್ಯಾನಿಧಿ", "ರೈತರ ಮಕ್ಕಳು", "FRUITS ID", "ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಕೃಷಿ ಇಲಾಖೆ"],
+    },
+  },
+  {
+    id: "21",
+    slug: "prize-money-scholarship-karnataka",
+    title: {
+      en: "Karnataka Prize Money Scholarship (Merit Incentive — SC/ST Toppers)",
+      kn: "ಕರ್ನಾಟಕ ಪ್ರೋತ್ಸಾಹಧನ / ಪ್ರೈಜ್ ಮನಿ ವಿದ್ಯಾರ್ಥಿವೇತನ (SC/ST ಪ್ರಥಮ ಶ್ರೇಣಿ)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "One-time merit cash award (₹7,000–₹35,000) for Karnataka SC/ST students passing SSLC, PUC, Diploma, Degree or PG in First Class on first attempt.",
+      kn: "SSLC, PUC, ಡಿಪ್ಲೊಮಾ, ಪದವಿ ಅಥವಾ ಸ್ನಾತಕೋತ್ತರ ಪರೀಕ್ಷೆಯನ್ನು ಮೊದಲ ಪ್ರಯತ್ನದಲ್ಲಿ ಪ್ರಥಮ ದರ್ಜೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣರಾದ SC/ST ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಒಂದು ಬಾರಿಯ ಪ್ರೋತ್ಸಾಹಧನ.",
+    },
+    fullDescription: {
+      en: "Implemented by the Karnataka Social Welfare Department (SC) and Tribal Welfare Department (ST), the Prize Money Scholarship (Protsahadhana) awards a one-time merit cash incentive directly to SC/ST students who clear SSLC, II PUC, Polytechnic Diploma, Undergraduate Degree, Post-Graduate, or Professional (Engineering/Medical/Agri) examinations in the first attempt with First Class marks (60%+).",
+      kn: "ಕರ್ನಾಟಕ ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆ (SC) ಮತ್ತು ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆಯು (ST) SSLC, ದ್ವಿತೀಯ ಪಿಯುಸಿ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಪಿಜಿ ಹಾಗೂ ಇಂಜಿನಿಯರಿಂಗ್/ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷೆಗಳನ್ನು ಮೊದಲ ಪ್ರಯತ್ನದಲ್ಲೇ ಪ್ರಥಮ ದರ್ಜೆಯಲ್ಲಿ (60%+) ಉತ್ತೀರ್ಣರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪ್ರೋತ್ಸಾಹಧನ (Prize Money) ನೀಡುತ್ತದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Category & Karnataka Domicile",
+          kn: "ಪ್ರವರ್ಗ ಮತ್ತು ನಿವಾಸ",
+        },
+        description: {
+          en: "Must belong to Scheduled Caste (SC) or Scheduled Tribe (ST) and be a permanent resident who studied the qualifying course in a recognised institution in Karnataka.",
+          kn: "ಪರಿಶಿಷ್ಟ ಜಾತಿ (SC) ಅಥವಾ ಪರಿಶಿಷ್ಟ ಪಂಗಡಕ್ಕೆ (ST) ಸೇರಿರಬೇಕು ಮತ್ತು ಕರ್ನಾಟಕದ ಮಾನ್ಯತೆ ಪಡೆದ ಸಂಸ್ಥೆಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "First Class on First Attempt",
+          kn: "ಮೊದಲ ಪ್ರಯತ್ನದಲ್ಲಿ ಪ್ರಥಮ ದರ್ಜೆ",
+        },
+        description: {
+          en: "Must have passed SSLC (where applicable per board/dept cycle), II PUC, 3-year Diploma, Degree, PG, or Professional exams in First Class (generally ≥60% aggregate) on the very first attempt.",
+          kn: "ಅರ್ಹತಾ ಪರೀಕ್ಷೆಯನ್ನು (II PUC, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಪಿಜಿ ಇತ್ಯಾದಿ) ಮೊದಲ ಪ್ರಯತ್ನದಲ್ಲೇ ಕನಿಷ್ಠ ಶೇ. 60% ಅಥವಾ ಪ್ರಥಮ ದರ್ಜೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣರಾಗಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Incentive Slabs (Illustrative Official Tiers)",
+          kn: "ಪ್ರೋತ್ಸಾಹಧನದ ಮೊತ್ತದ ಹಂತಗಳು",
+        },
+        description: {
+          en: "II PUC / Diploma: ₹20,000 | Undergraduate Degree (BA/BSc/BCom/etc.): ₹25,000 | Post-Graduation (MA/MSc/MCom): ₹30,000 | Professional Courses (BE/BTech/MBBS/BDS/Agri): ₹35,000 (SSLC toppers covered per annual notification).",
+          kn: "II PUC / ಡಿಪ್ಲೊಮಾ: ₹20,000 | ಪದವಿ: ₹25,000 | ಸ್ನಾತಕೋತ್ತರ (PG): ₹30,000 | ವೃತ್ತಿಪರ ಕೋರ್ಸ್‌ಗಳು (BE/MBBS/Agri): ₹35,000 (SSLC ಅಧಿಸೂಚನೆಯಂತೆ ಪ್ರತ್ಯೇಕ ಮೊತ್ತ).",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Qualifying Marks Card (All Semesters / Consolidated)",
+          kn: "ಅರ್ಹತಾ ಪರೀಕ್ಷೆಯ ಅಂಕಪಟ್ಟಿ (ಎಲ್ಲಾ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+        },
+        notes: {
+          en: "Must clearly establish passing in First Class in a single first attempt.",
+          kn: "ಮೊದಲ ಪ್ರಯತ್ನದಲ್ಲಿ ಪ್ರಥಮ ದರ್ಜೆ ಉತ್ತೀರ್ಣವಾಗಿರುವುದನ್ನು ದೃಢೀಕರಿಸುವ ಅಂಕಪಟ್ಟಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Student Aadhaar Card",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಕಾರ್ಡ್",
+        },
+        notes: {
+          en: "For e-KYC and Aadhaar-linked DBT verification.",
+          kn: "ಇ-ಕೆವೈಸಿ ಮತ್ತು ನೇರ ಬ್ಯಾಂಕ್ ಜಮೆ ಪರಿಶೀಲನೆಗಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Caste Certificate (Valid RD Number)",
+          kn: "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (ಮಾನ್ಯ RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Valid SC or ST certificate issued by Revenue Department.",
+          kn: "ಕಂದಾಯ ಇಲಾಖೆಯಿಂದ ಪಡೆದ SC ಅಥವಾ ST ಪ್ರಮಾಣಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "Study / Bonafide Certificate & Passport Photo",
+          kn: "ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಪಾಸ್‌ಪೋರ್ಟ್ ಭಾವಚಿತ್ರ",
+        },
+        notes: {
+          en: "Attested by the institution Head/Principal where the exam was passed.",
+          kn: "ಪರೀಕ್ಷೆ ಬರೆದ ಕಾಲೇಜಿನ ಪ್ರಾಂಶುಪಾಲರಿಂದ ದೃಢೀಕರಿಸಿದ ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "NPCI / Aadhaar-Seeded Bank Passbook",
+          kn: "NPCI / ಆಧಾರ್ ಜೋಡಣೆಯಾದ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        },
+        notes: {
+          en: "Front page showing IFSC and student account number.",
+          kn: "IFSC ಕೋಡ್ ಮತ್ತು ಖಾತೆ ಸಂಖ್ಯೆ ಇರುವ ಪಾಸ್‌ಬುಕ್ ಮುಖಪುಟ.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Visit Social Welfare / Tribal Welfare Prize Money Portal",
+          kn: "ಸಮಾಜ ಕಲ್ಯಾಣ / ಪರಿಶಿಷ್ಟ ಪಂಗಡ ಪ್ರೋತ್ಸಾಹಧನ ಪೋರ್ಟಲ್‌ಗೆ ಭೇಟಿ ನೀಡಿ",
+        },
+        description: {
+          en: "Open swdservices.karnataka.gov.in (for SC) or twd.karnataka.gov.in (for ST) after final qualifying results are declared.",
+          kn: "ಫಲಿತಾಂಶ ಪ್ರಕಟವಾದ ನಂತರ swdservices.karnataka.gov.in (SC) ಅಥವಾ twd.karnataka.gov.in (ST) ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Enter Aadhaar, Caste RD & College / Exam Registration Details",
+          kn: "ಆಧಾರ್, ಜಾತಿ RD ಮತ್ತು ಪರೀಕ್ಷಾ ನೋಂದಣಿ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ",
+        },
+        description: {
+          en: "Complete Aadhaar authentication, enter your SSLC/PUC/University Roll Number, passing month/year, percentage, and bank IFSC details.",
+          kn: "ಆಧಾರ್ ದೃಢೀಕರಣ ಮಾಡಿ ಪರೀಕ್ಷಾ ನೋಂದಣಿ ಸಂಖ್ಯೆ, ಉತ್ತೀರ್ಣರಾದ ವರ್ಷ, ಶೇಕಡಾವಾರು ಅಂಕಗಳು ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ ನಮೂದಿಸಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Upload Documents & Submit to Taluk/District SWD Office",
+          kn: "ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ತಾಲ್ಲೂಕು ಕಲ್ಯಾಣ ಕಚೇರಿಗೆ ಪ್ರಿಂಟ್ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Upload clear PDFs/scans of marks cards and caste certificate, submit online, and submit the signed acknowledgement printout with self-attested copies to your Taluk Social Welfare / Tribal Welfare Officer for verification.",
+          kn: "ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಸಲ್ಲಿಸಿ; ಸ್ವೀಕೃತಿ ಪತ್ರದ ಪ್ರಿಂಟ್‌ಔಟ್ ಅನ್ನು ತಾಲ್ಲೂಕು ಸಮಾಜ/ಬುಡಕಟ್ಟು ಕಲ್ಯಾಣ ಅಧಿಕಾರಿ ಕಚೇರಿಗೆ ನೀಡಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "No family income limit applies for Karnataka SC/ST Prize Money Scholarship — eligibility is purely based on first-attempt First Class merit.",
+        kn: "ಪ್ರೋತ್ಸಾಹಧನಕ್ಕೆ ಕುಟುಂಬದ ಆದಾಯ ಮಿತಿ ಅನ್ವಯಿಸುವುದಿಲ್ಲ — ಮೊದಲ ಪ್ರಯತ್ನದ ಪ್ರಥಮ ದರ್ಜೆ ಅಂಕಗಳು ಮಾತ್ರ ಮಾನದಂಡ.",
+      },
+      {
+        en: "Check the strict annual deadline on SWD/TWD portal; late applications after window closure are generally not accepted.",
+        kn: "ಇಲಾಖೆಯು ನಿಗದಿಪಡಿಸುವ ಕೊನೆಯ ದಿನಾಂಕದೊಳಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಕಡ್ಡಾಯ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Taluk Assistant Director Social Welfare / Tribal Welfare Office, Karnataka One, Grama One.",
+        kn: "ತಾಲ್ಲೂಕು ಸಮಾಜ ಕಲ್ಯಾಣ / ಪರಿಶಿಷ್ಟ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಕಚೇರಿ, ಕರ್ನಾಟಕ ಒನ್, ಗ್ರಾಮ ಒನ್.",
+      },
+      helpline: "SWD: 9482300400 / 080-22634300 | Tribal Welfare: 080-22261702",
+    },
+    officialPortalUrl: "https://swdservices.karnataka.gov.in",
+    officialPortalName: {
+      en: "Karnataka Social Welfare Portal (Prize Money)",
+      kn: "ಕರ್ನಾಟಕ ಸಮಾಜ ಕಲ್ಯಾಣ ಪೋರ್ಟಲ್ (ಪ್ರೋತ್ಸಾಹಧನ)",
+    },
+    source: {
+      name: {
+        en: "Social Welfare Department & Tribal Welfare Department, Karnataka",
+        kn: "ಸಮಾಜ ಕಲ್ಯಾಣ ಮತ್ತು ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆ, ಕರ್ನಾಟಕ",
+      },
+      url: "https://swd.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["prize money", "protsahadhana", "merit scholarship", "SC", "ST", "first class", "PUC", "degree", "PG"],
+      kn: ["ಪ್ರೋತ್ಸಾಹಧನ", "ಪ್ರೈಜ್ ಮನಿ", "ಪ್ರಥಮ ದರ್ಜೆ", "SC", "ST", "ಪಿಯುಸಿ", "ಪದವಿ"],
+    },
+  },
+  {
+    id: "22",
+    slug: "klwb-student-scholarship-karnataka",
+    title: {
+      en: "Karnataka Labour Welfare Board Educational Assistance (KLWB Scholarship)",
+      kn: "ಕರ್ನಾಟಕ ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಮಂಡಳಿ ಶೈಕ್ಷಣಿಕ ಸಹಾಯಧನ (ಕಾರ್ಮಿಕರ ಮಕ್ಕಳಿಗೆ)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Annual scholarship via KLWB (klwbapps.karnataka.gov.in) for children of organized-sector workers from Class 8 through Degree, Engineering, Medical & PG.",
+      kn: "ಸಂಘಟಿತ ವಲಯದ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳಿಗೆ (8ನೇ ತರಗತಿಯಿಂದ ಪದವಿ, ಇಂಜಿನಿಯರಿಂಗ್, ವೈದ್ಯಕೀಯ ಮತ್ತು ಪಿಜಿವರೆಗೆ) KLWB ವತಿಯಿಂದ ವಾರ್ಷಿಕ ವಿದ್ಯಾರ್ಥಿವೇತನ.",
+    },
+    fullDescription: {
+      en: "The Karnataka Labour Welfare Board (KLWB) provides annual educational scholarships for children of workers employed in registered factories, shops, commercial establishments, plantations, and motor transport undertakings that remit Labour Welfare Fund (LWF) contributions. Coverage spans High School (Classes 8–10), PUC, ITI, Diploma, Degree, Engineering, Medical, and Post-Graduate studies.",
+      kn: "ಕರ್ನಾಟಕ ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಮಂಡಳಿಯು (KLWB) ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ನಿಧಿಗೆ (LWF) ವಂತಿಗೆ ಪಾವತಿಸುವ ನೋಂದಾಯಿತ ಕಾರ್ಖಾನೆಗಳು, ಅಂಗಡಿ/ವಾಣಿಜ್ಯ ಸಂಸ್ಥೆಗಳು, ತೋಟಗಳು ಮತ್ತು ಸಾರಿಗೆ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುವ ಕಾರ್ಮಿಕರ ಮಕ್ಕಳಿಗೆ 8ನೇ ತರಗತಿಯಿಂದ ಪಿಜಿವರೆಗೆ ವಾರ್ಷಿಕ ಶೈಕ್ಷಣಿಕ ಸಹಾಯಧನ ನೀಡುತ್ತದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Parent's LWF-Contributing Employment",
+          kn: "ಪೋಷಕರ ಉದ್ಯೋಗ ಮತ್ತು LWF ವಂತಿಗೆ ಅರ್ಹತೆ",
+        },
+        description: {
+          en: "Parent/guardian must work in a Karnataka establishment registered under the Karnataka Labour Welfare Fund Act with annual LWF contribution duly paid by the employer.",
+          kn: "ತಂದೆ/ತಾಯಿ ಕರ್ನಾಟಕ ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ನಿಧಿ ಕಾಯ್ದೆಯಡಿ ನೋಂದಾಯಿತ ಸಂಸ್ಥೆಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದು, ಉದ್ಯೋಗದಾತರು ವಂತಿಗೆ (LWF) ಪಾವತಿಸಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Monthly Wage Limit & Family Cap",
+          kn: "ಮಾಸಿಕ ವೇತನ ಮಿತಿ ಮತ್ತು ಕುಟುಂಬದ ಮಿತಿ",
+        },
+        description: {
+          en: "Applicable to workers drawing monthly wages within the prescribed KLWB cap (generally up to ₹35,000/month per board notification). Maximum 2 children per worker family may receive assistance.",
+          kn: "ಮಂಡಳಿಯ ಅಧಿಸೂಚಿತ ಮಾಸಿಕ ವೇತನ ಮಿತಿಯೊಳಗಿರುವ (ಸಾಮಾನ್ಯವಾಗಿ ₹35,000 ವರೆಗೆ) ಕಾರ್ಮಿಕರಿಗೆ ಹಾಗೂ ಕುಟುಂಬದ ಗರಿಷ್ಠ 2 ಮಕ್ಕಳಿಗೆ ಮಾತ್ರ ಲಭ್ಯ.",
+        },
+      },
+      {
+        label: {
+          en: "Minimum Academic Marks",
+          kn: "ಕನಿಷ್ಠ ಶೈಕ್ಷಣಿಕ ಅಂಕಗಳು",
+        },
+        description: {
+          en: "Student must have passed the previous class with at least 50% marks (General/OBC) or 45% marks (SC/ST) in a recognised institution in Classes 8–10, PUC, ITI, Diploma, UG, PG, or Professional courses.",
+          kn: "ಹಿಂದಿನ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಸಾಮಾನ್ಯ/OBC ವಿದ್ಯಾರ್ಥಿಗಳು ಕನಿಷ್ಠ ಶೇ. 50% ಹಾಗೂ SC/ST ವಿದ್ಯಾರ್ಥಿಗಳು ಕನಿಷ್ಠ ಶೇ. 45% ಅಂಕಗಳೊಂದಿಗೆ ಉತ್ತೀರ್ಣರಾಗಿರಬೇಕು.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Employer Employment Certificate & LWF Payment Receipt",
+          kn: "ಉದ್ಯೋಗದಾತರ ಸೇವಾ ದೃಢೀಕರಣ ಪತ್ರ ಮತ್ತು LWF ಪಾವತಿ ರಸೀದಿ",
+        },
+        notes: {
+          en: "Certifying monthly salary, worker ID/PF/ESI details, and LWF contribution remitted.",
+          kn: "ಕಾರ್ಮಿಕರ ಮಾಸಿಕ ವೇತನ ಮತ್ತು LWF ವಂತಿಗೆ ಪಾವತಿಯನ್ನು ದೃಢೀಕರಿಸುವ ಸಂಸ್ಥೆಯ ಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "Student & Worker Parent Aadhaar Cards",
+          kn: "ವಿದ್ಯಾರ್ಥಿ ಮತ್ತು ಕಾರ್ಮಿಕ ಪೋಷಕರ ಆಧಾರ್ ಕಾರ್ಡ್",
+        },
+        notes: {
+          en: "For identity and OTP authentication on KLWB portal.",
+          kn: "ಗುರುತು ಮತ್ತು KLWB ಪೋರ್ಟಲ್ ಲಾಗಿನ್‌ಗಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Previous Academic Marks Card",
+          kn: "ಹಿಂದಿನ ವರ್ಷದ ಅಂಕಪಟ್ಟಿ",
+        },
+        notes: {
+          en: "Proving ≥50% (General) or ≥45% (SC/ST) score.",
+          kn: "ಕನಿಷ್ಠ ಶೇ. 50% (ಸಾಮಾನ್ಯ) / ಶೇ. 45% (SC/ST) ಅಂಕಗಳ ಪುರಾವೆ.",
+        },
+      },
+      {
+        name: {
+          en: "School/College Fee Receipt & Bonafide Study Certificate",
+          kn: "ಶಾಲಾ/ಕಾಲೇಜು ಶುಲ್ಕ ರಸೀದಿ ಮತ್ತು ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ",
+        },
+        notes: {
+          en: "Signed/sealed by Principal or Head of Institution for current academic year.",
+          kn: "ಪ್ರಸ್ತುತ ಸಾಲಿನ ಪ್ರವೇಶ ಮತ್ತು ಶುಲ್ಕ ಪಾವತಿಯನ್ನು ದೃಢೀಕರಿಸುವ ಪ್ರಾಂಶುಪಾಲರ ಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "Income Certificate & Caste Certificate (if SC/ST)",
+          kn: "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (SC/ST ಆದಲ್ಲಿ)",
+        },
+        notes: {
+          en: "Caste certificate mandatory if claiming 45% minimum mark relaxation.",
+          kn: "ಶೇ. 45% ಅಂಕ ರಿಯಾಯಿತಿ ಪಡೆಯಲು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಕಡ್ಡಾಯ.",
+        },
+      },
+      {
+        name: {
+          en: "Student Bank Passbook (Aadhaar-Seeded)",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಜೋಡಣೆ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್",
+        },
+        notes: {
+          en: "With clear account number and IFSC code for DBT credit.",
+          kn: "DBT ಹಣ ಜಮೆಯಾಗಲು IFSC ಮತ್ತು ಖಾತೆ ಸಂಖ್ಯೆ ಇರುವ ಪಾಸ್‌ಬುಕ್.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Obtain Employer Attestation & LWF Details",
+          kn: "ಉದ್ಯೋಗದಾತರಿಂದ ವೇತನ ಮತ್ತು LWF ವಂತಿಗೆ ವಿವರ ಪಡೆಯಿರಿ",
+        },
+        description: {
+          en: "Collect the Worker Certificate / LWF registration number and salary slip from the parent's HR/employer before opening the portal.",
+          kn: "ಪೋಷಕರ ಕಚೇರಿ/HR ವಿಭಾಗದಿಂದ ಸಂಸ್ಥೆಯ LWF ನೋಂದಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ವೇತನ ದೃಢೀಕರಣ ಪತ್ರ ಪಡೆಯಿರಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Register & Apply on KLWB Portal",
+          kn: "KLWB ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Visit klwbapps.karnataka.gov.in, register using student mobile number/email, enter student & parent employment details, and upload attested certificates.",
+          kn: "klwbapps.karnataka.gov.in ಗೆ ತೆರಳಿ ನೋಂದಾಯಿಸಿ, ವಿದ್ಯಾರ್ಥಿ ಮತ್ತು ಪೋಷಕರ ಉದ್ಯೋಗ ವಿವರ ನಮೂದಿಸಿ ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Track Verification & DBT Release",
+          kn: "ಪರಿಶೀಲನೆ ಮತ್ತು DBT ಪಾವತಿ ಸ್ಥಿತಿ ಗಮನಿಸಿ",
+        },
+        description: {
+          en: "Download the submitted PDF acknowledgement and track Labour Welfare Officer approval on the KLWB portal until scholarship is credited.",
+          kn: "ಅರ್ಜಿ ಸ್ವೀಕೃತಿ ಪತ್ರ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಅಧಿಕಾರಿಯ ಅನುಮೋದನೆ ಹಾಗೂ ಬ್ಯಾಂಕ್ ಜಮೆ ಸ್ಥಿತಿ ಗಮನಿಸಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Also check Building & Other Construction Workers Welfare Board (KBOCWWB) educational assistance on Seva Sindhu if the parent is a registered construction worker instead of an organized-sector LWF employee.",
+        kn: "ಪೋಷಕರು ಕಟ್ಟಡ ಕಾರ್ಮಿಕರಾಗಿದ್ದರೆ ಸೇವಾ ಸಿಂಧು ಮೂಲಕ KBOCWWB ಶೈಕ್ಷಣಿಕ ಸಹಾಯಧನ ಯೋಜನೆಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.",
+      },
+      {
+        en: "Only one parent needs to be employed in an LWF-covered company; employer must have deposited the annual LWF contribution.",
+        kn: "ತಂದೆ ಅಥವಾ ತಾಯಿಯ ಪೈಕಿ ಒಬ್ಬರು LWF ವಂತಿಗೆ ಪಾವತಿಸುವ ಸಂಸ್ಥೆಯಲ್ಲಿ ಉದ್ಯೋಗಿಯಾಗಿದ್ದರೆ ಸಾಕು.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Karnataka Labour Welfare Board Office (Yeshwanthpur, Bengaluru), District Labour Officer / Labour Inspector Office, Karnataka One, Grama One.",
+        kn: "ಕರ್ನಾಟಕ ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಮಂಡಳಿ ಕಚೇರಿ, ಜಿಲ್ಲಾ ಕಾರ್ಮಿಕ ಅಧಿಕಾರಿ ಕಚೇರಿ, ಕರ್ನಾಟಕ ಒನ್, ಗ್ರಾಮ ಒನ್.",
+      },
+      helpline: "080-23570266 (KLWB Office) | 155214 (Karnataka Labour Helpline)",
+    },
+    officialPortalUrl: "https://klwbapps.karnataka.gov.in",
+    officialPortalName: {
+      en: "Karnataka Labour Welfare Board Portal",
+      kn: "ಕರ್ನಾಟಕ ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಮಂಡಳಿ ಪೋರ್ಟಲ್",
+    },
+    source: {
+      name: {
+        en: "Karnataka Labour Welfare Board (Department of Labour)",
+        kn: "ಕರ್ನಾಟಕ ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಮಂಡಳಿ (ಕಾರ್ಮಿಕ ಇಲಾಖೆ)",
+      },
+      url: "https://klwb.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["labour welfare", "KLWB", "workers children scholarship", "factory worker", "LWF", "education aid"],
+      kn: ["ಕಾರ್ಮಿಕ ಕಲ್ಯಾಣ ಮಂಡಳಿ", "KLWB", "ಕಾರ್ಮಿಕರ ಮಕ್ಕಳು", "ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಶೈಕ್ಷಣಿಕ ನೆರವು"],
+    },
+  },
+  {
+    id: "23",
+    slug: "rte-25-admission-karnataka",
+    title: {
+      en: "Karnataka RTE 25% Free School Admission (LKG & Class 1)",
+      kn: "ಕರ್ನಾಟಕ RTE ಶೇ. 25% ಉಚಿತ ಶಾಲಾ ಪ್ರವೇಶ (LKG ಮತ್ತು 1ನೇ ತರಗತಿ)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Apply online via Department of School Education for 25% reserved free seats in neighbourhood private/aided schools under the Right to Education Act.",
+      kn: "ಶಿಕ್ಷಣ ಹಕ್ಕು ಕಾಯ್ದೆಯಡಿ (RTE) ಸಮೀಪದ ಖಾಸಗಿ/ಅನುದಾನಿತ ಶಾಲೆಗಳಲ್ಲಿ ಆರ್ಥಿಕವಾಗಿ ಹಿಂದುಳಿದ ಮತ್ತು ವಂಚಿತ ವರ್ಗದ ಮಕ್ಕಳಿಗೆ ಶೇ. 25% ಉಚಿತ ಸೀಟುಗಳು.",
+    },
+    fullDescription: {
+      en: "Under Section 12(1)(c) of the Right to Education (RTE) Act, the Department of School Education & Literacy, Government of Karnataka reserves 25% of entry-level seats (LKG or Class 1) in eligible private unaided and aided neighbourhood schools for children from disadvantaged groups and Economically Weaker Sections (EWS). Tuition fees are reimbursed directly by the Government.",
+      kn: "ಉಚಿತ ಮತ್ತು ಕಡ್ಡಾಯ ಶಿಕ್ಷಣ ಹಕ್ಕು ಕಾಯ್ದೆ (RTE) ಸೆಕ್ಷನ್ 12(1)(c) ಅಡಿಯಲ್ಲಿ ಕರ್ನಾಟಕ ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯು ಸಮೀಪದ ಖಾಸಗಿ ಶಾಲೆಗಳ LKG ಅಥವಾ 1ನೇ ತರಗತಿಯ ಶೇ. 25% ಸೀಟುಗಳನ್ನು ವಂಚಿತ ಗುಂಪುಗಳು ಮತ್ತು ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ವರ್ಗದ (EWS) ಮಕ್ಕಳಿಗೆ ಮೀಸಲಿಟ್ಟಿದೆ. ಮಕ್ಕಳ ಶಾಲಾ ಶುಲ್ಕವನ್ನು ಸರ್ಕಾರವೇ ಭರಿಸುತ್ತದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Child's Age Criteria",
+          kn: "ಮಗುವಿನ ವಯೋಮಿತಿ",
+        },
+        description: {
+          en: "Must meet the annual RTE age notification cut-off as of June 1: typically 3.5–4.5 years for LKG and 6–7 years for Class 1 (check exact dates in the current year's RTE circular).",
+          kn: "ಜೂನ್ 1ಕ್ಕೆ ಅನ್ವಯವಾಗುವಂತೆ ಇಲಾಖಾ ಅಧಿಸೂಚಿತ ವಯೋಮಿತಿ ಹೊಂದಿರಬೇಕು (ಸಾಮಾನ್ಯವಾಗಿ LKG ಗೆ 3.5–4.5 ವರ್ಷ ಮತ್ತು 1ನೇ ತರಗತಿಗೆ 6–7 ವರ್ಷ).",
+        },
+      },
+      {
+        label: {
+          en: "Disadvantaged & EWS Eligibility",
+          kn: "ವಂಚಿತ ಗುಂಪು ಮತ್ತು ಆರ್ಥಿಕವಾಗಿ ದುರ್ಬಲ ವರ್ಗ (EWS)",
+        },
+        description: {
+          en: "Covers SC, ST, Category-1, OBC (income below ₹3.50 Lakh), EWS families (annual income below ₹3.50 Lakh), differently-abled children, orphans, HIV-affected children, migrant children, and children of sanitation workers.",
+          kn: "SC, ST, ಪ್ರವರ್ಗ-1, OBC ಮತ್ತು EWS ಕುಟುಂಬಗಳು (ವಾರ್ಷಿಕ ಆದಾಯ ₹3.50 ಲಕ್ಷದೊಳಗೆ), ಅಂಗವಿಕಲ ಮಕ್ಕಳು, ಅನಾಥ ಮಕ್ಕಳು, ವಲಸೆ ಕಾರ್ಮಿಕರ ಮತ್ತು ಪೌರಕಾರ್ಮಿಕರ ಮಕ್ಕಳು ಅರ್ಹರು.",
+        },
+      },
+      {
+        label: {
+          en: "Neighbourhood Radius Rule",
+          kn: "ನೆರೆಹೊರೆ ವ್ಯಾಪ್ತಿ ನಿಯಮ",
+        },
+        description: {
+          en: "The child's residence must fall within the notified neighbourhood ward/gram panchayat radius (typically 1 km to 3 km / up to 5 km depending on rural/urban limits) of the chosen school, and per Karnataka rules applies where nearby govt/aided school availability norms apply.",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಮನೆಯು ಆಯ್ಕೆಮಾಡಿದ ಶಾಲೆಯ ಅಧಿಸೂಚಿತ ವಾರ್ಡ್/ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ (ಸಾಮಾನ್ಯವಾಗಿ 1–5 ಕಿ.ಮೀ ಒಳಗೆ) ಇರಬೇಕು.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Child's Birth Certificate",
+          kn: "ಮಗುವಿನ ಜನನ ಪ್ರಮಾಣಪತ್ರ",
+        },
+        notes: {
+          en: "Official municipal / gram panchayat birth certificate verifying age.",
+          kn: "ಮಗುವಿನ ವಯಸ್ಸನ್ನು ದೃಢೀಕರಿಸುವ ಅಧಿಕೃತ ಜನನ ಪ್ರಮಾಣಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "Parent's Income & Caste Certificates (RD Numbers)",
+          kn: "ಪೋಷಕರ ಆದಾಯ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ (RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Income certificate (< ₹3.5 Lakh) mandatory for EWS/OBC; Caste certificate for SC/ST/Cat-1.",
+          kn: "EWS/OBC ಗೆ ₹3.5 ಲಕ್ಷದೊಳಗಿನ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು SC/ST/Cat-1 ಗೆ ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "Child & Parent Aadhaar Cards",
+          kn: "ಮಗು ಮತ್ತು ಪೋಷಕರ ಆಧಾರ್ ಕಾರ್ಡ್",
+        },
+        notes: {
+          en: "Used for deduplication, address check, and Aadhaar OTP.",
+          kn: "ಗುರುತು ಮತ್ತು ವಿಳಾಸ ಪರಿಶೀಲನೆ ಹಾಗೂ OTP ಗಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Residential / Neighbourhood Address Proof",
+          kn: "ವಾಸಸ್ಥಳ / ನೆರೆಹೊರೆ ವಿಳಾಸ ಪುರಾವೆ",
+        },
+        notes: {
+          en: "Aadhaar, Ration Card, Voter ID, or Driving Licence showing ward/gram panchayat.",
+          kn: "ವಾರ್ಡ್ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ವಿಳಾಸವಿರುವ ರೇಷನ್ ಕಾರ್ಡ್ / ಮತದಾರರ ಚೀಟಿ / ಆಧಾರ್.",
+        },
+      },
+      {
+        name: {
+          en: "Special Category Proof & Child Passport Photo",
+          kn: "ವಿಶೇಷ ಪ್ರವರ್ಗ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಮಗುವಿನ ಭಾವಚಿತ್ರ",
+        },
+        notes: {
+          en: "Disability UDID / Medical Certificate or Orphan/Sanitation worker certificate if applicable.",
+          kn: "ವಿಶೇಷ ಚೇತನ/ಅನಾಥ/ಪೌರಕಾರ್ಮಿಕ ಮಕ್ಕಳ ವರ್ಗಕ್ಕೆ ಸಂಬಂಧಪಟ್ಟ ಪ್ರಮಾಣಪತ್ರ (ಅನ್ವಯಿಸಿದಲ್ಲಿ).",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Check Neighbourhood Eligible Schools List",
+          kn: "ನೆರೆಹೊರೆಯ ಅರ್ಹ ಶಾಲೆಗಳ ಪಟ್ಟಿ ಪರಿಶೀಲಿಸಿ",
+        },
+        description: {
+          en: "Visit schooleducation.karnataka.gov.in during the RTE admission window and check the list of mapped private schools and seat vacancies in your ward/GP.",
+          kn: "schooleducation.karnataka.gov.in ಗೆ ಭೇಟಿ ನೀಡಿ ನಿಮ್ಮ ವಾರ್ಡ್/ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯ RTE ಅರ್ಹ ಶಾಲೆಗಳು ಮತ್ತು ಸೀಟುಗಳ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Submit Online RTE Application",
+          kn: "ಆನ್‌ಲೈನ್ RTE ಅರ್ಜಿ ಭರ್ತಿ ಮಾಡಿ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Enter child's details, Aadhaar, Caste/Income RD numbers, residential GPS/ward details, and select up to preferred eligible schools (you can also apply at BEO office, Karnataka One, or Grama One).",
+          kn: "ಮಗುವಿನ ವಿವರ, ಆಧಾರ್, ಜಾತಿ/ಆದಾಯ RD ಸಂಖ್ಯೆ ಹಾಗೂ ಆದ್ಯತೆಯ ಶಾಲೆಗಳನ್ನು ನಮೂದಿಸಿ ಸಲ್ಲಿಸಿ (BEO ಕಚೇರಿ ಅಥವಾ ಗ್ರಾಮ ಒನ್ ಮೂಲಕವೂ ಸಲ್ಲಿಸಬಹುದು).",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Verify Documents, Lottery & Complete Admission",
+          kn: "ದಾಖಲೆ ಪರಿಶೀಲನೆ, ಲಾಟರಿ ಆಯ್ಕೆ ಮತ್ತು ಶಾಲಾ ಪ್ರವೇಶ ಪಡೆಯಿರಿ",
+        },
+        description: {
+          en: "Wait for BEO document verification and the transparent online lottery round; if allotted a seat, report to the allotted school with original documents before the due date.",
+          kn: "BEO ದಾಖಲೆ ಪರಿಶೀಲನೆ ಮತ್ತು ಆನ್‌ಲೈನ್ ಲಾಟರಿ ಫಲಿತಾಂಶದ ನಂತರ ಸೀಟು ಹಂಚಿಕೆಯಾದ ಶಾಲೆಗೆ ಮೂಲ ದಾಖಲೆಗಳೊಂದಿಗೆ ತೆರಳಿ ಪ್ರವೇಶ ಪಡೆಯಿರಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Apply carefully with accurate ward/village location — mismatch between Aadhaar/address proof and selected neighbourhood school leads to verification rejection.",
+        kn: "ವಿಳಾಸ ಪುರಾವೆಯಲ್ಲಿರುವ ವಾರ್ಡ್/ಗ್ರಾಮಕ್ಕೆ ತಕ್ಕಂತೆ ಶಾಲೆಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಿ; ತಪ್ಪಾದ ವಿಳಾಸ ನಮೂದಿಸಿದರೆ ಅರ್ಜಿ ತಿರಸ್ಕೃತವಾಗಬಹುದು.",
+      },
+      {
+        en: "Private schools cannot demand tuition fees or donation for RTE 25% allotted seats.",
+        kn: "RTE ಶೇ. 25% ಕೋಟಾದಡಿ ಆಯ್ಕೆಯಾದ ಮಕ್ಕಳಿಂದ ಶಾಲೆಗಳು ಬೋಧನಾ ಶುಲ್ಕ ಅಥವಾ ದೇಣಿಗೆ ಕೇಳುವಂತಿಲ್ಲ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Block Education Officer (BEO) Office, Karnataka One, Bangalore One, Grama One, or Bapuji Seva Kendra.",
+        kn: "ಕ್ಷೇತ್ರ ಶಿಕ್ಷಣಾಧಿಕಾರಿ (BEO) ಕಚೇರಿ, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್, ಗ್ರಾಮ ಒನ್.",
+      },
+      helpline: "1800-425-3456 / 080-22211079 (School Education RTE Helpline)",
+    },
+    officialPortalUrl: "https://schooleducation.karnataka.gov.in",
+    officialPortalName: {
+      en: "Department of School Education & Literacy (RTE Portal)",
+      kn: "ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಸಾಕ್ಷರತಾ ಇಲಾಖೆ (RTE ಪೋರ್ಟಲ್)",
+    },
+    source: {
+      name: {
+        en: "Department of School Education & Literacy, Karnataka",
+        kn: "ಶಾಲಾ ಶಿಕ್ಷಣ ಮತ್ತು ಸಾಕ್ಷರತಾ ಇಲಾಖೆ, ಕರ್ನಾಟಕ",
+      },
+      url: "https://schooleducation.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["RTE", "25% free admission", "LKG", "Class 1", "private school", "EWS", "BEO", "school admission"],
+      kn: ["RTE", "ಉಚಿತ ಶಾಲಾ ಪ್ರವೇಶ", "ಖಾಸಗಿ ಶಾಲೆ", "LKG", "1ನೇ ತರಗತಿ", "ಶಿಕ್ಷಣ ಹಕ್ಕು"],
+    },
+  },
+  {
+    id: "24",
+    slug: "kreis-morarji-desai-school-admission",
+    title: {
+      en: "Morarji Desai & KREIS Residential School Admission (Class 6)",
+      kn: "ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ ಮತ್ತು KREIS ವಸತಿ ಶಾಲೆಗಳ ಪ್ರವೇಶ (6ನೇ ತರಗತಿ)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Free quality residential schooling (Classes 6–12) with hostel, meals, uniforms & books via KEA / KREIS entrance test across Karnataka.",
+      kn: "ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ, ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ ಮತ್ತು ಅಂಬೇಡ್ಕರ್ ವಸತಿ ಶಾಲೆಗಳಲ್ಲಿ 6 ರಿಂದ 12ನೇ ತರಗತಿಯವರೆಗೆ ಉಚಿತ ವಸತಿ ಸಹಿತ ಶಿಕ್ಷಣಕ್ಕಾಗಿ ಪ್ರವೇಶ.",
+    },
+    fullDescription: {
+      en: "The Karnataka Residential Educational Institutions Society (KREIS — kreis.karnataka.gov.in), through the Karnataka Examinations Authority (KEA — cetonline.karnataka.gov.in), conducts an annual state-wide entrance test for Class 6 admission into Morarji Desai, Kittur Rani Chennamma (Girls), Dr. B.R. Ambedkar, Atal Bihari Vajpayee, and Indira Gandhi Residential Schools. Selected students receive completely free education, hostel accommodation, nutritious food, uniforms, and textbooks through Class 12.",
+      kn: "ಕರ್ನಾಟಕ ವಸತಿ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳ ಸಂಘವು (KREIS) ಕರ್ನಾಟಕ ಪರೀಕ್ಷಾ ಪ್ರಾಧಿಕಾರದ (KEA) ಮೂಲಕ ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ, ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ, ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಮತ್ತು ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ವಸತಿ ಶಾಲೆಗಳ 6ನೇ ತರಗತಿ ಪ್ರವೇಶಕ್ಕೆ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ನಡೆಸುತ್ತದೆ. ಆಯ್ಕೆಯಾದವರಿಗೆ 12ನೇ ತರಗತಿಯವರೆಗೆ ಸಂಪೂರ್ಣ ಉಚಿತ ಶಿಕ್ಷಣ, ಹಾಸ್ಟೆಲ್, ಊಟ ಮತ್ತು ಸಮವಸ್ತ್ರ ನೀಡಲಾಗುತ್ತದೆ.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Class & Age Limit",
+          kn: "ತರಗತಿ ಮತ್ತು ವಯೋಮಿತಿ",
+        },
+        description: {
+          en: "Student must be currently studying in Class 5 in a recognised school in Karnataka during the application year and typically aged between 9 and 13 years.",
+          kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಕರ್ನಾಟಕದ ಮಾನ್ಯತೆ ಪಡೆದ ಶಾಲೆಯಲ್ಲಿ 5ನೇ ತರಗತಿಯಲ್ಲಿ ಕಲಿಯುತ್ತಿರಬೇಕು ಮತ್ತು ವಯಸ್ಸು 9 ರಿಂದ 13 ವರ್ಷದೊಳಗಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Category & Family Income Limit",
+          kn: "ಪ್ರವರ್ಗ ಮತ್ತು ಕುಟುಂಬದ ಆದಾಯ ಮಿತಿ",
+        },
+        description: {
+          en: "Seats are reserved across SC, ST, Cat-1, 2A, 2B, 3A, 3B, and Minority quotas (including 75% rural preference). Family annual income limit is typically up to ₹2,50,000 for SC/ST/Cat-1 and ₹1,00,000 for Cat-2A/2B/3A/3B as per KREIS/KEA prospectus.",
+          kn: "SC, ST, ಪ್ರವರ್ಗ-1 (ವಾರ್ಷಿಕ ಆದಾಯ ₹2.50 ಲಕ್ಷದವರೆಗೆ), ಪ್ರವರ್ಗ 2A/2B/3A/3B (₹1.00 ಲಕ್ಷದವರೆಗೆ) ಮತ್ತು ಗ್ರಾಮೀಣ ಮಕ್ಕಳಿಗೆ ವಿಶೇಷ ಮೀಸಲಾತಿ ಲಭ್ಯವಿದೆ.",
+        },
+      },
+      {
+        label: {
+          en: "Entrance Examination Merit",
+          kn: "ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯ ಮೆರಿಟ್",
+        },
+        description: {
+          en: "Selection is strictly based on merit in the offline OMR-based Common Entrance Examination conducted by KEA across taluk/district centres.",
+          kn: "ಕರ್ನಾಟಕ ಪರೀಕ್ಷಾ ಪ್ರಾಧಿಕಾರ (KEA) ನಡೆಸುವ OMR ಆಧಾರಿತ ಸಾಮಾನ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯ ಅಂಕಗಳು ಮತ್ತು ಮೀಸಲಾತಿ ಆಧಾರದಲ್ಲಿ ಆಯ್ಕೆ ನಡೆಯುತ್ತದೆ.",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "SATS ID & Class 5 Study / Bonafide Certificate",
+          kn: "SATS ಸಂಖ್ಯೆ ಮತ್ತು 5ನೇ ತರಗತಿ ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ",
+        },
+        notes: {
+          en: "Obtained from current school Headmaster (certifying Class 1–5 study in Karnataka).",
+          kn: "ಪ್ರಸ್ತುತ ಶಾಲೆಯ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಂದ ಪಡೆದ 1–5ನೇ ತರಗತಿ ವ್ಯಾಸಂಗ ಮತ್ತು SATS ವಿವರ.",
+        },
+      },
+      {
+        name: {
+          en: "Student Aadhaar Card",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಕಾರ್ಡ್",
+        },
+        notes: {
+          en: "Mandatory for KEA online application registration.",
+          kn: "KEA ಆನ್‌ಲೈನ್ ಅರ್ಜಿ ನೋಂದಣಿಗೆ ಕಡ್ಡಾಯ.",
+        },
+      },
+      {
+        name: {
+          en: "Caste & Income Certificates (RD Numbers)",
+          kn: "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳು (RD ಸಂಖ್ಯೆ)",
+        },
+        notes: {
+          en: "Issued by Nadakacheri / Tahsildar for reservation and income verification.",
+          kn: "ಮೀಸಲಾತಿ ಮತ್ತು ಆದಾಯ ಮಿತಿ ದೃಢೀಕರಣಕ್ಕಾಗಿ ನಾಡಕಚೇರಿ RD ಸಂಖ್ಯೆ.",
+        },
+      },
+      {
+        name: {
+          en: "Rural Study Certificate / Special Quota Proof",
+          kn: "ಗ್ರಾಮೀಣ ವ್ಯಾಸಂಗ ಪ್ರಮಾಣಪತ್ರ / ವಿಶೇಷ ಮೀಸಲಾತಿ ದಾಖಲೆ",
+        },
+        notes: {
+          en: "Required if claiming rural quota, Kannada medium, PwD (UDID), or Devadasi/orphan priority.",
+          kn: "ಗ್ರಾಮೀಣ ಮೀಸಲಾತಿ, ಕನ್ನಡ ಮಾಧ್ಯಮ ಅಥವಾ ವಿಶೇಷ ಚೇತನ ಕೋಟಾ ಪಡೆಯಲು ಅಗತ್ಯ.",
+        },
+      },
+      {
+        name: {
+          en: "Passport-Size Photographs & Parent Signature",
+          kn: "ಪಾಸ್‌ಪೋರ್ಟ್ ಭಾವಚಿತ್ರಗಳು ಮತ್ತು ಪೋಷಕರ ಸಹಿ",
+        },
+        notes: {
+          en: "Required for OMR admit card and final school admission.",
+          kn: "ಪ್ರವೇಶ ಪತ್ರ (Hall Ticket) ಮತ್ತು ಶಾಲಾ ದಾಖಲಾತಿಗಾಗಿ.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Watch for KEA / KREIS Admission Notification (Jan–Feb)",
+          kn: "KEA / KREIS ಪ್ರವೇಶ ಅಧಿಸೂಚನೆ ಗಮನಿಸಿ (ಜನವರಿ–ಫೆಬ್ರವರಿ)",
+        },
+        description: {
+          en: "Check cetonline.karnataka.gov.in or kreis.karnataka.gov.in for the annual Class 6 residential school admission circular.",
+          kn: "cetonline.karnataka.gov.in ಅಥವಾ kreis.karnataka.gov.in ನಲ್ಲಿ ವಾರ್ಷಿಕ 6ನೇ ತರಗತಿ ಪ್ರವೇಶ ಅಧಿಸೂಚನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Submit Online Application via SATS / KEA or Nearby Residential School",
+          kn: "KEA ಪೋರ್ಟಲ್ ಅಥವಾ ಹತ್ತಿರದ ವಸತಿ ಶಾಲೆಯ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+        },
+        description: {
+          en: "Fill the online form using SATS ID, Aadhaar, RD numbers, and preferred residential schools, or apply free with help at any Taluk KREIS/Morarji Desai school.",
+          kn: "SATS ID, ಆಧಾರ್, RD ಸಂಖ್ಯೆ ಮತ್ತು ಇಷ್ಟದ ಶಾಲೆಗಳನ್ನು ನಮೂದಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ (ತಾಲ್ಲೂಕಿನ ಯಾವುದೇ ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ ಶಾಲೆಯಲ್ಲೂ ಉಚಿತ ಸಹಾಯ ಲಭ್ಯ).",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Appear for Entrance Exam & Complete Counselling",
+          kn: "ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ಬರೆದು ಕೌನ್ಸೆಲಿಂಗ್‌ನಲ್ಲಿ ಶಾಲೆ ಆಯ್ಕೆಮಾಡಿ",
+        },
+        description: {
+          en: "Download your KEA Admission Ticket, write the Class 6 OMR exam, check your rank, and complete seat allotment & document verification.",
+          kn: "KEA ಹಾಲ್ ಟಿಕೆಟ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ OMR ಪರೀಕ್ಷೆ ಬರೆಯಿರಿ, ಫಲಿತಾಂಶದ ನಂತರ ಕೌನ್ಸೆಲಿಂಗ್‌ನಲ್ಲಿ ಶಾಲೆ ಆಯ್ಕೆಮಾಡಿ ಪ್ರವೇಶ ಪಡೆಯಿರಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Parents can walk into any nearby Morarji Desai or Kittur Rani Chennamma residential school — teachers often assist with free online application entry using SATS ID.",
+        kn: "ಹತ್ತಿರದ ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ ಅಥವಾ ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ ವಸತಿ ಶಾಲೆಯ ಪ್ರಾಂಶುಪಾಲರು/ಶಿಕ್ಷಕರು SATS ID ಬಳಸಿ ಉಚಿತವಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ನೆರವಾಗುತ್ತಾರೆ.",
+      },
+      {
+        en: "Students admitted in Class 6 are supported all the way up to Class 10 and often Class 12 (PU Science/Commerce) in upgraded KREIS PU colleges.",
+        kn: "6ನೇ ತರಗತಿಗೆ ಪ್ರವೇಶ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ 10ನೇ ತರಗತಿ ಮತ್ತು ಉನ್ನತೀಕರಿಸಿದ KREIS ಪಿಯು ಕಾಲೇಜುಗಳಲ್ಲಿ 12ನೇ ತರಗತಿವರೆಗೂ ಉಚಿತ ವಸತಿ ಶಿಕ್ಷಣ ದೊರೆಯುತ್ತದೆ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Any Taluk Morarji Desai / Kittur Rani Chennamma / Ambedkar Residential School, District Social Welfare / BCWD Office, or BEO Office.",
+        kn: "ಯಾವುದೇ ತಾಲ್ಲೂಕಿನ ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ / ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ ವಸತಿ ಶಾಲೆ, ಜಿಲ್ಲಾ ಸಮಾಜ ಕಲ್ಯಾಣ/BCWD ಅಥವಾ BEO ಕಚೇರಿ.",
+      },
+      helpline: "080-23460460 (KEA Helpline) | 080-22261914 (KREIS)",
+    },
+    officialPortalUrl: "https://kreis.karnataka.gov.in",
+    officialPortalName: {
+      en: "KREIS / KEA Residential School Portal",
+      kn: "KREIS / KEA ವಸತಿ ಶಾಲಾ ಪ್ರವೇಶ ಪೋರ್ಟಲ್",
+    },
+    source: {
+      name: {
+        en: "Karnataka Residential Educational Institutions Society (KREIS) & KEA",
+        kn: "ಕರ್ನಾಟಕ ವಸತಿ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳ ಸಂಘ (KREIS) ಮತ್ತು KEA",
+      },
+      url: "https://cetonline.karnataka.gov.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["Morarji Desai", "KREIS", "residential school", "Class 6", "Kittur Rani Chennamma", "KEA", "free school"],
+      kn: ["ಮೊರಾರ್ಜಿ ದೇಸಾಯಿ", "KREIS", "ವಸತಿ ಶಾಲೆ", "6ನೇ ತರಗತಿ", "ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ", "ಉಚಿತ ವಸತಿ ಶಿಕ್ಷಣ"],
+    },
+  },
+  {
+    id: "25",
+    slug: "student-bus-pass-karnataka",
+    title: {
+      en: "Student Bus Pass (KSRTC / BMTC Free Commute Pass)",
+      kn: "ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ (KSRTC / BMTC ಉಚಿತ ಪ್ರಯಾಣ ಪಾಸ್)",
+    },
+    category: "education",
+    shortDescription: {
+      en: "Apply via Seva Sindhu for KSRTC, BMTC, NWKRTC & KKRTC student bus passes covering School, PUC, ITI, Diploma, Degree, PG & PhD students.",
+      kn: "ಶಾಲೆ, ಪಿಯುಸಿ, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಪಿಜಿ ಮತ್ತು ಸಂಶೋಧನಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸೇವಾ ಸಿಂಧು ಮೂಲಕ KSRTC / BMTC ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್.",
+    },
+    fullDescription: {
+      en: "Karnataka state transport corporations — KSRTC, BMTC (Bengaluru), NWKRTC, and KKRTC — issue annual Student Bus Passes through the official Seva Sindhu portal (sevasindhu.karnataka.gov.in). It enables daily home-to-institution commuting for full-time students across Primary/High Schools, PU Colleges, ITIs, Polytechnics, Undergraduate/Postgraduate Colleges, Professional Colleges, and PhD scholars across Karnataka.",
+      kn: "ಕರ್ನಾಟಕ ರಾಜ್ಯ ರಸ್ತೆ ಸಾರಿಗೆ ನಿಗಮಗಳು (KSRTC, BMTC, NWKRTC, KKRTC) ಅಧಿಕೃತ ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್ (sevasindhu.karnataka.gov.in) ಮೂಲಕ ಶಾಲಾ-ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಾರ್ಷಿಕ ಬಸ್ ಪಾಸ್ ನೀಡುತ್ತವೆ. ಮನೆಯಿಂದ ಶಾಲೆ/ಕಾಲೇಜಿಗೆ ಪ್ರತಿದಿನ ಪ್ರಯಾಣಿಸಲು ಎಲ್ಲಾ ಹಂತದ ವಿದ್ಯಾರ್ಥಿಗಳು ಇದನ್ನು ಪಡೆಯಬಹುದು.",
+    },
+    eligibility: [
+      {
+        label: {
+          en: "Regular Student Status",
+          kn: "ನಿಯಮಿತ ವಿದ್ಯಾರ್ಥಿ ಅರ್ಹತೆ",
+        },
+        description: {
+          en: "Must be a regular full-time student enrolled in a government, aided, or recognised School (Class 1–10), PU College, ITI, Diploma, Degree, PG, Medical/Engineering, Evening College, or PhD program in Karnataka.",
+          kn: "ಕರ್ನಾಟಕದ ಮಾನ್ಯತೆ ಪಡೆದ ಶಾಲೆ, ಪಿಯು ಕಾಲೇಜು, ಐಟಿಐ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಪಿಜಿ, ವೃತ್ತಿಪರ ಕಾಲೇಜು ಅಥವಾ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆಯಲ್ಲಿ ನಿಯಮಿತ ವಿದ್ಯಾರ್ಥಿಯಾಗಿರಬೇಕು.",
+        },
+      },
+      {
+        label: {
+          en: "Route & Concession Rules",
+          kn: "ಮಾರ್ಗ ಮತ್ತು ಶುಲ್ಕ ವಿನಾಯಿತಿ ನಿಯಮ",
+        },
+        description: {
+          en: "Pass is issued for the specified commuting route (From Home to Institution via designated stops). Primary/High School and SC/ST/eligible student categories receive full pass fee waiver or concessional nominal smart-card processing fee per annual corporation circular.",
+          kn: "ಮನೆಯಿಂದ ಶಾಲೆ/ಕಾಲೇಜು ಮಾರ್ಗಕ್ಕೆ ಮಾತ್ರ ಪಾಸ್ ಅನ್ವಯಿಸುತ್ತದೆ; ಪ್ರಾಥಮಿಕ/ಪ್ರೌಢಶಾಲೆ ಮತ್ತು ಅರ್ಹ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ರಿಯಾಯಿತಿ/ಉಚಿತ ಸೌಲಭ್ಯ ಲಭ್ಯವಿದೆ (ನಿಗಮದ ಸ್ಮಾರ್ಟ್‌ಕಾರ್ಡ್ ಪ್ರಕ್ರಿಯೆ ಶುಲ್ಕ ಅನ್ವಯವಾಗಬಹುದು).",
+        },
+      },
+    ],
+    documents: [
+      {
+        name: {
+          en: "Student Aadhaar Card & Passport Photo",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಪಾಸ್‌ಪೋರ್ಟ್ ಭಾವಚಿತ್ರ",
+        },
+        notes: {
+          en: "Recent passport photo and Aadhaar for Seva Sindhu KYC.",
+          kn: "ಸೇವಾ ಸಿಂಧು ಕೆವೈಸಿ ಮತ್ತು ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್ ಮುದ್ರಣಕ್ಕಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Current Year College/School Fee Receipt & ID Card",
+          kn: "ಪ್ರಸ್ತುತ ಸಾಲಿನ ಶುಲ್ಕ ರಸೀದಿ ಮತ್ತು ಶಾಲಾ/ಕಾಲೇಜು ಗುರುತಿನ ಚೀಟಿ",
+        },
+        notes: {
+          en: "Must clearly mention student name, course/class, and academic year.",
+          kn: "ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು, ತರಗತಿ/ಕೋರ್ಸ್ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ವರ್ಷ ಸ್ಪಷ್ಟವಾಗಿರಬೇಕು.",
+        },
+      },
+      {
+        name: {
+          en: "SATS ID (School) or UUCMS / College Reg No",
+          kn: "SATS ಸಂಖ್ಯೆ (ಶಾಲೆ) ಅಥವಾ UUCMS / ಕಾಲೇಜು ನೋಂದಣಿ ಸಂಖ್ಯೆ",
+        },
+        notes: {
+          en: "Used on Seva Sindhu for automated institution verification.",
+          kn: "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಶಾಲೆ/ಕಾಲೇಜು ದೃಢೀಕರಣಕ್ಕಾಗಿ.",
+        },
+      },
+      {
+        name: {
+          en: "Signed Student Bus Pass Declaration / Attestation Form",
+          kn: "ಪ್ರಾಂಶುಪಾಲರು ದೃಢೀಕರಿಸಿದ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಘೋಷಣಾ ಪತ್ರ",
+        },
+        notes: {
+          en: "Downloaded from Seva Sindhu and signed/sealed by the Principal or Headmaster (if required for non-SATS/college verification).",
+          kn: "ಪೋರ್ಟಲ್‌ನಿಂದ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಶಾಲೆ/ಕಾಲೇಜು ಮುಖ್ಯಸ್ಥರಿಂದ ಸಹಿ ಮತ್ತು ಮೊಹರು ಹಾಕಿಸಿದ ಪತ್ರ.",
+        },
+      },
+      {
+        name: {
+          en: "Address Proof (if different from Aadhaar)",
+          kn: "ವಿಳಾಸ ಪುರಾವೆ (ಆಧಾರ್‌ಗಿಂತ ಭಿನ್ನವಾಗಿದ್ದಲ್ಲಿ)",
+        },
+        notes: {
+          en: "Ration card, hostel bonafide letter, or utility proof for route boarding stop.",
+          kn: "ಹಾಸ್ಟೆಲ್ ಅಥವಾ ಬಾಡಿಗೆ ವಿಳಾಸದಿಂದ ಪ್ರಯಾಣಿಸುವವರಿಗೆ ವಿಳಾಸ ಪುರಾವೆ.",
+        },
+      },
+    ],
+    applicationSteps: [
+      {
+        step: 1,
+        title: {
+          en: "Open Student Bus Pass Service on Seva Sindhu",
+          kn: "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಸೇವೆ ಆಯ್ಕೆಮಾಡಿ",
+        },
+        description: {
+          en: "Log in to sevasindhu.karnataka.gov.in (or visit Karnataka One / Bangalore One / Grama One) and search for 'Student Bus Pass — KSRTC' or 'BMTC Student Pass'.",
+          kn: "sevasindhu.karnataka.gov.in ಗೆ ಲಾಗಿನ್ ಆಗಿ (ಅಥವಾ ಕರ್ನಾಟಕ ಒನ್ / ಬೆಂಗಳೂರು ಒನ್ / ಗ್ರಾಮ ಒನ್‌ನಲ್ಲಿ) KSRTC ಅಥವಾ BMTC ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್ ಆಯ್ಕೆಮಾಡಿ.",
+        },
+      },
+      {
+        step: 2,
+        title: {
+          en: "Enter Institution Details & Travel Route",
+          kn: "ಶಾಲೆ/ಕಾಲೇಜು ವಿವರ ಮತ್ತು ಪ್ರಯಾಣದ ಮಾರ್ಗ ನಮೂದಿಸಿ",
+        },
+        description: {
+          en: "Enter SATS/UUCMS/College Reg ID, exact boarding point, institution stop, and select your preferred pass collection counter / Bangalore One center.",
+          kn: "SATS/UUCMS ಸಂಖ್ಯೆ, ಹತ್ತುವ ಮತ್ತು ಇಳಿಯುವ ಬಸ್ ನಿಲ್ದಾಣಗಳು ಹಾಗೂ ಪಾಸ್ ಪಡೆಯುವ ಕೌಂಟರ್ ಆಯ್ಕೆಮಾಡಿ.",
+        },
+      },
+      {
+        step: 3,
+        title: {
+          en: "Upload Documents, Wait for SMS & Collect Smart Card Pass",
+          kn: "ದಾಖಲೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ SMS ಬಂದ ನಂತರ ಬಸ್ ಪಾಸ್ ಪಡೆಯಿರಿ",
+        },
+        description: {
+          en: "Upload fee receipt, photo, and attested declaration form; submit. Once verified by your college & KSRTC/BMTC (confirmed via SMS), pay any applicable card fee and collect your pass from the selected counter.",
+          kn: "ಶುಲ್ಕ ರಸೀದಿ, ಭಾವಚಿತ್ರ ಮತ್ತು ದೃಢೀಕೃತ ಘೋಷಣಾ ಪತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಸಲ್ಲಿಸಿ; SMS ಬಂದ ನಂತರ ಆಯ್ದ ಕೌಂಟರ್‌ನಲ್ಲಿ ಸ್ಮಾರ್ಟ್‌ಕಾರ್ಡ್ ಪಾಸ್ ಪಡೆಯಿರಿ.",
+        },
+      },
+    ],
+    beforeYouApply: [
+      {
+        en: "Select the exact transport corporation matching your city/route: BMTC for Bengaluru Metropolitan area, KSRTC/NWKRTC/KKRTC for inter-city/district routes.",
+        kn: "ಬೆಂಗಳೂರು ನಗರ ವ್ಯಾಪ್ತಿಗೆ BMTC ಹಾಗೂ ಇತರೆ ಜಿಲ್ಲಾ/ತಾಲ್ಲೂಕು ಮಾರ್ಗಗಳಿಗೆ KSRTC / NWKRTC / KKRTC ಆಯ್ಕೆಮಾಡಿ.",
+      },
+      {
+        en: "Keep your original College ID card and Seva Sindhu acknowledgement printout ready when visiting the pass counter to collect your physical pass.",
+        kn: "ಪಾಸ್ ಕೌಂಟರ್‌ಗೆ ಹೋಗುವಾಗ ಮೂಲ ಕಾಲೇಜು ಗುರುತಿನ ಚೀಟಿ ಮತ್ತು ಸೇವಾ ಸಿಂಧು ಸ್ವೀಕೃತಿ ಪತ್ರವನ್ನು ತೆಗೆದುಕೊಂಡು ಹೋಗಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Bangalore One, Karnataka One, Grama One, and designated KSRTC / BMTC / NWKRTC / KKRTC Bus Pass Issuing Counters.",
+        kn: "ಬೆಂಗಳೂರು ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಗ್ರಾಮ ಒನ್ ಮತ್ತು KSRTC / BMTC / NWKRTC / KKRTC ಬಸ್ ಪಾಸ್ ವಿತರಣಾ ಕೌಂಟರ್‌ಗಳು.",
+      },
+      helpline: "080-24410574 (Seva Sindhu) | KSRTC: 080-26252625 | BMTC: 080-22483777",
+    },
+    officialPortalUrl: "https://sevasindhu.karnataka.gov.in",
+    officialPortalName: {
+      en: "Seva Sindhu Portal (KSRTC / BMTC Student Pass)",
+      kn: "ಸೇವಾ ಸಿಂಧು ಪೋರ್ಟಲ್ (KSRTC / BMTC ವಿದ್ಯಾರ್ಥಿ ಪಾಸ್)",
+    },
+    source: {
+      name: {
+        en: "KSRTC / BMTC & Directorate of e-Governance (Seva Sindhu), Karnataka",
+        kn: "KSRTC / BMTC ಮತ್ತು ಸೇವಾ ಸಿಂಧು (ಇ-ಆಡಳಿತ ನಿರ್ದೇಶನಾಲಯ), ಕರ್ನಾಟಕ",
+      },
+      url: "https://ksrtc.in",
+    },
+    lastVerifiedDate: "2026-12-06",
+    isVerified: true,
+    isFeatured: false,
+    tags: {
+      en: ["student bus pass", "KSRTC", "BMTC", "NWKRTC", "KKRTC", "Seva Sindhu", "free bus pass", "commute"],
+      kn: ["ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಪಾಸ್", "KSRTC", "BMTC", "ಸೇವಾ ಸಿಂಧು", "ಉಚಿತ ಬಸ್ ಪಾಸ್", "ಪ್ರಯಾಣ ಪಾಸ್"],
     },
   },
 ];

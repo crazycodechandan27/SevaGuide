@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useLayoutEffect, useState, type FormEvent } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import {
   ShieldCheck,
@@ -53,6 +53,22 @@ export function AuthGateModal() {
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
+  // Preserve selected tab across locale switches inside the Welcome/Login gate
+  useLayoutEffect(() => {
+    try {
+      const savedTab = window.sessionStorage.getItem("sevaguide-auth-tab");
+      if (
+        savedTab === "guest" ||
+        savedTab === "login" ||
+        savedTab === "register"
+      ) {
+        setTab(savedTab);
+      }
+    } catch {
+      // Ignore
+    }
+  }, []);
+
   // Sync existing profile when opening Edit Profile modal
   useEffect(() => {
     if (profileEditorOpen && user) {
@@ -61,10 +77,15 @@ export function AuthGateModal() {
     }
   }, [profileEditorOpen, user]);
 
-  // Reset error on tab switch
+  // Reset error on tab switch and persist tab choice during gate navigation
   const switchTab = (next: AuthTab) => {
     setTab(next);
     setError(null);
+    try {
+      window.sessionStorage.setItem("sevaguide-auth-tab", next);
+    } catch {
+      // Ignore
+    }
   };
 
   // Show Edit Profile modal when requested by logged-in user

@@ -1,3 +1,4 @@
+import { unstable_cache } from "next/cache";
 import { prisma } from "@/lib/db";
 import { SERVICES, getFeaturedServices as getLocalFeatured, getServiceBySlug as getLocalBySlug, searchServices as searchLocalServices } from "@/data/services";
 import type {
@@ -39,44 +40,54 @@ function mapDbRowToService(row: PrismaServiceRow): GovernmentService {
   };
 }
 
-export async function fetchAllServices(): Promise<GovernmentService[]> {
-  if (!prisma) return SERVICES;
-  try {
-    const rows = await prisma.governmentService.findMany({
-      orderBy: [{ isFeatured: "desc" }, { titleEn: "asc" }],
-    });
-    return rows.length > 0 ? rows.map(mapDbRowToService) : SERVICES;
-  } catch {
-    return SERVICES;
-  }
-}
+export const fetchAllServices = unstable_cache(
+  async (): Promise<GovernmentService[]> => {
+    if (!prisma) return SERVICES;
+    try {
+      const rows = await prisma.governmentService.findMany({
+        orderBy: [{ isFeatured: "desc" }, { titleEn: "asc" }],
+      });
+      return rows.length > 0 ? rows.map(mapDbRowToService) : SERVICES;
+    } catch {
+      return SERVICES;
+    }
+  },
+  ["sevaguide-all-services"],
+  { revalidate: 300, tags: ["services"] }
+);
 
-export async function fetchFeaturedServices(): Promise<GovernmentService[]> {
-  if (!prisma) return getLocalFeatured();
-  try {
-    const rows = await prisma.governmentService.findMany({
-      where: { isFeatured: true },
-      orderBy: { titleEn: "asc" },
-    });
-    return rows.length > 0 ? rows.map(mapDbRowToService) : getLocalFeatured();
-  } catch {
-    return getLocalFeatured();
-  }
-}
+export const fetchFeaturedServices = unstable_cache(
+  async (): Promise<GovernmentService[]> => {
+    if (!prisma) return getLocalFeatured();
+    try {
+      const rows = await prisma.governmentService.findMany({
+        where: { isFeatured: true },
+        orderBy: { titleEn: "asc" },
+      });
+      return rows.length > 0 ? rows.map(mapDbRowToService) : getLocalFeatured();
+    } catch {
+      return getLocalFeatured();
+    }
+  },
+  ["sevaguide-featured-services"],
+  { revalidate: 300, tags: ["services"] }
+);
 
-export async function fetchServiceBySlug(
-  slug: string
-): Promise<GovernmentService | undefined> {
-  if (!prisma) return getLocalBySlug(slug);
-  try {
-    const row = await prisma.governmentService.findUnique({
-      where: { slug },
-    });
-    return row ? mapDbRowToService(row) : getLocalBySlug(slug);
-  } catch {
-    return getLocalBySlug(slug);
-  }
-}
+export const fetchServiceBySlug = unstable_cache(
+  async (slug: string): Promise<GovernmentService | undefined> => {
+    if (!prisma) return getLocalBySlug(slug);
+    try {
+      const row = await prisma.governmentService.findUnique({
+        where: { slug },
+      });
+      return row ? mapDbRowToService(row) : getLocalBySlug(slug);
+    } catch {
+      return getLocalBySlug(slug);
+    }
+  },
+  ["sevaguide-service-by-slug"],
+  { revalidate: 300, tags: ["services"] }
+);
 
 export async function queryServices(options: {
   q?: string;

@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Menu, X, Globe, ChevronDown, Check } from "lucide-react";
+import { Menu, X, Globe, ChevronDown, Check, Sun, Moon } from "lucide-react";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 
@@ -10,6 +10,7 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langDropdownOpen, setLangDropdownOpen] = useState(false);
   const [largeText, setLargeText] = useState(false);
+  const [isDark, setIsDark] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const tCommon = useTranslations("common");
@@ -19,14 +20,27 @@ export function Navbar() {
   const router = useRouter();
   const pathname = usePathname();
 
-  // Restore saved text size preference
+  // Restore saved text size & theme preferences
   useEffect(() => {
-    const saved = window.localStorage.getItem("sevaguide-large-text") === "1";
-    if (saved) {
+    const savedText = window.localStorage.getItem("sevaguide-large-text") === "1";
+    if (savedText) {
       setLargeText(true);
       document.documentElement.classList.add("large-text");
     }
+    setIsDark(document.documentElement.classList.contains("dark"));
   }, []);
+
+  const toggleTheme = () => {
+    const next = !isDark;
+    setIsDark(next);
+    if (next) {
+      document.documentElement.classList.add("dark");
+      window.localStorage.setItem("sevaguide-theme", "dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+      window.localStorage.setItem("sevaguide-theme", "light");
+    }
+  };
 
   const toggleLargeText = () => {
     const next = !largeText;
@@ -72,7 +86,7 @@ export function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200">
+    <header className="sticky top-0 z-50 bg-white/95 dark:bg-[#0b192c]/95 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800 transition-colors">
       <nav className="container-main flex items-center justify-between h-16">
         {/* Brand Logo */}
         <Link
@@ -80,11 +94,11 @@ export function Navbar() {
           className="flex items-center gap-2.5 group"
           aria-label={`${tCommon("appName")} Home`}
         >
-          <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-[#0b192c] to-teal-700 text-white font-bold text-sm shadow-sm">
+          <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-[#0b192c] to-teal-700 dark:from-teal-600 dark:to-teal-500 text-white font-bold text-sm shadow-sm">
             SG
           </span>
-          <span className="font-bold text-slate-950 text-lg leading-none tracking-tight">
-            Seva<span className="text-teal-700">Guide</span>
+          <span className="font-bold text-slate-950 dark:text-white text-lg leading-none tracking-tight">
+            Seva<span className="text-teal-700 dark:text-teal-300">Guide</span>
           </span>
         </Link>
 
@@ -102,7 +116,18 @@ export function Navbar() {
         </div>
 
         {/* Right Actions (Desktop) */}
-        <div className="hidden md:flex items-center gap-2.5">
+        <div className="hidden md:flex items-center gap-2">
+          {/* Dark / Light Theme Toggle */}
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={isDark ? tCommon("switchToLight") : tCommon("switchToDark")}
+            title={isDark ? tCommon("switchToLight") : tCommon("switchToDark")}
+            className="p-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-amber-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+          >
+            {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+          </button>
+
           {/* Elder-friendly Text Size Toggle */}
           <button
             type="button"
@@ -113,8 +138,8 @@ export function Navbar() {
             className={cn(
               "text-xs font-bold px-2.5 py-1.5 rounded-lg border transition-all",
               largeText
-                ? "bg-[#0b192c] text-white border-[#0b192c]"
-                : "bg-white text-slate-800 border-slate-300 hover:bg-slate-50"
+                ? "bg-[#0b192c] dark:bg-teal-600 text-white border-[#0b192c] dark:border-teal-600"
+                : "bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800"
             )}
           >
             {largeText ? "A+" : "A / A+"}
@@ -127,18 +152,18 @@ export function Navbar() {
               className={cn(
                 "flex items-center gap-2 text-sm font-medium px-3 py-1.5 rounded-lg border transition-all",
                 langDropdownOpen
-                  ? "bg-slate-100 border-slate-400 text-slate-950"
-                  : "bg-white border-slate-300 text-slate-800 hover:bg-slate-50 hover:text-slate-950"
+                  ? "bg-slate-100 dark:bg-slate-800 border-slate-400 dark:border-slate-600 text-slate-950 dark:text-white"
+                  : "bg-white dark:bg-[#0f1d32] border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-slate-950"
               )}
               aria-label={tCommon("switchLanguage")}
               aria-expanded={langDropdownOpen}
               aria-haspopup="listbox"
             >
-              <Globe className="w-4 h-4 text-teal-700" />
+              <Globe className="w-4 h-4 text-teal-700 dark:text-teal-300" />
               <span>{locale === "en" ? "English" : "ಕನ್ನಡ"}</span>
               <ChevronDown
                 className={cn(
-                  "w-3.5 h-3.5 text-slate-600 transition-transform duration-200",
+                  "w-3.5 h-3.5 text-slate-600 dark:text-slate-300 transition-transform duration-200",
                   langDropdownOpen && "rotate-180"
                 )}
               />
@@ -146,11 +171,11 @@ export function Navbar() {
 
             {langDropdownOpen && (
               <div
-                className="absolute right-0 mt-1.5 w-40 bg-white rounded-xl shadow-lg border border-slate-300 py-1.5 z-50 animate-in fade-in zoom-in-95 duration-100"
+                className="absolute right-0 mt-1.5 w-40 bg-white dark:bg-[#0f1d32] rounded-xl shadow-lg border border-slate-300 dark:border-slate-700 py-1.5 z-50 animate-in fade-in zoom-in-95 duration-100"
                 role="listbox"
                 aria-label={tCommon("language")}
               >
-                <div className="px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-600 border-b border-slate-200 mb-1">
+                <div className="px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300 border-b border-slate-200 dark:border-slate-700 mb-1">
                   {tCommon("language")}
                 </div>
                 <button
@@ -160,12 +185,12 @@ export function Navbar() {
                   className={cn(
                     "w-full flex items-center justify-between px-3 py-2 text-sm text-left transition-colors",
                     locale === "en"
-                      ? "bg-teal-50 text-teal-700 font-semibold"
-                      : "text-slate-700 hover:bg-slate-50"
+                      ? "bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 font-semibold"
+                      : "text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800"
                   )}
                 >
                   <span>English</span>
-                  {locale === "en" && <Check className="w-4 h-4 text-teal-600" />}
+                  {locale === "en" && <Check className="w-4 h-4 text-teal-600 dark:text-teal-300" />}
                 </button>
                 <button
                   onClick={() => switchLanguage("kn")}
@@ -174,12 +199,12 @@ export function Navbar() {
                   className={cn(
                     "w-full flex items-center justify-between px-3 py-2 text-sm text-left transition-colors",
                     locale === "kn"
-                      ? "bg-teal-50 text-teal-700 font-semibold"
-                      : "text-slate-700 hover:bg-slate-50"
+                      ? "bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 font-semibold"
+                      : "text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800"
                   )}
                 >
                   <span className="font-kannada">ಕನ್ನಡ</span>
-                  {locale === "kn" && <Check className="w-4 h-4 text-teal-600" />}
+                  {locale === "kn" && <Check className="w-4 h-4 text-teal-600 dark:text-teal-300" />}
                 </button>
               </div>
             )}
@@ -204,8 +229,8 @@ export function Navbar() {
       {/* Mobile Menu Drawer */}
       <div
         className={cn(
-          "md:hidden border-t border-slate-100 overflow-hidden transition-all duration-200 bg-white",
-          mobileOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+          "md:hidden border-t border-slate-200 dark:border-slate-800 overflow-hidden transition-all duration-200 bg-white dark:bg-[#0b192c]",
+          mobileOpen ? "max-h-[420px] opacity-100" : "max-h-0 opacity-0"
         )}
       >
         <div className="container-main py-4 flex flex-col gap-2">
@@ -213,7 +238,7 @@ export function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-slate-700 hover:text-teal-600 py-2 px-3 rounded-lg hover:bg-slate-50 transition-colors"
+              className="text-sm font-medium text-slate-800 dark:text-slate-200 hover:text-teal-700 dark:hover:text-teal-300 py-2 px-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800/70 transition-colors"
               onClick={() => setMobileOpen(false)}
             >
               {link.label}
@@ -221,9 +246,9 @@ export function Navbar() {
           ))}
 
           {/* Mobile Language Selector */}
-          <div className="pt-3 pb-2 border-t border-slate-200 mt-1">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-700 px-3 mb-2 flex items-center gap-1.5">
-              <Globe className="w-3.5 h-3.5 text-teal-700" />
+          <div className="pt-3 pb-2 border-t border-slate-200 dark:border-slate-800 mt-1">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-slate-300 px-3 mb-2 flex items-center gap-1.5">
+              <Globe className="w-3.5 h-3.5 text-teal-700 dark:text-teal-300" />
               {tCommon("language")}
             </p>
             <div className="grid grid-cols-2 gap-2 px-2">
@@ -233,7 +258,7 @@ export function Navbar() {
                   "flex items-center justify-center gap-1.5 text-sm py-2 px-3 rounded-lg border font-medium transition-colors",
                   locale === "en"
                     ? "bg-teal-700 border-teal-700 text-white shadow-sm"
-                    : "bg-slate-50 border-slate-300 text-slate-800 hover:bg-slate-100"
+                    : "bg-slate-50 dark:bg-[#0f1d32] border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
                 )}
               >
                 <span>English</span>
@@ -245,7 +270,7 @@ export function Navbar() {
                   "flex items-center justify-center gap-1.5 text-sm py-2 px-3 rounded-lg border font-medium transition-colors",
                   locale === "kn"
                     ? "bg-teal-700 border-teal-700 text-white shadow-sm"
-                    : "bg-slate-50 border-slate-300 text-slate-800 hover:bg-slate-100"
+                    : "bg-slate-50 dark:bg-[#0f1d32] border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
                 )}
               >
                 <span>ಕನ್ನಡ</span>
@@ -257,16 +282,25 @@ export function Navbar() {
           <div className="pt-2 flex items-center gap-2">
             <button
               type="button"
+              onClick={toggleTheme}
+              aria-label={isDark ? tCommon("switchToLight") : tCommon("switchToDark")}
+              className="flex items-center gap-1.5 text-xs font-bold px-3 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-[#0f1d32] text-slate-800 dark:text-amber-300"
+            >
+              {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+              {isDark ? tCommon("lightMode") : tCommon("darkMode")}
+            </button>
+            <button
+              type="button"
               onClick={toggleLargeText}
               aria-pressed={largeText}
               className={cn(
                 "text-xs font-bold px-3 py-2.5 rounded-lg border transition-colors whitespace-nowrap",
                 largeText
-                  ? "bg-[#0b192c] border-[#0b192c] text-white"
-                  : "bg-slate-50 border-slate-300 text-slate-800"
+                  ? "bg-[#0b192c] dark:bg-teal-600 border-[#0b192c] dark:border-teal-600 text-white"
+                  : "bg-slate-50 dark:bg-[#0f1d32] border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200"
               )}
             >
-              {tCommon("textSizeLabel")}: {largeText ? "A+" : "A"}
+              {largeText ? "A+" : "A / A+"}
             </button>
             <Link
               href="/services"

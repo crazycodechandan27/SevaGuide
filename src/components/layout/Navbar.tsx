@@ -103,16 +103,26 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav Links */}
-        <div className="hidden md:flex items-center gap-1">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="btn-ghost text-sm"
-            >
-              {link.label}
-            </Link>
-          ))}
+        <div className="hidden md:flex items-center gap-2">
+          {navLinks.map((link) => {
+            const isActive =
+              pathname === link.href || pathname.startsWith(`${link.href}/`);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={isActive ? "page" : undefined}
+                className={cn(
+                  "px-3.5 py-1.5 rounded-lg border text-sm transition-all cursor-pointer",
+                  isActive
+                    ? "border-teal-700 dark:border-teal-400 bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-200 font-semibold shadow-xs"
+                    : "border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-slate-200 font-medium hover:border-teal-600 dark:hover:border-teal-400 hover:bg-teal-50/70 dark:hover:bg-teal-950/50 hover:text-teal-800 dark:hover:text-teal-200"
+                )}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
         </div>
 
         {/* Right Actions (Desktop) */}
@@ -234,16 +244,26 @@ export function Navbar() {
         )}
       >
         <div className="container-main py-4 flex flex-col gap-2">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-sm font-medium text-slate-800 dark:text-slate-200 hover:text-teal-700 dark:hover:text-teal-300 py-2 px-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800/70 transition-colors"
-              onClick={() => setMobileOpen(false)}
-            >
-              {link.label}
-            </Link>
-          ))}
+          {navLinks.map((link) => {
+            const isActive =
+              pathname === link.href || pathname.startsWith(`${link.href}/`);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={isActive ? "page" : undefined}
+                className={cn(
+                  "text-sm py-2 px-3 rounded-lg border transition-colors",
+                  isActive
+                    ? "border-teal-700 dark:border-teal-400 bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-200 font-semibold"
+                    : "border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0f1d32] text-slate-800 dark:text-slate-200 font-medium hover:border-teal-600 dark:hover:border-teal-400 hover:text-teal-700 dark:hover:text-teal-300 hover:bg-teal-50/60 dark:hover:bg-slate-800/70"
+                )}
+                onClick={() => setMobileOpen(false)}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
 
           {/* Mobile Language Selector */}
           <div className="pt-3 pb-2 border-t border-slate-200 dark:border-slate-800 mt-1">

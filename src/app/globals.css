@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
   html {
@@ -11,7 +12,7 @@
   }
 
   body {
-    @apply bg-white text-slate-900 antialiased;
+    @apply bg-white text-slate-900 antialiased dark:bg-[#070f1e] dark:text-slate-100 transition-colors duration-200;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans Kannada', 'Nirmala UI', 'Tunga', sans-serif;
   }
 
@@ -74,23 +75,23 @@
   }
 
   .btn-secondary {
-    @apply inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold px-5 py-2.5 rounded-lg border border-slate-300 shadow-xs transition-colors duration-150;
+    @apply inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-slate-800 font-semibold px-5 py-2.5 rounded-lg border border-slate-300 shadow-xs transition-colors duration-150 dark:bg-[#0f1d32] dark:hover:bg-[#162742] dark:text-slate-100 dark:border-slate-600;
   }
 
   .btn-ghost {
-    @apply inline-flex items-center gap-2 text-slate-700 hover:text-slate-950 hover:bg-slate-100 font-medium px-3 py-2 rounded-lg transition-colors duration-150;
+    @apply inline-flex items-center gap-2 text-slate-700 hover:text-slate-950 hover:bg-slate-100 font-medium px-3 py-2 rounded-lg transition-colors duration-150 dark:text-slate-200 dark:hover:text-white dark:hover:bg-slate-800/80;
   }
 
   .card {
-    @apply bg-white rounded-xl border border-slate-300/80 shadow-sm hover:shadow-md transition-shadow duration-200;
+    @apply bg-white rounded-xl border border-slate-300/80 shadow-sm hover:shadow-md transition-shadow duration-200 dark:bg-[#0f1d32] dark:border-slate-700 dark:hover:border-teal-500/60;
   }
 
   .section-heading {
-    @apply text-2xl sm:text-3xl font-bold text-slate-950;
+    @apply text-2xl sm:text-3xl font-bold text-slate-950 dark:text-white;
   }
 
   .section-subheading {
-    @apply text-slate-700 text-lg mt-2;
+    @apply text-slate-700 text-lg mt-2 dark:text-slate-300;
   }
 
   /* Badge base — use as a plain class, not chained with @apply */
@@ -99,6 +100,6 @@
   }
 
   .badge-teal {
-    @apply inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-300;
+    @apply inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-300 dark:bg-teal-950/80 dark:text-teal-300 dark:border-teal-700;
   }
 }

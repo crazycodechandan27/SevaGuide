@@ -15,6 +15,8 @@ import { fetchFeaturedServices } from "@/lib/services-repo";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { DisclaimerBadge } from "@/components/ui/DemoNoticeBanner";
 import { CategoryIcon } from "@/components/ui/CategoryIcon";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
+import { getStaggerDelay } from "@/lib/utils";
 
 const CATEGORY_BG: Record<string, string> = {
   identity: "bg-blue-50 border-blue-100 text-blue-700 hover:bg-blue-100",
@@ -171,30 +173,35 @@ export default async function HomePage({ params }: HomePageProps) {
       {/* ── Life Situations (Goal-Based Discovery) ── */}
       <section className="py-12 bg-[#f8fafc] dark:bg-[#091324] border-b border-slate-200 dark:border-slate-800">
         <div className="container-main">
-          <div className="text-center mb-8">
+          <ScrollReveal className="text-center mb-8">
             <h2 className="section-heading">{tHome("lifeSituationsTitle")}</h2>
             <p className="section-subheading">{tHome("lifeSituationsSub")}</p>
-          </div>
+          </ScrollReveal>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-            {LIFE_SITUATIONS.map((sit) => (
-              <Link
+            {LIFE_SITUATIONS.map((sit, index) => (
+              <ScrollReveal
                 key={sit.id}
-                href={`/services?situation=${sit.id}`}
-                className="group flex flex-col gap-2.5 p-4 rounded-xl bg-white dark:bg-[#0f1d32] border border-slate-300/80 dark:border-slate-700 hover:border-teal-600 dark:hover:border-teal-400 shadow-xs hover:shadow-md transition-all"
+                delay={getStaggerDelay(index, 90)}
+                className="h-full"
               >
-                <span className="w-9 h-9 rounded-lg bg-teal-50 dark:bg-teal-950/70 border border-teal-200 dark:border-teal-700 text-teal-700 dark:text-teal-300 flex items-center justify-center group-hover:bg-teal-700 group-hover:text-white transition-colors">
-                  <CategoryIcon name={sit.icon} className="w-5 h-5" />
-                </span>
-                <div>
-                  <p className="font-semibold text-sm text-slate-950 dark:text-white group-hover:text-teal-800 dark:group-hover:text-teal-300 leading-snug">
-                    {sit.label[currentLocale]}
-                  </p>
-                  <p className="text-xs text-slate-700 dark:text-slate-300 mt-1 leading-relaxed">
-                    {sit.description[currentLocale]}
-                  </p>
-                </div>
-              </Link>
+                <Link
+                  href={`/services?situation=${sit.id}`}
+                  className="group h-full flex flex-col gap-2.5 p-4 rounded-xl bg-white dark:bg-[#0f1d32] border border-slate-300/80 dark:border-slate-700 hover:border-teal-600 dark:hover:border-teal-400 shadow-xs hover:shadow-md transition-all"
+                >
+                  <span className="w-9 h-9 rounded-lg bg-teal-50 dark:bg-teal-950/70 border border-teal-200 dark:border-teal-700 text-teal-700 dark:text-teal-300 flex items-center justify-center group-hover:bg-teal-700 group-hover:text-white transition-colors">
+                    <CategoryIcon name={sit.icon} className="w-5 h-5" />
+                  </span>
+                  <div>
+                    <p className="font-semibold text-sm text-slate-950 dark:text-white group-hover:text-teal-800 dark:group-hover:text-teal-300 leading-snug">
+                      {sit.label[currentLocale]}
+                    </p>
+                    <p className="text-xs text-slate-700 dark:text-slate-300 mt-1 leading-relaxed">
+                      {sit.description[currentLocale]}
+                    </p>
+                  </div>
+                </Link>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -203,13 +210,13 @@ export default async function HomePage({ params }: HomePageProps) {
       {/* ── Service Categories ── */}
       <section className="py-16 bg-white dark:bg-[#070f1e]">
         <div className="container-main">
-          <div className="text-center mb-10">
+          <ScrollReveal className="text-center mb-10">
             <h2 className="section-heading">{tHome("browseCategoryTitle")}</h2>
             <p className="section-subheading">{tHome("browseCategorySub")}</p>
-          </div>
+          </ScrollReveal>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-            {getFeaturedCategories().map((cat) => {
+            {getFeaturedCategories().map((cat, index) => {
               const bgClass =
                 CATEGORY_BG[cat.id] ??
                 "bg-slate-50 border-slate-100 text-slate-700 hover:bg-slate-100";
@@ -219,28 +226,33 @@ export default async function HomePage({ params }: HomePageProps) {
                 currentLocale === "en" ? cat.label.kn : cat.label.en;
 
               return (
-                <Link
+                <ScrollReveal
                   key={cat.id}
-                  href={`/services?category=${cat.id}`}
-                  className={`group flex flex-col items-start gap-3 p-4 sm:p-5 rounded-xl border transition-all duration-150 ${bgClass}`}
+                  delay={getStaggerDelay(index, 85)}
+                  className="h-full"
                 >
-                  <span className={`${iconClass}`}>
-                    <CategoryIcon name={cat.icon} className="w-6 h-6" />
-                  </span>
-                  <div>
-                    <p className="font-semibold text-sm leading-snug">
-                      {primaryLabel}
-                    </p>
-                    <p className="text-xs opacity-90 mt-0.5 hidden sm:block">
-                      {secondaryLabel}
-                    </p>
-                  </div>
-                </Link>
+                  <Link
+                    href={`/services?category=${cat.id}`}
+                    className={`group h-full flex flex-col items-start gap-3 p-4 sm:p-5 rounded-xl border transition-all duration-150 ${bgClass}`}
+                  >
+                    <span className={`${iconClass}`}>
+                      <CategoryIcon name={cat.icon} className="w-6 h-6" />
+                    </span>
+                    <div>
+                      <p className="font-semibold text-sm leading-snug">
+                        {primaryLabel}
+                      </p>
+                      <p className="text-xs opacity-90 mt-0.5 hidden sm:block">
+                        {secondaryLabel}
+                      </p>
+                    </div>
+                  </Link>
+                </ScrollReveal>
               );
             })}
           </div>
 
-          <div className="mt-8 text-center">
+          <ScrollReveal delay={180} className="mt-8 text-center">
             <Link
               href="/services?showCategories=1"
               className="btn-secondary inline-flex items-center gap-2 text-sm"
@@ -249,14 +261,14 @@ export default async function HomePage({ params }: HomePageProps) {
               {tHome("exploreAllCategories", { count: getAllCategories().length })}
               <ArrowRight className="w-4 h-4" />
             </Link>
-          </div>
+          </ScrollReveal>
         </div>
       </section>
 
       {/* ── Featured Services ── */}
       <section className="py-16 bg-slate-50 dark:bg-[#091324] border-y border-slate-200 dark:border-slate-800">
         <div className="container-main">
-          <div className="flex items-end justify-between mb-10">
+          <ScrollReveal className="flex items-end justify-between mb-10">
             <div>
               <h2 className="section-heading">{tHome("featuredTitle")}</h2>
               <p className="section-subheading">{tHome("featuredSub")}</p>
@@ -267,11 +279,17 @@ export default async function HomePage({ params }: HomePageProps) {
             >
               {tCommon("viewAll")} <ArrowRight className="w-4 h-4" />
             </Link>
-          </div>
+          </ScrollReveal>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {featuredServices.map((service) => (
-              <ServiceCard key={service.id} service={service} />
+            {featuredServices.map((service, index) => (
+              <ScrollReveal
+                key={service.id}
+                delay={getStaggerDelay(index, 95)}
+                className="h-full"
+              >
+                <ServiceCard service={service} className="h-full" />
+              </ScrollReveal>
             ))}
           </div>
 
@@ -289,15 +307,16 @@ export default async function HomePage({ params }: HomePageProps) {
       {/* ── How it works ── */}
       <section className="py-16 bg-white dark:bg-[#070f1e]">
         <div className="container-main">
-          <div className="text-center mb-12">
+          <ScrollReveal className="text-center mb-12">
             <h2 className="section-heading">{tHome("howItWorksTitle")}</h2>
             <p className="section-subheading">{tHome("howItWorksSub")}</p>
-          </div>
+          </ScrollReveal>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            {howItWorks.map(({ step, icon: Icon, title, description }) => (
-              <div
+            {howItWorks.map(({ step, icon: Icon, title, description }, index) => (
+              <ScrollReveal
                 key={step}
+                delay={getStaggerDelay(index, 110)}
                 className="flex flex-col items-center text-center gap-4"
               >
                 <div className="relative">
@@ -316,7 +335,7 @@ export default async function HomePage({ params }: HomePageProps) {
                     {description}
                   </p>
                 </div>
-              </div>
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -326,22 +345,27 @@ export default async function HomePage({ params }: HomePageProps) {
       <section className="py-14 bg-[#0b192c]">
         <div className="container-main">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
-              {tHome("trustTitle")}
-            </h2>
-            <p className="text-slate-200 leading-relaxed mb-10">
-              {tHome("trustSub")}
-            </p>
+            <ScrollReveal>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
+                {tHome("trustTitle")}
+              </h2>
+              <p className="text-slate-200 leading-relaxed mb-10">
+                {tHome("trustSub")}
+              </p>
+            </ScrollReveal>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
-              {trustPoints.map(({ icon: Icon, title, desc }) => (
-                <div
+              {trustPoints.map(({ icon: Icon, title, desc }, index) => (
+                <ScrollReveal
                   key={title}
-                  className="flex flex-col gap-3 bg-white/10 border border-white/20 rounded-xl p-5"
+                  delay={getStaggerDelay(index, 100)}
+                  className="h-full"
                 >
-                  <Icon className="w-5 h-5 text-teal-300" />
-                  <h3 className="font-semibold text-white text-sm">{title}</h3>
-                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">{desc}</p>
-                </div>
+                  <div className="h-full flex flex-col gap-3 bg-white/10 border border-white/20 rounded-xl p-5">
+                    <Icon className="w-5 h-5 text-teal-300" />
+                    <h3 className="font-semibold text-white text-sm">{title}</h3>
+                    <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">{desc}</p>
+                  </div>
+                </ScrollReveal>
               ))}
             </div>
           </div>

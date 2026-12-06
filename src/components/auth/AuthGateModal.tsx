@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useState, type FormEvent } from "react";
-import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import {
   ShieldCheck,
   UserCheck,
@@ -228,11 +228,8 @@ export function AuthGateModal() {
         <div className="bg-gradient-to-br from-[#0b192c] via-[#102642] to-teal-900 text-white px-6 py-5">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
             <div className="flex items-center gap-3">
-              <Image
-                src="/logo.png"
-                alt="SevaGuide logo"
-                width={40}
-                height={40}
+              <BrandLogo
+                size={40}
                 priority
                 className="w-10 h-10 rounded-xl shadow-sm ring-1 ring-teal-400/40 shrink-0"
               />

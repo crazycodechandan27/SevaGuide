@@ -36,6 +36,9 @@
     "lightMode": "Light theme",
     "switchToDark": "Switch to dark theme",
     "switchToLight": "Switch to light theme",
+    "viewLogo": "View Logo",
+    "logoPreviewTitle": "SevaGuide Official Mark",
+    "close": "Close",
     "disclaimerDetail": "SevaGuide is an independent guidance platform and is not affiliated with any government department. The content on this page is for informational purposes only. Requirements, eligibility, fees and procedures may change. Always verify current information at the official government portal before applying."
   },
   "nav": {

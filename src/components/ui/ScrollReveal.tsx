@@ -16,8 +16,8 @@ interface ScrollRevealProps {
 
 /**
  * Lightweight IntersectionObserver + GPU-composited CSS fade-up entrance wrapper.
- * Triggers once when entering the viewport, respects prefers-reduced-motion,
- * and falls back safely for print and tall mobile containers.
+ * Re-triggers smoothly every time the element enters the viewport (scrolling down or up)
+ * and resets cleanly once it completely leaves the viewport.
  */
 export function ScrollReveal({
   children,
@@ -45,19 +45,23 @@ export function ScrollReveal({
         ? Math.min(threshold, 0.06)
         : threshold;
 
+    const thresholds =
+      effectiveThreshold > 0 ? [0, effectiveThreshold] : [0];
+
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting || entry.intersectionRatio > 0) {
+          if (!entry.isIntersecting) {
+            // Reset only after the element has completely exited the viewport
+            setVisible(false);
+          } else if (entry.intersectionRatio >= effectiveThreshold) {
             setVisible(true);
-            observer.disconnect();
-            break;
           }
         }
       },
       {
-        threshold: effectiveThreshold,
-        rootMargin: "0px 0px -24px 0px",
+        threshold: thresholds,
+        rootMargin: "0px",
       }
     );
 
@@ -69,7 +73,7 @@ export function ScrollReveal({
     <div
       ref={ref}
       style={{
-        transitionDuration: `${duration}ms`,
+        transitionDuration: visible ? `${duration}ms` : "0ms",
         transitionDelay: visible ? `${delay}ms` : "0ms",
       }}
       className={cn(

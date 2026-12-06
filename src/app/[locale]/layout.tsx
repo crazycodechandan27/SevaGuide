@@ -92,6 +92,14 @@ export default async function LocaleLayout({
                   if (localStorage.getItem('sevaguide-large-text') === '1') {
                     document.documentElement.classList.add('large-text');
                   }
+                  var authMode = localStorage.getItem('sevaguide-auth-mode');
+                  var lastActive = Number(localStorage.getItem('sevaguide-last-active') || '0');
+                  var maxIdleMs = 18 * 24 * 60 * 60 * 1000;
+                  if (!authMode || !lastActive || (Date.now() - lastActive > maxIdleMs)) {
+                    document.documentElement.classList.add('auth-locked');
+                  } else {
+                    document.documentElement.classList.remove('auth-locked');
+                  }
                 } catch (e) {}
               })();
             `,

@@ -79,13 +79,17 @@ export async function POST(req: NextRequest) {
       { status: 201 }
     );
 
-    attachSessionCookie(res, {
-      mode: "user",
-      userId: created.id,
-      displayName: created.displayName,
-      issuedAt: now.getTime(),
-      lastActiveAt: now.getTime(),
-    });
+    attachSessionCookie(
+      res,
+      {
+        mode: "user",
+        userId: created.id,
+        displayName: created.displayName,
+        issuedAt: now.getTime(),
+        lastActiveAt: now.getTime(),
+      },
+      req
+    );
 
     return res;
   } catch (err) {

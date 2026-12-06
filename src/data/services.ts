@@ -134,6 +134,22 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Supporting documents on Nadakacheri must be uploaded in PDF format under 2 MB.",
+        kn: "ನಾಡಕಚೇರಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಪ್‌ಲೋಡ್ ಮಾಡುವ PDF ದಾಖಲೆಗಳು 2 MB ಒಳಗಿರಬೇಕು.",
+      },
+      {
+        en: "Select the exact purpose (e.g. Education / Scholarship / Welfare) carefully—it cannot be changed after approval.",
+        kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಉದ್ದೇಶವನ್ನು (ಶಿಕ್ಷಣ / ವಿದ್ಯಾರ್ಥಿವೇತನ / ಯೋಜನೆ) ಸರಿಯಾಗಿ ಆಯ್ಕೆಮಾಡಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Atalji Janasnehi Kendra (Nadakacheri), Grama One, Karnataka One, or Bangalore One.",
+        kn: "ಅಟಲ್ ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ (ನಾಡಕಚೇರಿ), ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್ ಅಥವಾ ಬೆಂಗಳೂರು ಒನ್.",
+      },
+    },
     officialPortalUrl: "https://nadakacheri.karnataka.gov.in",
     officialPortalName: {
       en: "Nadakacheri (AJSK) Portal",
@@ -270,6 +286,22 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Supporting documents on Nadakacheri must be uploaded in PDF format under 2 MB.",
+        kn: "ನಾಡಕಚೇರಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಪ್‌ಲೋಡ್ ಮಾಡುವ PDF ದಾಖಲೆಗಳು 2 MB ಒಳಗಿರಬೇಕು.",
+      },
+      {
+        en: "Select the exact purpose (e.g. Education / Scholarship / Welfare) carefully—it cannot be changed after approval.",
+        kn: "ಅರ್ಜಿ ಸಲ್ಲಿಸುವಾಗ ಉದ್ದೇಶವನ್ನು (ಶಿಕ್ಷಣ / ವಿದ್ಯಾರ್ಥಿವೇತನ / ಯೋಜನೆ) ಸರಿಯಾಗಿ ಆಯ್ಕೆಮಾಡಿ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Atalji Janasnehi Kendra (Nadakacheri), Grama One, Karnataka One, or Bangalore One.",
+        kn: "ಅಟಲ್ ಜಿ ಜನಸ್ನೇಹಿ ಕೇಂದ್ರ (ನಾಡಕಚೇರಿ), ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್ ಅಥವಾ ಬೆಂಗಳೂರು ಒನ್.",
+      },
+    },
     officialPortalUrl: "https://nadakacheri.karnataka.gov.in",
     officialPortalName: {
       en: "Nadakacheri (AJSK) Portal",
@@ -1284,6 +1316,23 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Only one domestic electricity meter per household/family is eligible.",
+        kn: "ಒಂದು ಕುಟುಂಬಕ್ಕೆ ಕೇವಲ ಒಂದು ಗೃಹ ವಿದ್ಯುತ್ ಮೀಟರ್‌ಗೆ ಮಾತ್ರ ಅವಕಾಶವಿದೆ.",
+      },
+      {
+        en: "Your Aadhaar must be linked with the electricity Account ID (check your latest ESCOM bill for the exact Account ID).",
+        kn: "ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ನಿಮ್ಮ ವಿದ್ಯುತ್ ಖಾತೆ ಸಂಖ್ಯೆಗೆ (Account ID) ಜೋಡಣೆ ಮಾಡುವುದು ಕಡ್ಡಾಯ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Grama One, Karnataka One, Bangalore One, or local ESCOM subdivision office.",
+        kn: "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಸ್ಥಳೀಯ ವಿದ್ಯುತ್ (ESCOM) ಕಚೇರಿ.",
+      },
+      helpline: "1912 (ESCOM Helpline)",
+    },
     officialPortalUrl: "https://sevasindhugs.karnataka.gov.in",
     officialPortalName: {
       en: "Seva Sindhu Guarantee Portal",
@@ -1409,6 +1458,23 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Your bank account must be Aadhaar-seeded (NPCI mapped) or monthly ₹2,000 DBT transfers will fail.",
+        kn: "ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಆಧಾರ್ (NPCI) ಜೋಡಣೆಯಾಗಿರದಿದ್ದರೆ ಪ್ರತಿ ತಿಂಗಳ ₹2,000 ಹಣ ಜಮೆಯಾಗುವುದಿಲ್ಲ.",
+      },
+      {
+        en: "Households where the woman or her husband files Income Tax or GST returns are not eligible.",
+        kn: "ಕುಟುಂಬದಲ್ಲಿ ಆದಾಯ ತೆರಿಗೆ (IT) ಅಥವಾ ಜಿಎಸ್‌ಟಿ (GST) ಪಾವತಿಸುವವರಿದ್ದರೆ ಅರ್ಜಿ ತಿರಸ್ಕೃತವಾಗುತ್ತದೆ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Grama One, Karnataka One, Bengaluru One, or Bapuji Seva Kendra (free of cost).",
+        kn: "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರ (ಉಚಿತ ಸೇವೆ).",
+      },
+      helpline: "1902",
+    },
     officialPortalUrl: "https://sevasindhugs.karnataka.gov.in",
     officialPortalName: {
       en: "Seva Sindhu Guarantee Portal",
@@ -1534,6 +1600,19 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "All family members on the ration card must have completed Aadhaar e-KYC, or their grain share can be paused.",
+        kn: "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿರುವ ಎಲ್ಲಾ ಸದಸ್ಯರ ಆಧಾರ್ e-KYC ಪೂರ್ಣಗೊಂಡಿರದಿದ್ದರೆ ಧಾನ್ಯ ವಿತರಣೆ ನಿಲ್ಲಬಹುದು.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Nearest Fair Price (Ration) Shop, Grama One, or Taluk Food Office.",
+        kn: "ಹತ್ತಿರದ ನ್ಯಾಯಬೆಲೆ (ರೇಷನ್) ಅಂಗಡಿ, ಗ್ರಾಮ ಒನ್ ಅಥವಾ ತಾಲೂಕು ಆಹಾರ ಕಚೇರಿ.",
+      },
+      helpline: "1967 / 1800-425-9339",
+    },
     officialPortalUrl: "https://ahara.karnataka.gov.in",
     officialPortalName: {
       en: "Ahara Karnataka Portal",
@@ -1659,6 +1738,23 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Only one domestic electricity meter per household/family is eligible.",
+        kn: "ಒಂದು ಕುಟುಂಬಕ್ಕೆ ಕೇವಲ ಒಂದು ಗೃಹ ವಿದ್ಯುತ್ ಮೀಟರ್‌ಗೆ ಮಾತ್ರ ಅವಕಾಶವಿದೆ.",
+      },
+      {
+        en: "Your Aadhaar must be linked with the electricity Account ID (check your latest ESCOM bill for the exact Account ID).",
+        kn: "ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ನಿಮ್ಮ ವಿದ್ಯುತ್ ಖಾತೆ ಸಂಖ್ಯೆಗೆ (Account ID) ಜೋಡಣೆ ಮಾಡುವುದು ಕಡ್ಡಾಯ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Grama One, Karnataka One, Bangalore One, or local ESCOM subdivision office.",
+        kn: "ಗ್ರಾಮ ಒನ್, ಕರ್ನಾಟಕ ಒನ್, ಬೆಂಗಳೂರು ಒನ್ ಅಥವಾ ಸ್ಥಳೀಯ ವಿದ್ಯುತ್ (ESCOM) ಕಚೇರಿ.",
+      },
+      helpline: "1912 (ESCOM Helpline)",
+    },
     officialPortalUrl: "https://sevasindhugs.karnataka.gov.in",
     officialPortalName: {
       en: "Seva Sindhu Guarantee Portal",
@@ -1889,6 +1985,22 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Applicants aged 40 years or above must upload Form 1A signed by a registered doctor.",
+        kn: "40 ವರ್ಷ ಮತ್ತು ಅದಕ್ಕಿಂತ ಮೇಲ್ಪಟ್ಟ ಅರ್ಜಿದಾರರು ನೋಂದಾಯಿತ ವೈದ್ಯರಿಂದ ಸಹಿ ಮಾಡಿದ Form 1A ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು ಕಡ್ಡಾಯ.",
+      },
+      {
+        en: "You must wait at least 30 days after receiving your Learner's Licence (LL) before booking the permanent DL driving test.",
+        kn: "ಕಲಿಕಾ ಪರವಾನಗಿ (LL) ಪಡೆದ ಕನಿಷ್ಠ 30 ದಿನಗಳ ನಂತರವೇ ಕಾಯಂ ಚಾಲನಾ ಪರವಾನಗಿ (DL) ಪರೀಕ್ಷೆಗೆ ಸ್ಲಾಟ್ ಬುಕ್ ಮಾಡಲು ಸಾಧ್ಯ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Designated Regional Transport Office (RTO) for practical driving test.",
+        kn: "ಪ್ರಾಯೋಗಿಕ ಚಾಲನಾ ಪರೀಕ್ಷೆಗಾಗಿ ನಿಮ್ಮ ವ್ಯಾಪ್ತಿಯ ಪ್ರಾದೇಶಿಕ ಸಾರಿಗೆ ಕಚೇರಿ (RTO).",
+      },
+    },
     officialPortalUrl: "https://sarathi.parivahan.gov.in",
     officialPortalName: {
       en: "Parivahan Sarathi Portal",
@@ -2004,6 +2116,18 @@ export const SERVICES: GovernmentService[] = [
         },
       },
     ],
+    beforeYouApply: [
+      {
+        en: "Only properties with valid DC conversion and approved layout within Gram Panchayat limits qualify for Form 9.",
+        kn: "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಮಾನ್ಯ ಭೂ ಪರಿವರ್ತನೆ (DC Conversion) ಮತ್ತು ಅನುಮೋದಿತ ಲೇಔಟ್ ಹೊಂದಿರುವ ಆಸ್ತಿಗಳಿಗೆ ಮಾತ್ರ ನಮೂನೆ 9 ದೊರೆಯುತ್ತದೆ.",
+      },
+    ],
+    accessInfo: {
+      offlineCenters: {
+        en: "Local Gram Panchayat Office (PDO) or Bapuji Seva Kendra.",
+        kn: "ಸ್ಥಳೀಯ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಕಚೇರಿ (PDO) ಅಥವಾ ಬಾಪೂಜಿ ಸೇವಾ ಕೇಂದ್ರ.",
+      },
+    },
     officialPortalUrl: "https://eswathu.karnataka.gov.in",
     officialPortalName: {
       en: "e-Swathu RDPR Portal",

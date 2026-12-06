@@ -68,25 +68,25 @@ export function ServiceCard({ service, variant = "default", className }: Service
 
       {/* Content */}
       <div className="flex-1">
-        <h3 className="font-semibold text-slate-950 text-base leading-snug group-hover:text-teal-800 transition-colors">
+        <h3 className="font-semibold text-slate-950 dark:text-white text-base leading-snug group-hover:text-teal-800 dark:group-hover:text-teal-300 transition-colors">
           {primaryTitle}
         </h3>
         {secondaryTitle && (
-          <p className="text-xs font-medium text-slate-600 mt-0.5">{secondaryTitle}</p>
+          <p className="text-xs font-medium text-slate-600 dark:text-slate-300 mt-0.5">{secondaryTitle}</p>
         )}
         {variant === "default" && (
-          <p className="text-sm text-slate-700 mt-2.5 line-clamp-3 leading-relaxed">
+          <p className="text-sm text-slate-700 dark:text-slate-200 mt-2.5 line-clamp-3 leading-relaxed">
             {service.shortDescription[locale]}
           </p>
         )}
       </div>
 
       {/* Footer */}
-      <div className="flex items-center justify-between pt-2 border-t border-slate-200">
-        <span className="text-xs font-medium text-slate-600">
+      <div className="flex items-center justify-between pt-2 border-t border-slate-200 dark:border-slate-700">
+        <span className="text-xs font-medium text-slate-600 dark:text-slate-300">
           {t("documentsCount", { count: service.documents.length })}
         </span>
-        <span className="text-xs font-semibold text-teal-700 flex items-center gap-1 group-hover:gap-2 transition-all">
+        <span className="text-xs font-semibold text-teal-700 dark:text-teal-300 flex items-center gap-1 group-hover:gap-2 transition-all">
           {t("viewDetails")}
           <ArrowRight className="w-3.5 h-3.5" />
         </span>

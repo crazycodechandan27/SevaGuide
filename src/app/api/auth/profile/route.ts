@@ -51,10 +51,14 @@ export async function PATCH(req: NextRequest) {
       user: toPublicAuthUser(updated),
     });
 
-    attachSessionCookie(res, {
-      ...session,
-      lastActiveAt: now.getTime(),
-    });
+    attachSessionCookie(
+      res,
+      {
+        ...session,
+        lastActiveAt: now.getTime(),
+      },
+      req
+    );
 
     return res;
   } catch (err) {

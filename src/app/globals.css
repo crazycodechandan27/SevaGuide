@@ -99,6 +99,144 @@
     transform: none !important;
     transition: none !important;
   }
+
+  .splash-aura,
+  .splash-ring,
+  .splash-logo,
+  .splash-sweep,
+  .splash-char,
+  .splash-divider,
+  .splash-tagline {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Pre-hydration curtain shown strictly before first-visit SplashScreen mounts */
+html.splash-pending::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 119;
+  background: #0b192c;
+  pointer-events: none;
+}
+
+@keyframes splash-aura-pulse {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splash-ring-draw {
+  0% {
+    opacity: 0;
+    transform: scale(0.84);
+  }
+  65% {
+    opacity: 0.7;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+}
+
+@keyframes splash-logo-enter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes splash-light-sweep {
+  0% {
+    transform: translate3d(-120%, 0, 0) rotate(22deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(340%, 0, 0) rotate(22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes splash-char-reveal {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes splash-divider-grow {
+  0% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes splash-tagline-enter {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.splash-aura {
+  animation: splash-aura-pulse 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.splash-ring {
+  animation: splash-ring-draw 950ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+
+.splash-logo {
+  animation: splash-logo-enter 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.splash-sweep {
+  animation: splash-light-sweep 920ms cubic-bezier(0.25, 1, 0.5, 1) 420ms both;
+}
+
+.splash-char {
+  opacity: 0;
+  animation: splash-char-reveal 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.splash-divider {
+  opacity: 0;
+  transform-origin: center;
+  animation: splash-divider-grow 520ms cubic-bezier(0.22, 1, 0.36, 1) 880ms both;
+}
+
+.splash-tagline {
+  opacity: 0;
+  animation: splash-tagline-enter 520ms cubic-bezier(0.22, 1, 0.36, 1) 980ms both;
 }
 
 @layer components {

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Menu, X, Globe, ChevronDown, Check, Sun, Moon, Sparkles } from "lucide-react";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
@@ -99,9 +100,14 @@ export function Navbar() {
           className="flex items-center gap-2.5 group"
           aria-label={`${tCommon("appName")} Home`}
         >
-          <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-[#0b192c] to-teal-700 dark:from-teal-600 dark:to-teal-500 text-white font-bold text-sm shadow-sm">
-            SG
-          </span>
+          <Image
+            src="/logo.png"
+            alt={`${tCommon("appName")} logo`}
+            width={38}
+            height={38}
+            priority
+            className="w-9 h-9 rounded-xl shadow-sm ring-1 ring-slate-200 dark:ring-teal-500/35 shrink-0"
+          />
           <span className="font-bold text-slate-950 dark:text-white text-lg leading-none tracking-tight">
             Seva<span className="text-teal-700 dark:text-teal-300">Guide</span>
           </span>

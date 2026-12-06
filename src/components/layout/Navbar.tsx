@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { Menu, X, Globe, ChevronDown, Check, Sun, Moon, Sparkles } from "lucide-react";
 import { Link, usePathname, useRouter } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
@@ -100,11 +100,8 @@ export function Navbar() {
           className="flex items-center gap-2.5 group"
           aria-label={`${tCommon("appName")} Home`}
         >
-          <Image
-            src="/logo.png"
-            alt={`${tCommon("appName")} logo`}
-            width={38}
-            height={38}
+          <BrandLogo
+            size={38}
             priority
             className="w-9 h-9 rounded-xl shadow-sm ring-1 ring-slate-200 dark:ring-teal-500/35 shrink-0"
           />

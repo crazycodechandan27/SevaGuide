@@ -102,11 +102,19 @@ export default async function ServiceDetailPage({
             <div className="bg-white rounded-xl border border-slate-300/80 shadow-sm p-6">
               <div className="flex items-start justify-between gap-4 flex-wrap">
                 <div>
-                  {category && (
-                    <span className="badge badge-teal mb-3">
-                      {category.label[currentLocale]}
-                    </span>
-                  )}
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
+                    {category && (
+                      <span className="badge badge-teal">
+                        {category.label[currentLocale]}
+                      </span>
+                    )}
+                    {service.isVerified && (
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-800 bg-emerald-50 border border-emerald-300 px-2.5 py-1 rounded-full">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700" />
+                        {tCommon("verifiedBadge")}
+                      </span>
+                    )}
+                  </div>
                   <h1 className="text-2xl sm:text-3xl font-bold text-slate-950 leading-tight">
                     {primaryTitle}
                   </h1>
@@ -120,7 +128,9 @@ export default async function ServiceDetailPage({
               <p className="mt-4 text-slate-800 leading-relaxed">
                 {service.fullDescription[currentLocale]}
               </p>
-              <DemoNoticeBanner variant="compact" className="mt-5" />
+              {!service.isVerified && (
+                <DemoNoticeBanner variant="compact" className="mt-5" />
+              )}
             </div>
 
             {/* Eligibility */}

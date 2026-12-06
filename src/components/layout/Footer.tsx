@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { BrandLogo } from "@/components/ui/BrandLogo";
 import { ExternalLink, AlertTriangle } from "lucide-react";
 import { Link } from "@/i18n/routing";
 
@@ -65,11 +65,8 @@ export function Footer() {
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1">
             <Link href="/" className="inline-flex items-center gap-2.5 mb-4">
-              <Image
-                src="/logo.png"
-                alt="SevaGuide logo"
-                width={36}
-                height={36}
+              <BrandLogo
+                size={36}
                 className="w-9 h-9 rounded-xl shadow-sm ring-1 ring-teal-500/35 shrink-0"
               />
               <span className="font-bold text-white text-base">

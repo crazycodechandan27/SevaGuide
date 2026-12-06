@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [langDropdownOpen, setLangDropdownOpen] = useState(false);
+  const [largeText, setLargeText] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const tCommon = useTranslations("common");
@@ -17,6 +18,27 @@ export function Navbar() {
 
   const router = useRouter();
   const pathname = usePathname();
+
+  // Restore saved text size preference
+  useEffect(() => {
+    const saved = window.localStorage.getItem("sevaguide-large-text") === "1";
+    if (saved) {
+      setLargeText(true);
+      document.documentElement.classList.add("large-text");
+    }
+  }, []);
+
+  const toggleLargeText = () => {
+    const next = !largeText;
+    setLargeText(next);
+    if (next) {
+      document.documentElement.classList.add("large-text");
+      window.localStorage.setItem("sevaguide-large-text", "1");
+    } else {
+      document.documentElement.classList.remove("large-text");
+      window.localStorage.setItem("sevaguide-large-text", "0");
+    }
+  };
 
   // Close dropdown on click outside
   useEffect(() => {
@@ -80,7 +102,24 @@ export function Navbar() {
         </div>
 
         {/* Right Actions (Desktop) */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden md:flex items-center gap-2.5">
+          {/* Elder-friendly Text Size Toggle */}
+          <button
+            type="button"
+            onClick={toggleLargeText}
+            aria-pressed={largeText}
+            aria-label={largeText ? tCommon("normalText") : tCommon("largerText")}
+            title={largeText ? tCommon("normalText") : tCommon("largerText")}
+            className={cn(
+              "text-xs font-bold px-2.5 py-1.5 rounded-lg border transition-all",
+              largeText
+                ? "bg-[#0b192c] text-white border-[#0b192c]"
+                : "bg-white text-slate-800 border-slate-300 hover:bg-slate-50"
+            )}
+          >
+            {largeText ? "A+" : "A / A+"}
+          </button>
+
           {/* Language Selector Dropdown */}
           <div className="relative" ref={dropdownRef}>
             <button
@@ -215,10 +254,23 @@ export function Navbar() {
             </div>
           </div>
 
-          <div className="pt-2">
+          <div className="pt-2 flex items-center gap-2">
+            <button
+              type="button"
+              onClick={toggleLargeText}
+              aria-pressed={largeText}
+              className={cn(
+                "text-xs font-bold px-3 py-2.5 rounded-lg border transition-colors whitespace-nowrap",
+                largeText
+                  ? "bg-[#0b192c] border-[#0b192c] text-white"
+                  : "bg-slate-50 border-slate-300 text-slate-800"
+              )}
+            >
+              {tCommon("textSizeLabel")}: {largeText ? "A+" : "A"}
+            </button>
             <Link
               href="/services"
-              className="btn-primary text-sm w-full justify-center"
+              className="btn-primary text-sm flex-1 justify-center"
               onClick={() => setMobileOpen(false)}
             >
               {tCommon("browseServices")}

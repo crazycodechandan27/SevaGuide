@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { getAllCategories, getFeaturedCategories } from "@/data/categories";
+import { LIFE_SITUATIONS } from "@/data/life-situations";
 import { fetchFeaturedServices } from "@/lib/services-repo";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { DisclaimerBadge } from "@/components/ui/DemoNoticeBanner";
@@ -163,6 +164,38 @@ export default async function HomePage({ params }: HomePageProps) {
                 </span>
               ))}
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Life Situations (Goal-Based Discovery) ── */}
+      <section className="py-12 bg-[#f8fafc] border-b border-slate-200">
+        <div className="container-main">
+          <div className="text-center mb-8">
+            <h2 className="section-heading">{tHome("lifeSituationsTitle")}</h2>
+            <p className="section-subheading">{tHome("lifeSituationsSub")}</p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            {LIFE_SITUATIONS.map((sit) => (
+              <Link
+                key={sit.id}
+                href={`/services?situation=${sit.id}`}
+                className="group flex flex-col gap-2.5 p-4 rounded-xl bg-white border border-slate-300/80 hover:border-teal-600 shadow-xs hover:shadow-md transition-all"
+              >
+                <span className="w-9 h-9 rounded-lg bg-teal-50 border border-teal-200 text-teal-700 flex items-center justify-center group-hover:bg-teal-700 group-hover:text-white transition-colors">
+                  <CategoryIcon name={sit.icon} className="w-5 h-5" />
+                </span>
+                <div>
+                  <p className="font-semibold text-sm text-slate-950 group-hover:text-teal-800 leading-snug">
+                    {sit.label[currentLocale]}
+                  </p>
+                  <p className="text-xs text-slate-700 mt-1 leading-relaxed">
+                    {sit.description[currentLocale]}
+                  </p>
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

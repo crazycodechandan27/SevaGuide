@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { ArrowRight, FileText } from "lucide-react";
+import { ArrowRight, FileText, CheckCircle2 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import type { GovernmentService } from "@/types/service";
 import { CATEGORIES } from "@/data/categories";
@@ -14,14 +14,20 @@ interface ServiceCardProps {
 }
 
 const CATEGORY_COLORS: Record<string, string> = {
-  identity: "bg-blue-50 text-blue-700 border-blue-200",
-  "land-revenue": "bg-amber-50 text-amber-700 border-amber-200",
-  "social-welfare": "bg-rose-50 text-rose-700 border-rose-200",
-  education: "bg-violet-50 text-violet-700 border-violet-200",
-  health: "bg-green-50 text-green-700 border-green-200",
-  business: "bg-orange-50 text-orange-700 border-orange-200",
-  utilities: "bg-cyan-50 text-cyan-700 border-cyan-200",
-  agriculture: "bg-lime-50 text-lime-700 border-lime-200",
+  identity: "bg-blue-50 text-blue-800 border-blue-200",
+  "land-revenue": "bg-amber-50 text-amber-800 border-amber-200",
+  "social-welfare": "bg-rose-50 text-rose-800 border-rose-200",
+  education: "bg-violet-50 text-violet-800 border-violet-200",
+  health: "bg-green-50 text-green-800 border-green-200",
+  business: "bg-orange-50 text-orange-800 border-orange-200",
+  utilities: "bg-cyan-50 text-cyan-800 border-cyan-200",
+  agriculture: "bg-lime-50 text-lime-800 border-lime-200",
+  energy: "bg-amber-50 text-amber-800 border-amber-200",
+  "women-child": "bg-rose-50 text-rose-800 border-rose-200",
+  "food-civil-supplies": "bg-amber-50 text-amber-800 border-amber-200",
+  transport: "bg-indigo-50 text-indigo-800 border-indigo-200",
+  rdpr: "bg-emerald-50 text-emerald-800 border-emerald-200",
+  "industries-commerce": "bg-indigo-50 text-indigo-800 border-indigo-200",
 };
 
 export function ServiceCard({ service, variant = "default", className }: ServiceCardProps) {
@@ -42,12 +48,22 @@ export function ServiceCard({ service, variant = "default", className }: Service
         className
       )}
     >
-      {/* Category badge */}
+      {/* Category badge + verified indicator */}
       <div className="flex items-start justify-between gap-2">
         <span className={cn("badge border text-xs", colorClass)}>
           {category ? category.label[locale] : service.category}
         </span>
-        <FileText className="w-4 h-4 text-slate-500 group-hover:text-teal-700 transition-colors flex-shrink-0" />
+        {service.isVerified ? (
+          <span
+            className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full flex-shrink-0"
+            title={t("verifiedBadge")}
+          >
+            <CheckCircle2 className="w-3 h-3 text-emerald-700" />
+            {t("verifiedBadge")}
+          </span>
+        ) : (
+          <FileText className="w-4 h-4 text-slate-500 group-hover:text-teal-700 transition-colors flex-shrink-0" />
+        )}
       </div>
 
       {/* Content */}

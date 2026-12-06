@@ -208,35 +208,35 @@ html.splash-pending::before {
 }
 
 .splash-aura {
-  animation: splash-aura-pulse 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: splash-aura-pulse 1100ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .splash-ring {
-  animation: splash-ring-draw 950ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+  animation: splash-ring-draw 1200ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
 }
 
 .splash-logo {
-  animation: splash-logo-enter 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: splash-logo-enter 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .splash-sweep {
-  animation: splash-light-sweep 920ms cubic-bezier(0.25, 1, 0.5, 1) 420ms both;
+  animation: splash-light-sweep 1150ms cubic-bezier(0.25, 1, 0.5, 1) 560ms both;
 }
 
 .splash-char {
   opacity: 0;
-  animation: splash-char-reveal 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: splash-char-reveal 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .splash-divider {
   opacity: 0;
   transform-origin: center;
-  animation: splash-divider-grow 520ms cubic-bezier(0.22, 1, 0.36, 1) 880ms both;
+  animation: splash-divider-grow 620ms cubic-bezier(0.22, 1, 0.36, 1) 1420ms both;
 }
 
 .splash-tagline {
   opacity: 0;
-  animation: splash-tagline-enter 520ms cubic-bezier(0.22, 1, 0.36, 1) 980ms both;
+  animation: splash-tagline-enter 600ms cubic-bezier(0.22, 1, 0.36, 1) 1620ms both;
 }
 
 @layer components {

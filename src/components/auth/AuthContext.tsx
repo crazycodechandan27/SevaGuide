@@ -5,6 +5,7 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useLayoutEffect,
   useState,
   type ReactNode,
 } from "react";
@@ -46,6 +47,7 @@ function markClientActive(mode: "guest" | "user") {
   try {
     window.localStorage.setItem(LAST_ACTIVE_STORAGE_KEY, String(Date.now()));
     window.localStorage.setItem(AUTH_MODE_STORAGE_KEY, mode);
+    document.documentElement.classList.remove("auth-locked");
   } catch {
     // Ignore storage quota errors
   }
@@ -55,6 +57,7 @@ function clearClientActive() {
   try {
     window.localStorage.removeItem(LAST_ACTIVE_STORAGE_KEY);
     window.localStorage.removeItem(AUTH_MODE_STORAGE_KEY);
+    document.documentElement.classList.add("auth-locked");
   } catch {
     // Ignore
   }
@@ -101,6 +104,29 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     } catch {
       setUser(null);
       setStatus("unauthenticated");
+    }
+  }, []);
+
+  // Synchronously reveal the auth gate before paint when local storage shows no active session,
+  // preventing any home-screen flash on initial load or locale switches inside the login modal.
+  useLayoutEffect(() => {
+    try {
+      const savedMode = window.localStorage.getItem(AUTH_MODE_STORAGE_KEY);
+      const savedTs = Number(
+        window.localStorage.getItem(LAST_ACTIVE_STORAGE_KEY) || "0"
+      );
+      const expired =
+        !savedTs ||
+        !Number.isFinite(savedTs) ||
+        Date.now() - savedTs > INACTIVITY_TIMEOUT_MS;
+      if (!savedMode || expired) {
+        document.documentElement.classList.add("auth-locked");
+        setStatus("unauthenticated");
+      } else {
+        document.documentElement.classList.remove("auth-locked");
+      }
+    } catch {
+      // Ignore storage access errors
     }
   }, []);
 

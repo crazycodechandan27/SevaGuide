@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useState, type FormEvent } from "react";
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import {
   ShieldCheck,
@@ -226,10 +227,15 @@ export function AuthGateModal() {
         {/* Header */}
         <div className="bg-gradient-to-br from-[#0b192c] via-[#102642] to-teal-900 text-white px-6 py-5">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
-            <div className="flex items-center gap-2.5">
-              <span className="flex items-center justify-center w-8 h-8 rounded-lg bg-teal-500/20 border border-teal-400/40 text-teal-200 font-bold text-sm">
-                SG
-              </span>
+            <div className="flex items-center gap-3">
+              <Image
+                src="/logo.png"
+                alt="SevaGuide logo"
+                width={40}
+                height={40}
+                priority
+                className="w-10 h-10 rounded-xl shadow-sm ring-1 ring-teal-400/40 shrink-0"
+              />
               <h2 className="text-lg font-bold tracking-tight">
                 {t("welcomeTitle")}
               </h2>

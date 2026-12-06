@@ -4,7 +4,6 @@ import { useState, useEffect, useCallback } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { Search, X, SlidersHorizontal, LayoutGrid, ArrowRight } from "lucide-react";
-import { useRouter, usePathname } from "@/i18n/routing";
 import { SERVICES } from "@/data/services";
 import {
   getAllCategories,
@@ -57,8 +56,6 @@ function filterServiceList(
 export function ServicesClient({
   initialServices = SERVICES,
 }: ServicesClientProps) {
-  const router = useRouter();
-  const pathname = usePathname();
   const searchParams = useSearchParams();
   const locale = useLocale() as "en" | "kn";
   const t = useTranslations("services");
@@ -99,15 +96,21 @@ export function ServicesClient({
     applyFilters(query, activeCategory);
   }, [query, activeCategory, applyFilters]);
 
-  // Sync URL on filter change, preserving locale
+  // Sync URL query params instantaneously without triggering Next.js router navigation
   useEffect(() => {
+    if (typeof window === "undefined") return;
     const params = new URLSearchParams();
     if (query) params.set("q", query);
     if (activeCategory !== "all") params.set("category", activeCategory);
     const qs = params.toString();
-    const target = qs ? `${pathname}?${qs}` : pathname;
-    router.replace(target, { scroll: false });
-  }, [query, activeCategory, pathname, router]);
+    const target = qs
+      ? `${window.location.pathname}?${qs}`
+      : window.location.pathname;
+    const current = `${window.location.pathname}${window.location.search}`;
+    if (target !== current) {
+      window.history.replaceState(null, "", target);
+    }
+  }, [query, activeCategory]);
 
   const clearSearch = () => {
     setQuery("");

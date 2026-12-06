@@ -78,13 +78,17 @@ export async function POST(req: NextRequest) {
       user: toPublicAuthUser(updated),
     });
 
-    attachSessionCookie(res, {
-      mode: "user",
-      userId: updated.id,
-      displayName: updated.displayName,
-      issuedAt: now.getTime(),
-      lastActiveAt: now.getTime(),
-    });
+    attachSessionCookie(
+      res,
+      {
+        mode: "user",
+        userId: updated.id,
+        displayName: updated.displayName,
+        issuedAt: now.getTime(),
+        lastActiveAt: now.getTime(),
+      },
+      req
+    );
 
     return res;
   } catch (err) {

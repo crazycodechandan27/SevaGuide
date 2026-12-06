@@ -13,6 +13,8 @@ import { Link } from "@/i18n/routing";
 import { useAuth } from "@/components/auth/AuthContext";
 import { matchServicesForProfile } from "@/lib/eligibility-matcher";
 import { ServiceCard } from "@/components/services/ServiceCard";
+import { ScrollReveal } from "@/components/ui/ScrollReveal";
+import { getStaggerDelay } from "@/lib/utils";
 import type { GovernmentService } from "@/types/service";
 
 interface ForYouClientProps {
@@ -212,30 +214,36 @@ export function ForYouClient({ services }: ForYouClientProps) {
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-              {matches.map(({ service, matchReasons }) => {
+              {matches.map(({ service, matchReasons }, index) => {
                 const reasons = matchReasons[locale];
                 return (
-                  <div key={service.id} className="flex flex-col gap-2">
-                    <ServiceCard service={service} />
-                    {reasons.length > 0 && (
-                      <div className="rounded-lg border border-teal-200 dark:border-teal-800/70 bg-teal-50/70 dark:bg-teal-950/30 px-3 py-2">
-                        <p className="text-[11px] font-semibold text-teal-800 dark:text-teal-300 mb-1">
-                          {t("whyItMatches")}
-                        </p>
-                        <ul className="space-y-1">
-                          {reasons.map((r) => (
-                            <li
-                              key={r}
-                              className="flex items-start gap-1.5 text-xs text-teal-900 dark:text-teal-100"
-                            >
-                              <CheckCircle2 className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0 mt-0.5" />
-                              <span>{r}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    )}
-                  </div>
+                  <ScrollReveal
+                    key={service.id}
+                    delay={getStaggerDelay(index % 3, 90)}
+                    className="h-full"
+                  >
+                    <div className="h-full flex flex-col gap-2">
+                      <ServiceCard service={service} className="flex-1" />
+                      {reasons.length > 0 && (
+                        <div className="rounded-lg border border-teal-200 dark:border-teal-800/70 bg-teal-50/70 dark:bg-teal-950/30 px-3 py-2">
+                          <p className="text-[11px] font-semibold text-teal-800 dark:text-teal-300 mb-1">
+                            {t("whyItMatches")}
+                          </p>
+                          <ul className="space-y-1">
+                            {reasons.map((r) => (
+                              <li
+                                key={r}
+                                className="flex items-start gap-1.5 text-xs text-teal-900 dark:text-teal-100"
+                              >
+                                <CheckCircle2 className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0 mt-0.5" />
+                                <span>{r}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+                    </div>
+                  </ScrollReveal>
                 );
               })}
             </div>

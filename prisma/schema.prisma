@@ -88,3 +88,23 @@ model ServiceFeedback {
   @@index([serviceId])
   @@index([status])
 }
+
+model UserAccount {
+  id             String   @id @default(cuid())
+  username       String   @unique
+  displayName    String
+  passwordHash   String
+  age            Int?
+  gender         String?  // "male" | "female" | "other"
+  occupation     String?  // "student-school" | "student-puc-iti-diploma" | "student-ug-pg" | "farmer" | "worker-lwf" | "unemployed-graduate" | "self-employed" | "senior-citizen" | "homemaker" | "other"
+  socialCategory String?  // "general" | "obc-cat1" | "obc-2a-3a-3b" | "sc" | "st" | "minority"
+  incomeBracket  String?  // "below-1l" | "1l-to-2.5l" | "2.5l-to-3.5l" | "above-3.5l"
+  residenceType  String?  // "rural" | "urban"
+  isFarmerFamily Boolean  @default(false)
+  isPwD          Boolean  @default(false)
+  lastActiveAt   DateTime @default(now())
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@index([lastActiveAt])
+}
